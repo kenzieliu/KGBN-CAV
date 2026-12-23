@@ -1,0 +1,10 @@
+T1	Con 68 74	stolen
+T2	AM 81 86	relay
+T3	Veh 159 182	Dodge Ram pickup trucks
+T4	Com 249 262	keyless entry
+T5	Com 267 284	push button start
+R1	lead_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T4 Arg2:T2
+R3	consists_of Arg1:T4 Arg2:T3
+R4	suffer Arg1:T5 Arg2:T2
+R5	consists_of Arg1:T5 Arg2:T3

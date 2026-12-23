@@ -1,0 +1,17 @@
+T1	Com 26 36	OBD Dongle
+T2	Vul 47 65	missing encryption
+T3	Com 69 84	http connection
+T4	Com 90 104	backend server
+T5	Com 127 137	OBD device
+T6	Com 168 185	remote OBD device
+T7	AM 187 195	Spoofing
+T8	Con 208 233	trigger vehicle functions
+T9	Con 283 291	unlocked
+T10	Con 293 330	manipulation of displayed information
+T11	Com 338 348	dash board
+T12	Con 398 447	Vehicle location and driving behavior was tracked
+R1	consists_of Arg1:T3 Arg2:T1
+R2	hasVulnerability Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T7 Arg2:T8
+R4	lead_to Arg1:T7 Arg2:T9
+R5	lead_to Arg1:T7 Arg2:T10

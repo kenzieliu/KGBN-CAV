@@ -1,0 +1,12 @@
+T1	Con 24 44	activate update mode
+T2	Com 59 63	V850
+T3	Com 98 102	V850
+T4	Con 146 167	activate bootrom mode
+T5	Com 178 187	OMAP chip
+T6	Com 221 230	OMAP chip
+T7	Com 251 259	Firmware
+T8	Com 348 360	ECU firmware
+T9	Com 401 417	Infotainment ECU
+T10	Con 456 471	flash malicious
+T11	Con 473 499	Replacing application code
+T12	Com 544 547	USB

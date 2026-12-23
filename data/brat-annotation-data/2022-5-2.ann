@@ -1,0 +1,17 @@
+T1	Con 54 59	steal
+T2	Con 113 119	stolen
+T3	Com 202 206	keys
+T4	AM 371 376	relay
+T5	Con 387 393	unlock
+T6	Con 403 417	steal the cars
+T7	Com 446 450	keys
+T8	Veh 568 588	Maruti Suzuki Brezza
+T9	Veh 590 603	Hyundai Venue
+T10	Veh 605 624	Maruti Suzuki Swift
+T11	Veh 630 643	Hyundai Creta
+R1	lead_to Arg1:T4 Arg2:T5
+R2	lead_to Arg1:T4 Arg2:T6
+R3	consists_of Arg1:T7 Arg2:T8
+R4	consists_of Arg1:T7 Arg2:T9
+R5	consists_of Arg1:T7 Arg2:T10
+R6	consists_of Arg1:T7 Arg2:T11

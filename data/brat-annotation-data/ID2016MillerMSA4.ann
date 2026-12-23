@@ -1,0 +1,17 @@
+T1	Con 34 55	activate bootrom mode
+T2	Com 65 68	EBP
+T3	Con 122 143	activate bootrom mode
+T4	Con 145 157	Deceleration
+T5	AM 176 184	spoofing
+T6	AV 185 188	CAN
+T7	Com 229 253	electronic parking brake
+T8	AM 255 263	Spoofing
+T9	Com 272 275	EBP
+T10	Com 301 314	parking brake
+T11	Con 316 330	Strong braking
+R1	lead_to Arg1:T5 Arg2:T4
+R2	based_on Arg1:T5 Arg2:T6
+R3	suffer Arg1:T7 Arg2:T5
+R4	lead_to Arg1:T8 Arg2:T11
+R5	suffer Arg1:T9 Arg2:T8
+R6	suffer Arg1:T10 Arg2:T8

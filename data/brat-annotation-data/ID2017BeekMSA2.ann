@@ -1,0 +1,22 @@
+T1	Com 0 9	Telematic
+T2	Com 14 31	Infotainment unit
+T3	Veh 35 46	Nissan Leaf
+T4	Com 91 105	backend server
+T5	Com 169 172	USB
+T6	Com 184 193	Telematic
+T7	Con 206 232	Data traffic was monitored
+T8	AM 290 309	Reverse engineering
+T9	Com 310 320	Telematics
+T10	Vul 336 365	Buffer Overflow vulnerability
+T11	Vul 393 422	buffer overflow vulnerability
+T12	Com 424 443	Telematics firmware
+T13	AM 459 478	Reverse engineering
+T14	Com 483 502	Telematics firmware
+T15	Com 550 565	Telematics unit
+R1	consists_of Arg1:T1 Arg2:T3
+R2	consists_of Arg1:T2 Arg2:T3
+R3	consists_of Arg1:T4 Arg2:T3
+R4	suffer Arg1:T9 Arg2:T8
+R5	hasVulnerability Arg1:T9 Arg2:T10
+R6	hasVulnerability Arg1:T12 Arg2:T11
+R7	suffer Arg1:T14 Arg2:T13

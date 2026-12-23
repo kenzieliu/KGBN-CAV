@@ -1,0 +1,130 @@
+Getting B_Con
+full I_Con
+control E_Con
+( O
+root O
+) O
+on O
+StarLink B_Com
+Head I_Com
+Unit E_Com
+by O
+flashing O
+malicious O
+firmware O
+update O
+via O
+USB B_AV
+port E_AV
+connection O
+. O
+
+This O
+results O
+in O
+code B_Con
+execution E_Con
+with O
+root O
+privileges O
+. O
+
+Analysis O
+of O
+physical O
+components O
+of O
+the O
+Head B_Com
+Unit E_Com
+. O
+
+Information O
+about O
+hardware O
+, O
+its O
+connectors O
+, O
+platine O
+, O
+processor O
+, O
+ports O
+could O
+be O
+gathered O
+. O
+
+Analysis O
+of O
+firmware S_Com
+ISO O
+image O
+. O
+
+Information O
+firmware O
+files O
+, O
+update O
+process O
+, O
+locations O
+could O
+be O
+gathered O
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+the O
+encryption B_Com_suffer_1
+algorithm E_Com_suffer_1
+and O
+secret O
+keys O
+. O
+
+Enrcryption O
+algorithm E_Com
+and O
+secret O
+keys O
+could O
+be O
+gathered O
+. O
+
+Modifying O
+firmware O
+and O
+inserting O
+sshd O
+backdoor O
+. O
+
+Malicious B_Con
+firmware I_Con
+file E_Con
+could O
+be O
+created O
+. O
+
+Installing O
+malicious O
+firmware O
+update O
+via O
+USB S_AV
+. O
+
+Malicious B_Con
+firmware I_Con
+update E_Con
+on O
+Head B_Com
+Unit E_Com
+. O
+

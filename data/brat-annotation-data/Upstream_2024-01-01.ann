@@ -1,0 +1,9 @@
+T1	Vul 23 41	25 vulnerabilities
+T2	Com 47 65	cordless nutrunner
+T3	AM 150 211	disabled the tool and made its screen display a ransom demand
+T4	Con 213 242	Loss of access to these tools
+T5	Con 249 289	interrupt safety-critical fastening work
+R1	hasVulnerability Arg1:T2 Arg2:T1
+R2	suffer Arg1:T2 Arg2:T3
+R3	lead_to Arg1:T3 Arg2:T4
+R4	lead_to Arg1:T3 Arg2:T5

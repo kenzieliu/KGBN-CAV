@@ -1,0 +1,33 @@
+T1	Com 124 127	ECU
+T2	Com 155 158	ECU
+T3	Con 183 201	Reading Secret Key
+T4	AM 205 220	Hardware Attack
+T5	Com 228 248	code hopping encoder
+T6	AM 250 265	Hardware Attack
+T7	Com 273 293	code hopping encoder
+T8	AM 295 310	Hardware attack
+T9	Con 312 334	Reading the Secret Key
+T10	Com 340 355	DIP package Ics
+T11	Con 383 403	ecret Key Derivation
+T12	AM 407 422	Software Attack
+T13	Com 430 450	code hopping decoder
+T14	AM 452 467	Software Attack
+T15	Com 475 495	code hopping decoder
+T16	AM 534 549	Software attack
+T17	Com 551 575	Key derivation algorithm
+T18	AM 597 614	Denial of Service
+T19	Com 618 624	KeeLoq
+T20	AM 626 643	Denial of Service
+T21	Com 651 661	Keeloq RKE
+T22	AM 663 680	Denial of service
+R1	lead_to Arg1:T4 Arg2:T3
+R2	suffer Arg1:T5 Arg2:T4
+R3	suffer Arg1:T7 Arg2:T6
+R4	lead_to Arg1:T8 Arg2:T9
+R5	suffer Arg1:T10 Arg2:T8
+R6	lead_to Arg1:T12 Arg2:T11
+R7	suffer Arg1:T13 Arg2:T12
+R8	suffer Arg1:T15 Arg2:T14
+R9	suffer Arg1:T17 Arg2:T16
+R10	suffer Arg1:T19 Arg2:T18
+R11	suffer Arg1:T21 Arg2:T20

@@ -1,0 +1,11 @@
+T1	Veh 0 21	Daimler Mercedes-Benz
+T2	Com 22 28	Me app
+T3	AM 71 83	interception
+T4	Con 102 124	acquiring private data
+T5	Con 128 157	controlling vehicle functions
+T6	Con 216 235	Control car systems
+T7	Con 237 254	Location tracking
+R1	consists_of Arg1:T2 Arg2:T1
+R2	suffer Arg1:T2 Arg2:T3
+R3	lead_to Arg1:T3 Arg2:T4
+R4	lead_to Arg1:T3 Arg2:T5

@@ -1,0 +1,8 @@
+T1	AM 0 12	Relay attack
+T2	Com 16 36	keyless entry system
+T3	Con 80 86	stolen
+T4	AM 118 131	relay attacks
+R1	lead_to Arg1:T1 Arg2:T3
+R2	suffer Arg1:T2 Arg2:T1
+R3	suffer Arg1:T2 Arg2:T4
+R4	lead_to Arg1:T4 Arg2:T3

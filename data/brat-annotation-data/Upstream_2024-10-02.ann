@@ -1,0 +1,10 @@
+T1	CoA 61 96	replace thousands of traffic lights
+T2	Com 82 96	traffic lights
+T3	Vul 124 128	flaw
+T4	Com 136 169	emergency vehicle priority system
+T5	AM 250 280	Unauthorized priority requests
+T6	Con 287 318	interrupt ordinary traffic flow
+R1	hasVulnerability Arg1:T4 Arg2:T3
+R2	mitigates Arg1:T1 Arg2:T3
+R3	suffer Arg1:T4 Arg2:T5
+R4	lead_to Arg1:T5 Arg2:T6

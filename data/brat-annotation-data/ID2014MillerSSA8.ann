@@ -1,0 +1,16 @@
+T1	Con 0 35	Control over many vehicle functions
+T2	AM 79 87	spoofing
+T3	Com 91 94	CAN
+T4	AM 248 264	Spoofing Attacks
+T5	AM 291 304	CAN Injection
+T6	Com 329 351	Lane Keeping Assistant
+T7	Con 382 411	steering wheel was controlled
+T8	Con 413 436	change of speed display
+R1	lead_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T4 Arg2:T7
+R4	lead_to Arg1:T4 Arg2:T8
+R5	lead_to Arg1:T5 Arg2:T7
+R6	lead_to Arg1:T5 Arg2:T8
+R7	suffer Arg1:T6 Arg2:T4
+R8	suffer Arg1:T6 Arg2:T5

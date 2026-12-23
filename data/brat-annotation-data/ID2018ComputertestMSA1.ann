@@ -1,0 +1,46 @@
+T1	Com 9 21	Infotainment
+T2	Com 39 68	Modular Infotainment Platform
+T3	Com 71 74	MIB
+T4	Com 172 175	MMX
+T5	Com 206 209	RCC
+T6	AM 211 222	Brute force
+T7	Com 226 244	Password key space
+T8	Com 277 286	key space
+T9	AM 323 334	brute force
+T10	Com 387 401	MIB IVI system
+T11	Con 403 422	Password extraction
+T12	AM 427 438	brute force
+T13	Com 459 464	Radio
+T14	Com 469 485	car control unit
+T15	Com 491 503	Infotainment
+T16	Com 505 508	RCC
+T17	Com 511 520	MIB radio
+T18	Com 525 541	car control unit
+T19	Com 564 567	MMX
+T20	Com 570 588	MIB main processor
+T21	Com 594 602	Ethernet
+T22	Com 605 611	Telnet
+T23	Con 614 627	Access to RCC
+T24	Com 639 643	chip
+T25	Com 648 651	CAN
+T26	Com 667 679	Renesas V850
+T27	Com 701 704	RCC
+T28	Com 740 744	V850
+T29	Com 796 799	MMX
+T30	Com 840 843	CAN
+T31	Com 881 889	Firmware
+T32	Vul 914 927	not encrypted
+T33	Com 942 950	firmware
+T34	Com 992 1004	Renesas V850
+T35	Com 1095 1098	CAN
+T36	AV 1105 1113	backdoor
+T37	Com 1121 1133	Renesas V850
+R1	suffer Arg1:T7 Arg2:T6
+R2	suffer Arg1:T8 Arg2:T9
+R3	lead_to Arg1:T12 Arg2:T11
+R4	lead_to Arg1:T12 Arg2:T23
+R5	consists_of Arg1:T13 Arg2:T15
+R6	consists_of Arg1:T14 Arg2:T15
+R7	consists_of Arg1:T16 Arg2:T15
+R8	hasVulnerability Arg1:T31 Arg2:T32
+R9	hasInterface Arg1:T37 Arg2:T36

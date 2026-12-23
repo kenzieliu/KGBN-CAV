@@ -1,0 +1,10 @@
+T1	AM 2 19	ransomware attack
+T2	Com 45 52	systems
+T3	Ide 56 69	Aebi Sschmidt
+T4	Con 225 249	interrupt its operations
+T5	Con 303 320	systems collapsed
+T6	Com 466 478	email server
+R1	lead_to Arg1:T1 Arg2:T4
+R2	lead_to Arg1:T1 Arg2:T5
+R3	suffer Arg1:T2 Arg2:T1
+R4	related_to Arg1:T2 Arg2:T3

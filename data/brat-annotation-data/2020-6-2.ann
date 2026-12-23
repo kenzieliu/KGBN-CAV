@@ -1,0 +1,11 @@
+T1	Ide 30 35	Tesla
+T2	Com 38 70	cloud IT service management tool
+T3	Con 87 117	retrieve sensitive information
+T4	AM 344 350	bypass
+T5	AV 391 405	IT service API
+T6	Ide 502 507	Tesla
+T7	Ide 565 570	Tesla
+R1	related_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T2 Arg2:T4
+R3	lead_to Arg1:T4 Arg2:T3
+R4	based_on Arg1:T4 Arg2:T5

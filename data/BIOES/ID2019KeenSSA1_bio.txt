@@ -1,0 +1,33 @@
+Adversarial O
+examples O
+are O
+used O
+to O
+trigger O
+the O
+Autowiper B_Com
+function E_Com
+in O
+a O
+Tesla O
+. O
+
+Display O
+adverserial O
+pictures O
+to O
+trigger O
+autowipers S_Com
+. O
+
+AI-based O
+Autowiper B_Com
+function E_Com
+doesn't B_Con
+correct I_Con
+rain I_Con
+or I_Con
+moisture I_Con
+correctly E_Con
+. O
+

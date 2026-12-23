@@ -1,0 +1,9 @@
+T1	Com 9 18	Bluetooth
+T2	Ide 130 135	Tesla
+T3	Com 156 165	Bluetooth
+T4	Com 211 220	Bluetooth
+T5	AM 228 237	hijacking
+T6	Com 341 350	Bluetooth
+T7	Con 578 584	unlock
+T8	Con 589 593	lock
+R1	related_to Arg1:T3 Arg2:T2

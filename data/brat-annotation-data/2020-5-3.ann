@@ -1,0 +1,4 @@
+T1	Ide 0 12	B-H Transfer
+T2	AM 59 69	ransomware
+T3	Con 136 173	penetrated the company's backup files
+R1	lead_to Arg1:T2 Arg2:T3

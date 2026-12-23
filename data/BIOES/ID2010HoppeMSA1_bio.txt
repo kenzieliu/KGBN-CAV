@@ -1,0 +1,166 @@
+Monitoring O
+CAN B_Com
+messages E_Com
+. O
+
+Capturing O
+real O
+CAN B_Com
+data I_Com
+traffic E_Com
+. O
+
+Obtainment O
+of O
+CAN B_Com
+messages E_Com
+. O
+
+Sending O
+malicious O
+CAN O
+messages O
+. O
+
+Spoofing S_AM_M_m
+false O
+messages O
+to O
+open B_Con_lead_to_1
+the I_Con_lead_to_1
+vehicle I_Con_lead_to_1
+window E_Con_lead_to_1
+, O
+Verification O
+with O
+real O
+window O
+lift O
+. O
+
+Opening B_Con_lead_to_1
+the I_Con_lead_to_1
+window E_Con_lead_to_1
+by O
+activation O
+of O
+the O
+window B_Com_suffer_1
+lift E_Com_suffer_1
+. O
+
+Replay S_AM_M_m
+of O
+a O
+valid O
+CAN B_Com_suffer_1
+message E_Com_suffer_1
+in O
+order O
+to O
+open B_Con_lead_to_1
+and I_Con_lead_to_1
+close I_Con_lead_to_1
+the I_Con_lead_to_1
+window E_Con_lead_to_1
+. O
+
+Spoofing S_AM_M_m
+false O
+messages O
+to O
+surpress B_Con_lead_to_1
+the I_Con_lead_to_1
+blinking I_Con_lead_to_1
+lights E_Con_lead_to_1
+of O
+the O
+car O
+. O
+
+Turning B_Con_lead_to_1
+signal I_Con_lead_to_1
+could I_Con_lead_to_1
+be I_Con_lead_to_1
+suppressed E_Con_lead_to_1
+. O
+
+Activation B_Con_lead_to_1
+of I_Con_lead_to_1
+the I_Con_lead_to_1
+control I_Con_lead_to_1
+light E_Con_lead_to_1
+in O
+the O
+instrument B_Com
+cluster E_Com
+by O
+spoofing S_AM_lead_to_1
+CAN B_Com
+messages E_Com
+from O
+an O
+emulated O
+airbag B_Com
+ECU E_Com
+. O
+
+Spoofing S_AM_lead_to_1
+false O
+messages O
+to O
+activate B_Con_lead_to_1
+the I_Con_lead_to_1
+control I_Con_lead_to_1
+light E_Con_lead_to_1
+in O
+the O
+instrument B_Com
+cluster E_Com
+. O
+
+Airbag B_Com_consists_of_1
+control I_Com_consists_of_1
+light E_Com_consists_of_1
+in O
+the O
+instrument B_Com_consists_of_1
+cluster E_Com_consists_of_1
+could O
+be O
+activated O
+. O
+
+Information O
+gathering O
+by O
+capturing O
+the O
+CAN B_Com
+traffic E_Com
+. O
+
+Reading O
+and O
+Spoofing S_AM
+of O
+CAN B_Com
+messages E_Com
+in O
+order O
+to O
+get O
+knowledge O
+about O
+the O
+Gateway B_Com
+ECU E_Com
+functionality O
+. O
+
+Reverse O
+Engineered O
+Gateway B_Com
+functionality E_Com
+. O
+

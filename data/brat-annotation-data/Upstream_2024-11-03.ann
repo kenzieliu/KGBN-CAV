@@ -1,0 +1,8 @@
+T1	Ide 3 37	Italian charging equipment company
+T2	CoA 52 74	remote firmware update
+T3	Vul 93 108	Vulnerabilities
+T4	AV 116 138	web management console
+T5	Con 143 163	exposed charger logs
+T6	Con 174 205	grant administrative privileges
+T7	Con 209 236	allow unauthorized commands
+R1	mitigates Arg1:T2 Arg2:T3

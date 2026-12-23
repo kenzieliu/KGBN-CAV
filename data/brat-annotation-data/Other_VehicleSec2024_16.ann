@@ -1,0 +1,6 @@
+T1	AM 0 32	Changes to LiDAR data in transit
+T2	Veh 46 64	autonomous vehicle
+T3	Con 65 135	processing a scene that differs from the sensor's original observation
+T4	CoA 158 195	watermark embedded in the sensor data
+R1	lead_to Arg1:T1 Arg2:T3
+R2	mitigates Arg1:T4 Arg2:T1

@@ -1,0 +1,12 @@
+T1	Com 46 53	MAVLink
+T2	Veh 98 115	unmanned vehicles
+T3	Vul 159 177	lack of encryption
+T4	Con 253 284	access to sensitive information
+T5	Vul 373 403	lacks an authentication system
+T6	AM 467 484	identity spoofing
+T7	AM 507 519	MITM attacks
+R1	consists_of Arg1:T1 Arg2:T2
+R2	hasVulnerability Arg1:T1 Arg2:T3
+R3	hasVulnerability Arg1:T1 Arg2:T5
+R4	suffer Arg1:T1 Arg2:T6
+R5	suffer Arg1:T1 Arg2:T7

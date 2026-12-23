@@ -1,0 +1,43 @@
+Cryptoanalysis O
+to O
+reduce B_Con
+encryption I_Con
+complexity E_Con
+. O
+
+Time/Memory O
+Tradeoff O
+, O
+Uses O
+linear O
+properties O
+of O
+LFSR O
+based O
+ciphers O
+. O
+
+The O
+result O
+is O
+a O
+lookup O
+table O
+that O
+reduces O
+complexity O
+from O
+248 O
+to O
+237 O
+encryptions O
+. O
+
+Secret B_Com
+key E_Com
+independent O
+of O
+read O
+protection O
+. O
+

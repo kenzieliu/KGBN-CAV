@@ -1,0 +1,12 @@
+T1	Con 0 13	Vehicle theft
+T2	AM 37 50	replay attack
+T3	Com 60 67	key fob
+T4	Com 87 94	key fob
+T5	Com 111 118	key fob
+T6	AM 141 150	Replaying
+T7	Com 157 164	key fob
+T8	Con 187 210	Unauthorized car access
+R1	lead_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T6 Arg2:T8
+R4	suffer Arg1:T7 Arg2:T6

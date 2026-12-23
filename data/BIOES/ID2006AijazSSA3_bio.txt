@@ -1,0 +1,39 @@
+Manipulating B_Con
+a I_Con
+car E_Con
+by O
+replacing O
+an O
+On-Board O
+Unit O
+. O
+
+General O
+attack O
+, O
+to O
+manipulate O
+an O
+On-Board-Unit B_Com
+input E_Com
+. O
+
+Replacing O
+On-Board O
+Unit O
+with O
+fake O
+system O
+. O
+
+Custom O
+malicious O
+node O
+is O
+a O
+part O
+of O
+the O
+network O
+. O
+

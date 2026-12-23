@@ -1,0 +1,12 @@
+T1	Ide 0 36	National Highways Authority of India
+T2	Ide 38 42	NHAI
+T3	AM 74 91	ransomware attack
+T4	Com 101 113	email server
+T5	Com 149 161	NHAI servers
+T6	Con 166 195	released sensitive data files
+T7	Con 263 272	data leak
+T8	Con 278 287	data leak
+R1	lead_to Arg1:T3 Arg2:T6
+R2	lead_to Arg1:T3 Arg2:T7
+R3	suffer Arg1:T4 Arg2:T3
+R4	suffer Arg1:T5 Arg2:T3

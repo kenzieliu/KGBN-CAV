@@ -1,0 +1,20 @@
+T1	Con 0 13	Remote access
+T2	Com 17 34	Multimedia system
+T3	Ide 38 44	Toyota
+T4	Ide 49 54	Lexus
+T5	AM 65 83	brute force attack
+T6	Com 91 105	authentication
+T7	Com 113 139	Telenav Scout GPS Link app
+T8	AV 172 180	cellular
+T9	Com 249 263	authentication
+T10	Com 293 315	brute force protection
+T11	Com 317 343	Telenav Scout GPS Link app
+T12	Con 351 370	controlled remotely
+R1	related_to Arg1:T2 Arg2:T3
+R2	related_to Arg1:T2 Arg2:T4
+R3	lead_to Arg1:T5 Arg2:T1
+R4	lead_to Arg1:T5 Arg2:T12
+R5	suffer Arg1:T6 Arg2:T5
+R6	consists_of Arg1:T6 Arg2:T7
+R7	consists_of Arg1:T7 Arg2:T2
+R8	consists_of Arg1:T9 Arg2:T10

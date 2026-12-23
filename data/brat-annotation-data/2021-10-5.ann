@@ -1,0 +1,12 @@
+T1	Veh 67 71	BMWs
+T2	Veh 76 93	Mercedes vehicles
+T3	Con 112 130	keyless car thefts
+T4	Com 295 298	fob
+T5	Veh 329 340	BMW 320d SE
+T6	Veh 344 360	BMW 520d M Sport
+T7	Veh 364 380	Mercedes GLC 250
+T8	Veh 384 404	Mercedes GLE 250 AMG
+T9	Veh 408 424	Mercedes AMG E63
+T10	Veh 432 448	Mercedes GLC 250
+R1	consists_of Arg1:T4 Arg2:T1
+R2	consists_of Arg1:T4 Arg2:T2

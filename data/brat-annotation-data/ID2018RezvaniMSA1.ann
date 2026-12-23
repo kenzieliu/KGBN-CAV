@@ -1,0 +1,13 @@
+T1	AM 0 8	Spoofing
+T2	Com 33 41	ethernet
+T3	Com 57 68	rear camera
+T4	Con 72 100	start and stop video streams
+T5	Com 140 151	rear camera
+T6	Con 153 189	Unauthorized start/stop video stream
+T7	Com 248 252	ADAS
+T8	Com 253 261	camera's
+T9	Com 262 270	ethernet
+R1	lead_to Arg1:T1 Arg2:T4
+R2	lead_to Arg1:T1 Arg2:T6
+R3	suffer Arg1:T3 Arg2:T1
+R4	consists_of Arg1:T8 Arg2:T7

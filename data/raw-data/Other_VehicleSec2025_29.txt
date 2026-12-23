@@ -1,0 +1,1 @@
+Automatic charging and billing can expose a vehicle's individual charging sessions to service providers. The Oblivious Plug&Charge study examined how to limit this disclosure. Its proposed scheme prevents the station operator from linking sessions to a particular vehicle and gives the billing provider a consumption total for the billing period.

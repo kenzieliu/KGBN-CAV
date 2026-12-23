@@ -1,0 +1,13 @@
+T1	Com 3 23	open-source platform
+T2	AV 60 64	OCPP
+T3	AM 89 109	cross-site scripting
+T4	Vul 136 150	CVE-2024-21550
+T5	AV 220 233	web interface
+T6	Con 235 278	putting operators' browser sessions at risk
+R1	hasInterface Arg1:T1 Arg2:T2
+R2	suffer Arg1:T1 Arg2:T3
+R3	hasVulnerability Arg1:T1 Arg2:T4
+R4	hasInterface Arg1:T1 Arg2:T5
+R5	lead_to Arg1:T4 Arg2:T3
+R6	based_on Arg1:T3 Arg2:T2
+R7	lead_to Arg1:T3 Arg2:T6

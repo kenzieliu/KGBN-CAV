@@ -1,0 +1,13 @@
+T1	Ide 52 57	Tesla
+T2	Com 60 72	NFC protocol
+T3	AM 96 108	relay attack
+T4	Ide 129 134	Tesla
+T5	Con 150 156	stolen
+T6	Com 257 265	key card
+T7	Com 375 378	key
+T8	Com 385 404	Bluetooth protocols
+R1	related_to Arg1:T2 Arg2:T1
+R2	lead_to Arg1:T3 Arg2:T5
+R3	related_to Arg1:T6 Arg2:T4
+R4	related_to Arg1:T7 Arg2:T4
+R5	consists_of Arg1:T8 Arg2:T7

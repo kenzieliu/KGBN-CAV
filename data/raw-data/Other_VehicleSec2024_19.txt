@@ -1,0 +1,1 @@
+The CAN-MIRGU study recorded attacks while vehicles were moving and checked their effects against physical observations. The real traffic included replay, spoofing, fuzzing and denial of service involving 13 CAN identifiers. The researchers labeled ten additional masquerade and suspension scenarios as simulated traffic for evaluating intrusion detectors.

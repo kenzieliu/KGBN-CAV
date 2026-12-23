@@ -1,0 +1,8 @@
+T1	Veh 2 15	heavy vehicle
+T2	Con 20 46	lose reliable control data
+T3	AM 62 78	corrupts signals
+T4	AV 86 99	J1939 network
+T5	CoA 124 182	lightweight models that reconstructed signals in real time
+R1	based_on Arg1:T3 Arg2:T4
+R2	lead_to Arg1:T3 Arg2:T2
+R3	mitigates Arg1:T5 Arg2:T3

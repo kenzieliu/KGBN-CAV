@@ -1,0 +1,18 @@
+T1	Com 11 14	CAN
+T2	Com 35 38	CAN
+T3	Com 67 70	CAN
+T4	Com 145 155	smartphone
+T5	Com 168 178	Smartphone
+T6	Com 263 273	smartphone
+T7	Com 286 296	Smartphone
+T8	Com 346 353	Gateway
+T9	Com 358 368	Smartphone
+T10	Con 370 408	Control of different vehicle functions
+T11	AM 412 420	spoofing
+T12	Com 424 427	CAN
+T13	AV 441 451	Wireless c
+T14	Con 500 520	Physical Malfunction
+R1	lead_to Arg1:T11 Arg2:T10
+R2	based_on Arg1:T11 Arg2:T13
+R3	lead_to Arg1:T11 Arg2:T14
+R4	suffer Arg1:T12 Arg2:T11

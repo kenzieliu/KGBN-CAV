@@ -1,0 +1,19 @@
+T1	Com 29 54	Power Line Communications
+T2	Com 57 60	PLC
+T3	Vul 63 91	signals could be easily read
+T4	Veh 152 159	trailer
+T5	Com 261 265	ECUs
+T6	Veh 273 280	trailer
+T7	Com 281 288	PLC bus
+T8	Com 298 313	trailer traffic
+T9	Com 328 346	ABS fault messages
+T10	Con 366 397	minimal loss of confidentiality
+T11	Com 489 492	PLC
+T12	Com 585 599	wireless links
+R1	hasVulnerability Arg1:T1 Arg2:T3
+R2	consists_of Arg1:T1 Arg2:T4
+R3	hasVulnerability Arg1:T2 Arg2:T3
+R4	consists_of Arg1:T2 Arg2:T4
+R5	consists_of Arg1:T5 Arg2:T6
+R6	consists_of Arg1:T7 Arg2:T6
+R7	consists_of Arg1:T9 Arg2:T8

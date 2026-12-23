@@ -1,0 +1,15 @@
+Relay B_AM_M_m
+attack E_AM_M_m
+on O
+keyless B_Com_M_1
+entry I_Com_M_1
+system E_Com_M_1
+of O
+two O
+Mercedes S_Ide_related_to_1
+. O
+
+Car B_Con_lead_to_1
+theft E_Con_lead_to_1
+. O
+

@@ -1,0 +1,39 @@
+Gaining B_Con_lead_to_1
+access E_Con_lead_to_1
+to O
+vehicle O
+by O
+Dictionary B_AM_lead_to_1
+Attack E_AM_lead_to_1
+. O
+
+Dictionary B_AM
+Attack: O
+Electronic O
+dictionary O
+with O
+valid O
+entries O
+of O
+cahllenge-response O
+pairs O
+. O
+
+Dictionary B_AM
+Attack: O
+Effort O
+and O
+probability O
+for O
+a O
+successful O
+attack O
+depend O
+strongly O
+on O
+the O
+number O
+of O
+attempts O
+. O
+

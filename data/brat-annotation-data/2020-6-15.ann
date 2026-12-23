@@ -1,0 +1,13 @@
+T1	Veh 26 37	Nissan Leaf
+T2	Com 235 238	ECU
+T3	Com 359 362	LBC
+T4	Com 364 387	Lithium Battery Control
+T5	AM 449 460	MITM attack
+T6	AV 483 490	CAN-bus
+T7	AM 495 503	spoofing
+T8	AV 598 605	CAN-Bus
+T9	Com 639 646	VCM ECU
+R1	based_on Arg1:T5 Arg2:T6
+R2	based_on Arg1:T7 Arg2:T8
+R3	suffer Arg1:T9 Arg2:T5
+R4	hasInterface Arg1:T9 Arg2:T8

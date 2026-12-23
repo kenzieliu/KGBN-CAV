@@ -1,0 +1,13 @@
+Denial-of-Service-attack O
+on O
+the O
+MAC-Layer S_Com_M_1
+of O
+a O
+WLAN B_Com_consists_of_1
+network E_Com_consists_of_1
+with O
+12x12 O
+nodes O
+. O
+

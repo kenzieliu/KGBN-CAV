@@ -1,0 +1,59 @@
+Monitoring O
+CAN B_Com_hasInterface_1
+messages E_Com_hasInterface_1
+. O
+
+Establish O
+connection O
+to O
+OBD S_AV_hasInterface_1
+with O
+USB-to-CAN O
+adapter O
+and O
+associated O
+software O
+. O
+
+Reading O
+the O
+CAN O
+data O
+traffic O
+. O
+
+Internal B_Con
+bus I_Con
+information I_Con
+can I_Con
+be I_Con
+read E_Con
+. O
+
+Sending O
+malicious O
+CAN O
+messages O
+. O
+
+Spoofing S_AM_M_m
+of O
+CAN B_Com_suffer_1
+messages E_Com_suffer_1
+. O
+
+Malicious O
+messages O
+can O
+be O
+sent O
+to O
+the O
+bus O
+, O
+actuators B_Con_lead_to_1
+can I_Con_lead_to_1
+be I_Con_lead_to_1
+controlled E_Con_lead_to_1
+. O
+

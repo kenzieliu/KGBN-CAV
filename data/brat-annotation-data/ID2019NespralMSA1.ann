@@ -1,0 +1,11 @@
+T1	Com 0 7	Key fob
+T2	AM 8 23	spoofing attack
+T3	Con 24 35	unlocks car
+T4	Com 52 59	key fob
+T5	AM 71 77	Replay
+T6	Com 78 85	key fob
+T7	Con 94 105	Unlock cars
+R1	suffer Arg1:T1 Arg2:T2
+R2	lead_to Arg1:T2 Arg2:T3
+R3	lead_to Arg1:T5 Arg2:T7
+R4	suffer Arg1:T6 Arg2:T5

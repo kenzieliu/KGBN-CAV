@@ -1,0 +1,96 @@
+Firmware S_Com
+Extraction O
+. O
+
+Getting O
+firmware S_Com_consists_of_1
+from O
+the O
+ECU S_Com_consists_of_1
+. O
+
+Obtainment B_Con
+of I_Con
+Firmware E_Con
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+Firmware S_Com_suffer_1
+. O
+
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+of O
+the O
+firmware S_Com_suffer_1
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Firmware B_Com
+Functionality E_Com
+. O
+
+Firmware S_Com
+Modification O
+. O
+
+Firmware S_Com
+modification O
+for O
+CAN O
+access O
+. O
+
+Sending O
+of O
+any O
+CAN O
+messages O
+possible O
+due O
+to O
+full O
+control O
+over O
+ECU S_Com
+. O
+
+Flashing O
+of O
+the O
+IOC B_Com_consists_of_1
+chip E_Com_consists_of_1
+which O
+is O
+reponsible O
+for O
+CAN O
+communication O
+with O
+modified O
+firmware S_Com_consists_of_1
+. O
+
+Flashing O
+of O
+modified O
+Firmware O
+. O
+
+Sending O
+of O
+any O
+CAN O
+messages O
+possible O
+due O
+to O
+full O
+control O
+over O
+ECU S_Com
+. O
+

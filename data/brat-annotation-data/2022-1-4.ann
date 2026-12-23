@@ -1,0 +1,11 @@
+T1	Com 37 62	Electronic Power Steering
+T2	Com 65 68	EPS
+T3	Veh 84 103	Volkswagen Golf Mk6
+T4	Com 137 145	firmware
+T5	Com 155 162	CAN bus
+T6	Com 422 428	Ghidra
+R1	consists_of Arg1:T1 Arg2:T3
+R2	consists_of Arg1:T2 Arg2:T3
+R3	consists_of Arg1:T4 Arg2:T1
+R4	consists_of Arg1:T4 Arg2:T2
+R5	consists_of Arg1:T5 Arg2:T3

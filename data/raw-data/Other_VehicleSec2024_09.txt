@@ -1,0 +1,1 @@
+A study of SAE J1939 networks found that the protocol used to associate controller names with network addresses could leave truck controllers vulnerable to impersonation and address conflicts. Researchers observed the effects on operating trucks and on a bench network connected to an engine controller.

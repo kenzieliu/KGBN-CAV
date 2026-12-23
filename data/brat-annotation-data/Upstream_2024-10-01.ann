@@ -1,0 +1,8 @@
+T1	Ide 36 62	UK fleet services provider
+T2	Con 74 115	shutdown of tracking and emergency alarms
+T3	Com 99 115	emergency alarms
+T4	Veh 119 130	prison vans
+T5	Veh 135 151	courier vehicles
+T6	Con 166 200	affected some employee information
+R1	consists_of Arg1:T3 Arg2:T4
+R2	consists_of Arg1:T3 Arg2:T5

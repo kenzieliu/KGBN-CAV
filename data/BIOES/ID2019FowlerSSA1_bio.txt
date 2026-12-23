@@ -1,0 +1,39 @@
+Data O
+, O
+such O
+as O
+call O
+logs O
+, O
+emails O
+, O
+photos O
+, O
+etc O
+. O
+
+can O
+be O
+extracted O
+from O
+the O
+Infotainment B_Com_consists_of_1
+system E_Com_consists_of_1
+of O
+a O
+Chevrolet B_Veh_M_m
+Volt E_Veh_M_m
+. O
+
+Reverse B_AM_M_m
+engineering E_AM_M_m
+of O
+Infotainment B_Com_M_m
+ECU E_Com_M_m
+. O
+
+Data B_Con_lead_to_1
+breach/ I_Con_lead_to_1
+Privacy E_Con_lead_to_1
+. O
+

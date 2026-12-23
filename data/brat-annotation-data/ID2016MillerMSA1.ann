@@ -1,0 +1,23 @@
+T1	Con 0 31	Deactivation of park assistance
+T2	Com 47 66	park assistance ECU
+T3	Con 72 84	bootrom mode
+T4	Com 118 121	PAM
+T5	Con 127 139	Bootrom Mode
+T6	AV 144 154	Diagnostic
+T7	Com 165 168	ECU
+T8	Con 195 218	Getting Security Access
+T9	Com 261 269	Firmware
+T10	AV 296 306	Diagnostic
+T11	Com 345 348	ECU
+T12	Com 358 366	firmware
+T13	Com 421 424	ECU
+T14	AM 502 510	Spoofing
+T15	Com 527 531	ECUs
+T16	AM 593 601	spoofing
+T17	Com 605 620	park assistance
+T18	AM 635 643	Spoofing
+T19	Con 666 685	Steering activation
+R1	consists_of Arg1:T12 Arg2:T11
+R2	suffer Arg1:T15 Arg2:T14
+R3	suffer Arg1:T17 Arg2:T16
+R4	lead_to Arg1:T18 Arg2:T19

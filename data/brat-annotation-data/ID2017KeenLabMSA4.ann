@@ -1,0 +1,21 @@
+T1	Con 0 22	Monitoring GSM traffic
+T2	Com 46 49	GSM
+T3	Com 82 104	ConnectedDrive service
+T4	Com 117 124	browser
+T5	Com 150 157	Browser
+T6	Com 184 191	browser
+T7	Vul 225 246	memory corruption bug
+T8	Com 248 255	Browser
+T9	Con 268 289	Remote Code Execution
+T10	Com 297 304	browser
+T11	Com 312 321	head unit
+T12	Vul 336 346	memory bug
+T13	Con 348 369	Remote code execution
+T14	Com 375 382	browser
+T15	Con 406 421	root privileges
+T16	Com 429 438	head unit
+T17	Con 440 461	Remote Code Execution
+R1	hasVulnerability Arg1:T6 Arg2:T7
+R2	consists_of Arg1:T10 Arg2:T11
+R3	hasVulnerability Arg1:T10 Arg2:T12
+R4	consists_of Arg1:T14 Arg2:T16

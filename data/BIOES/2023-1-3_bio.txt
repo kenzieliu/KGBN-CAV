@@ -1,0 +1,35 @@
+Security O
+researchers O
+discovered O
+a O
+critical O
+vulnerability O
+, O
+CVE-2022-32635, O
+impacting O
+MediaTek S_Ide_related_to_1
+GPS B_Com_M_1
+microchips E_Com_M_1
+. O
+
+A O
+remote O
+attacker O
+could O
+exploit O
+this O
+vulnerability O
+to O
+achieve O
+local B_Con
+escalation I_Con
+of I_Con
+privileges E_Con
+with O
+no O
+additional O
+execution O
+privileges O
+needed O
+. O
+

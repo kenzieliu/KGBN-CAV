@@ -1,0 +1,15 @@
+T1	Com 11 23	Data Traffic
+T2	AM 25 33	Sniffing
+T3	Com 41 62	Bluetooth MAC address
+T4	Com 81 93	data traffic
+T5	Con 95 130	Obtainment of Bluetooth MAC address
+T6	Com 146 149	PIN
+T7	AM 151 169	Brute Force Attack
+T8	Con 173 194	get the Bluetooth PIN
+T9	Con 233 260	Obtainment of Bluetooth PIN
+T10	Com 309 325	Bluetooth device
+T11	Con 388 411	Compromising of vehicle
+R1	lead_to Arg1:T2 Arg2:T5
+R2	suffer Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T7 Arg2:T8
+R4	lead_to Arg1:T7 Arg2:T9

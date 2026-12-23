@@ -1,0 +1,37 @@
+Spoofing S_AM_M_m
+GPS B_Com_M_1
+data E_Com_M_1
+to O
+Tesla B_Veh_consists_of_1
+Model I_Veh_consists_of_1
+3 E_Veh_consists_of_1
+and O
+Tesla B_Veh_consists_of_1
+Model I_Veh_consists_of_1
+S E_Veh_consists_of_1
+to O
+influence B_Con_lead_to_1
+the I_Con_lead_to_1
+driving I_Con_lead_to_1
+behavior E_Con_lead_to_1
+of O
+the O
+vehicles O
+. O
+
+Wrong O
+GPS S_Com
+signal O
+is O
+spoofed O
+. O
+
+Vehicle B_Con
+was I_Con
+braking E_Con
+and O
+took B_Con
+another I_Con
+road E_Con
+. O
+

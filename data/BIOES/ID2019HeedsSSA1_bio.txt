@@ -1,0 +1,21 @@
+Key B_Com_M_1
+fob E_Com_M_1
+spoofing S_AM_M_1
+leads O
+to O
+theft S_Con_lead_to_1
+of O
+a O
+Fiat B_Veh_M_m
+Abarth E_Veh_M_m
+. O
+
+Reprogrammed O
+key B_Com_consists_of_1
+fob E_Com_consists_of_1
+. O
+
+Car B_Con_lead_to_1
+theft E_Con_lead_to_1
+. O
+

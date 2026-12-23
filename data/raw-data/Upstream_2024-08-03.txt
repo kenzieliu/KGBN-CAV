@@ -1,0 +1,1 @@
+A researcher reported in August 2024 that infotainment systems running Android Automotive OS could disclose stored GPS coordinates even while the vehicle was offline. The assessment also identified risks involving removable media and paired Bluetooth devices.

@@ -1,0 +1,1 @@
+An evaluation of the Open Charge Point Protocol identified five security failures across versions 1.6, 2.0 and 2.0.1. The failures included charger impersonation during startup and interference with changes to communication security settings. The EmuOCPP team evaluated nine targets, including a physical charging station and an operational network.

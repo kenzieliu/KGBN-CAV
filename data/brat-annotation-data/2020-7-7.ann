@@ -1,0 +1,6 @@
+T1	Con 100 105	steal
+T2	Veh 108 121	Lexus vehicle
+T3	Com 290 301	keyless fob
+T4	Con 379 395	unlocked the car
+T5	Con 405 433	started the vehicle’s engine
+R1	consists_of Arg1:T3 Arg2:T2

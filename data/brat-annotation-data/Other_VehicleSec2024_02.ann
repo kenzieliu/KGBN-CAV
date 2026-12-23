@@ -1,0 +1,7 @@
+T1	Com 43 56	vision models
+T2	Con 57 79	misread traffic lights
+T3	AM 91 109	laser illumination
+T4	Con 221 310	misclassified green signals in every attack trial and red signals in 86 percent of trials
+R1	suffer Arg1:T1 Arg2:T3
+R2	lead_to Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T3 Arg2:T4

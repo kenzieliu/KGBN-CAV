@@ -1,0 +1,4 @@
+T1	CoA 15 87	machine learning systems for detecting intrusions in automotive networks
+T2	AM 118 137	manipulated traffic
+T3	Con 238 265	anomalies escaped detection
+R1	lead_to Arg1:T2 Arg2:T3

@@ -1,0 +1,9 @@
+T1	Con 0 15	Disabling alarm
+T2	Con 20 33	opening doors
+T3	Con 35 70	Disabling the theft intrusion alarm
+T4	Con 111 128	Access to the car
+T5	AV 160 163	OBD
+T6	AV 208 211	OBD
+T7	AV 242 245	OBD
+T8	Com 267 270	ECU
+T9	Con 274 314	Keys and other information could be read

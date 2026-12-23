@@ -1,0 +1,21 @@
+T1	AM 27 40	relay attacks
+T2	Ide 44 49	Tesla
+T3	Com 50 71	passive keyless entry
+T4	Com 76 89	start systems
+T5	Com 141 149	key fobs
+T6	Ide 190 195	Tesla
+T7	CoA 196 222	released additional layers
+T8	CoA 248 265	upgraded key fobs
+T9	Ide 280 285	Tesla
+T10	Con 373 383	stolen car
+T11	Com 396 412	Tesla mobile app
+R1	lead_to Arg1:T1 Arg2:T10
+R2	suffer Arg1:T3 Arg2:T1
+R3	related_to Arg1:T3 Arg2:T2
+R4	suffer Arg1:T4 Arg2:T1
+R5	related_to Arg1:T4 Arg2:T2
+R6	suffer Arg1:T5 Arg2:T1
+R7	related_to Arg1:T5 Arg2:T2
+R8	mitigates Arg1:T7 Arg2:T1
+R9	mitigates Arg1:T8 Arg2:T1
+R10	related_to Arg1:T11 Arg2:T2

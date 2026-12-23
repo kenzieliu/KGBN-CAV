@@ -1,0 +1,7 @@
+T1	Vul 3 14	unprotected
+T2	Com 15 23	database
+T3	Con 50 105	exposed information on more than 750,000 vehicle owners
+T4	Con 116 221	Records linked names, addresses and identification numbers with vehicle identification numbers and models
+T5	AV 256 280	US-based network address
+R1	hasVulnerability Arg1:T2 Arg2:T1
+R2	hasInterface Arg1:T2 Arg2:T5

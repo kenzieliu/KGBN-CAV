@@ -1,0 +1,1 @@
+An intruder with access to a vehicle's CAN bus can impersonate another controller by replaying messages. Researchers studied whether propagation delays inferred from normal message intervals could help locate the source. Their experimental detector used existing network traffic without requiring changes to controller software or additional wiring.

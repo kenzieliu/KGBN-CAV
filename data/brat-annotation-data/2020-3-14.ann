@@ -1,0 +1,7 @@
+T1	Com 36 42	memory
+T2	Com 48 65	graphic interface
+T3	Com 75 83	firmware
+T4	Com 90 103	OBD-II reader
+R1	consists_of Arg1:T1 Arg2:T4
+R2	consists_of Arg1:T2 Arg2:T4
+R3	consists_of Arg1:T3 Arg2:T4

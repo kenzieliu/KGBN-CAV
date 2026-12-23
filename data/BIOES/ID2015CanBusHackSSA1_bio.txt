@@ -1,0 +1,28 @@
+Information O
+Gathering O
+by O
+monitoring O
+the O
+CAN B_Com
+traffic E_Com
+. O
+
+Scanning S_AM_suffer_m
+for O
+diagnostic B_Com_suffer_1
+messages E_Com_suffer_1
+, O
+diagnostic-Ids, O
+services S_Com_suffer_1
+and O
+parameters O
+. O
+
+Eavesdropping S_AM_suffer_m
+of O
+messages S_Com_suffer_1
+and O
+vehicle B_Com_suffer_1
+information E_Com_suffer_1
+. O
+

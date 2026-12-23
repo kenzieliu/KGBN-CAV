@@ -1,0 +1,1 @@
+A configuration issue reported in January 2024 affected a line of head units used by Japanese vehicle manufacturers. The issue, CVE-2024-39339, could expose diagnostic traces and system logs. Personal information and passwords associated with the head unit could also be disclosed.

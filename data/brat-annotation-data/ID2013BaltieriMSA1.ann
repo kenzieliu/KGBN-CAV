@@ -1,0 +1,9 @@
+T1	Com 11 23	CAN messages
+T2	AV 49 52	OBD
+T3	Con 132 168	Internal bus information can be read
+T4	AM 202 210	Spoofing
+T5	Com 214 226	CAN messages
+T6	Con 271 298	actuators can be controlled
+R1	hasInterface Arg1:T1 Arg2:T2
+R2	lead_to Arg1:T4 Arg2:T6
+R3	suffer Arg1:T5 Arg2:T4

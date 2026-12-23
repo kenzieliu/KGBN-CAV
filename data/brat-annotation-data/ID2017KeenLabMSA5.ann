@@ -1,0 +1,45 @@
+T1	Com 27 43	Infotainment ECU
+T2	Com 45 63	Telematic-Firmware
+T3	Com 84 92	Firmware
+T4	AM 94 113	Reverse Engineering
+T5	Com 114 122	Firmware
+T6	AM 124 143	Reverse Engineering
+T7	Com 151 170	telematics firmware
+T8	Com 173 177	NGTP
+T9	Com 179 212	Next Generation Telematic Pattern
+T10	Com 215 219	NGTP
+T11	Com 268 271	GSM
+T12	Com 382 385	TSP
+T13	Com 445 448	GSM
+T14	Com 468 472	NGTP
+T15	Ide 517 520	BMW
+T16	Com 521 536	Remote Services
+T17	Com 546 550	NGTP
+T18	Ide 563 566	BMW
+T19	Ide 588 591	BMW
+T20	Com 592 606	Remote Service
+T21	Com 639 658	telematics firmware
+T22	Com 710 729	telematics firmware
+T23	Vul 742 773	memory corruption vulnerability
+T24	Con 835 856	remote code execution
+T25	Com 864 872	firmware
+T26	Con 874 895	Remote Code Execution
+T27	Con 898 914	ontrol over ECUs
+T28	Com 929 935	PT-CAN
+T29	Com 937 942	K-CAN
+T30	Com 1025 1035	telematics
+T31	Com 1057 1067	telematics
+T32	Com 1076 1085	head unit
+T33	Com 1136 1140	ECUs
+T34	Con 1142 1185	Activation of different Diagnostic services
+R1	related_to Arg1:T1 Arg2:T18
+R2	consists_of Arg1:T2 Arg2:T1
+R3	consists_of Arg1:T3 Arg2:T1
+R4	suffer Arg1:T5 Arg2:T4
+R5	suffer Arg1:T7 Arg2:T6
+R6	suffer Arg1:T8 Arg2:T6
+R7	suffer Arg1:T9 Arg2:T6
+R8	related_to Arg1:T16 Arg2:T15
+R9	related_to Arg1:T20 Arg2:T19
+R10	related_to Arg1:T28 Arg2:T19
+R11	related_to Arg1:T29 Arg2:T19

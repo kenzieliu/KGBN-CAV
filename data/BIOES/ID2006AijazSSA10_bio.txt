@@ -1,0 +1,54 @@
+Linking O
+a O
+person O
+and O
+an O
+identifier O
+by O
+obtaining O
+access O
+to O
+a O
+trusted O
+entity O
+. O
+
+General O
+attack O
+to O
+violate B_Con
+privacy E_Con
+. O
+
+Getting O
+access O
+to O
+a O
+trusted O
+entity O
+of O
+the O
+network O
+. O
+
+Access O
+to O
+a O
+trusted O
+entity O
+. O
+
+Privacy O
+is O
+violated O
+by O
+a O
+link O
+between O
+a O
+person O
+and O
+an O
+identifier O
+. O
+

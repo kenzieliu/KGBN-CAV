@@ -1,0 +1,1 @@
+At night, light reflected from altered road signs can interfere with a vehicle camera's ability to classify them. Researchers evaluated retroreflective patches in digital scenes and physical experiments. The effect weakened in the physical trials, showing that measurements from simulated images alone could overstate the risk on the road.

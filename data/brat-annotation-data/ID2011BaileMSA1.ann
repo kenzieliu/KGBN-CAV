@@ -1,0 +1,26 @@
+T1	AM 0 19	Reverse Engineering
+T2	Com 20 34	GSM connection
+T3	Com 49 60	GSM network
+T4	AM 65 84	Reverse Engineering
+T5	Com 92 110	data transmissions
+T6	Con 112 128	Information Gain
+T7	Com 132 150	Data Transmissions
+T8	Com 158 169	GSM network
+T9	Com 218 232	board computer
+T10	AM 234 242	Spoofing
+T11	Com 307 321	board computer
+T12	Com 342 356	Board Computer
+T13	Con 358 392	Unlocking and starting of vehicles
+T14	Com 475 480	alarm
+T15	Con 482 500	Unlocking the door
+T16	Con 502 527	Deactivation of the alarm
+T17	Com 539 554	GPS coordinates
+T18	Com 604 607	SMS
+T19	Com 651 666	GPS coordinates
+T20	Con 668 688	Locating the vehicle
+R1	suffer Arg1:T2 Arg2:T1
+R2	lead_to Arg1:T4 Arg2:T6
+R3	consists_of Arg1:T5 Arg2:T3
+R4	suffer Arg1:T5 Arg2:T4
+R5	consists_of Arg1:T7 Arg2:T8
+R6	suffer Arg1:T11 Arg2:T10

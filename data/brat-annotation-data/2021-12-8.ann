@@ -1,0 +1,23 @@
+T1	Vul 18 32	CVE-2021-45046
+T2	Com 51 63	Apache Log4j
+T3	Vul 115 138	Log4Shell vulnerability
+T4	Vul 141 155	CVE-2021-44228
+T5	Com 160 172	Apache Log4j
+T6	Com 325 343	Thread Context Map
+T7	Com 346 349	MDC
+T8	Com 445 459	Context Lookup
+T9	Com 465 483	Thread Context Map
+T10	Com 530 541	JNDI Lookup
+T11	Con 573 589	information leak
+T12	Con 594 615	remote code execution
+T13	Con 641 661	local code execution
+T14	Con 752 770	gain better access
+T15	Com 802 811	V2G stack
+R1	hasVulnerability Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T5 Arg2:T3
+R3	hasVulnerability Arg1:T5 Arg2:T4
+R4	consists_of Arg1:T6 Arg2:T5
+R5	consists_of Arg1:T7 Arg2:T5
+R6	consists_of Arg1:T8 Arg2:T5
+R7	consists_of Arg1:T9 Arg2:T5
+R8	consists_of Arg1:T10 Arg2:T5

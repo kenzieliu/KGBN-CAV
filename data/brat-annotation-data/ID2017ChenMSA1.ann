@@ -1,0 +1,9 @@
+T1	Con 0 27	Misclassification of images
+T2	Con 98 118	misclassify an image
+T3	Com 163 175	Inception-v3
+T4	AM 213 228	targeted attack
+T5	AM 336 351	Targeted Attack
+T6	Com 441 453	Inception-v3
+T7	AM 491 506	targeted attack
+R1	suffer Arg1:T3 Arg2:T4
+R2	suffer Arg1:T6 Arg2:T7

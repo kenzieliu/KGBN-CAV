@@ -1,0 +1,6 @@
+T1	Ide 4 48	European division of a South Korean carmaker
+T2	AM 61 80	ransomware incident
+T3	Con 143 168	Operations were disrupted
+T4	Con 230 259	taken three terabytes of data
+R1	lead_to Arg1:T2 Arg2:T3
+R2	lead_to Arg1:T2 Arg2:T4

@@ -1,0 +1,14 @@
+T1	Con 0 29	Extraction of hard coded keys
+T2	Com 68 91	remote gateway firmware
+T3	Com 107 113	Combox
+T4	Com 131 142	Flash Chips
+T5	Com 150 162	Modem Module
+T6	Com 177 181	chip
+T7	Com 185 198	adapter board
+T8	Com 203 208	STM32
+T9	Com 222 230	firmware
+T10	Con 253 279	decoding the emergency SMS
+T11	Com 404 412	firmware
+T12	Com 477 490	DES algorithm
+T13	Con 492 513	Decoded Emergency SMS
+R1	consists_of Arg1:T4 Arg2:T5

@@ -1,0 +1,45 @@
+Gaining B_Con
+access E_Con
+to O
+vehicle O
+by O
+Playback O
+Attack O
+. O
+
+Playback O
+Attack:Recording O
+transmitted O
+messages O
+and O
+playback O
+of O
+recorded O
+messages O
+. O
+
+Playback O
+Attack: O
+Attack O
+not O
+possible O
+if O
+the O
+transmitted O
+code O
+on O
+both O
+sides O
+of O
+the O
+communication O
+link O
+changes O
+every O
+time O
+the O
+system O
+becomes O
+triggering O
+. O
+

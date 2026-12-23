@@ -1,0 +1,37 @@
+Using O
+dependency O
+between O
+different O
+sessions O
+and O
+a O
+low B_Com
+degree I_Com
+determination I_Com
+of I_Com
+the I_Com
+filter I_Com
+function E_Com
+of O
+the O
+cipher O
+. O
+
+Secret B_Con
+key I_Con
+can I_Con
+be I_Con
+obtained E_Con
+with O
+only O
+a O
+few O
+authentication O
+attempts O
+. O
+
+Engine B_Con
+start E_Con
+possible O
+. O
+

@@ -1,0 +1,96 @@
+Monitoring O
+CAN S_Com
+messages O
+. O
+
+Capturing O
+CAN S_Com
+data O
+traffic O
+. O
+
+Obtainment O
+of O
+CAN S_Com
+messages O
+. O
+
+Development O
+of O
+malicious O
+smartphone O
+app O
+. O
+
+Installation O
+of O
+App O
+on O
+smartphone S_Com
+. O
+
+Connection O
+Smartphone S_Com
+and O
+target O
+vehicle O
+. O
+
+Development O
+of O
+malicious O
+smartphone O
+app O
+. O
+
+Installation O
+of O
+App O
+on O
+smartphone S_Com
+. O
+
+Connection O
+Smartphone S_Com
+and O
+target O
+vehicle O
+. O
+
+Communication O
+between O
+Remote O
+Gateway S_Com
+and O
+Smartphone S_Com
+. O
+
+Control B_Con_lead_to_1
+of I_Con_lead_to_1
+different I_Con_lead_to_1
+vehicle I_Con_lead_to_1
+functions E_Con_lead_to_1
+by O
+spoofing S_AM_M_m
+of O
+CAN S_Com_suffer_1
+messages O
+via O
+Wireless B_AV_based_on_1
+connection O
+. O
+
+App O
+transmitts O
+malicious O
+data O
+frames O
+. O
+
+Physical B_Con_lead_to_1
+Malfunction E_Con_lead_to_1
+of O
+the O
+vehicle O
+. O
+

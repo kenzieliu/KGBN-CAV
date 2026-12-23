@@ -1,0 +1,1 @@
+A heavy vehicle may lose reliable control data when an attack corrupts signals on its J1939 network. Researchers tested two lightweight models that reconstructed signals in real time. Reported errors were below one percent of the signals' operating ranges, and the models required less than one megabyte of storage.

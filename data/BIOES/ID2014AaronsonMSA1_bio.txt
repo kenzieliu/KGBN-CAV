@@ -1,0 +1,61 @@
+Installing O
+cellular O
+device O
+to O
+the O
+telematics B_Com
+ECU E_Com
+leads O
+to O
+remote B_Con
+access E_Con
+to O
+the O
+attached O
+CAN S_Com
+network O
+. O
+
+Safety-critical B_Con
+systems I_Con
+can I_Con
+be I_Con
+controlled E_Con
+. O
+
+Installing O
+GSM O
+device O
+. O
+
+Remote O
+connection O
+to O
+control B_Con
+the I_Con
+car E_Con
+can O
+be O
+established O
+. O
+
+Spoofing S_AM_M_m
+remote O
+commands O
+whcih O
+are O
+forwarded O
+to O
+the O
+CAN B_Com_suffer_1
+bus E_Com_suffer_1
+. O
+
+Engine B_Con_lead_to_1
+and I_Con_lead_to_1
+brakes I_Con_lead_to_1
+could I_Con_lead_to_1
+be I_Con_lead_to_1
+disabled E_Con_lead_to_1
+. O
+

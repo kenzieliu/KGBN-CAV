@@ -1,0 +1,45 @@
+Researchers O
+disclosed O
+two B_Vul_hasVulnerability_1
+flaws E_Vul_hasVulnerability_1
+in O
+an O
+Indian B_Ide_related_to_1
+motorcycle I_Ide_related_to_1
+manufacturer's O
+companion B_Com_M_m
+app E_Com_M_m
+in O
+April O
+2024 O
+. O
+
+One O
+affected O
+permissions O
+for O
+the O
+emergency B_Com
+contact I_Com
+feature E_Com
+. O
+
+The O
+other O
+exposed B_Con
+sensitive I_Con
+information E_Con
+through O
+a O
+web B_AV_hasInterface_1
+service E_AV_hasInterface_1
+. O
+
+The O
+findings O
+were O
+recorded O
+as O
+CVE-2024-33308 S_Vul_hasVulnerability_1
+and O
+CVE-2024-33309. O

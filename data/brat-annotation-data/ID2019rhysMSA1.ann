@@ -1,0 +1,12 @@
+T1	Con 0 12	Manipulating
+T2	Con 17 44	tuning of vehicle functions
+T3	Com 70 77	CAN bus
+T4	AM 92 111	reverse engineering
+T5	Com 130 137	CAN Bus
+T6	Com 150 163	control panel
+T7	AM 165 171	Replay
+T8	Con 208 238	Control of car's control panel
+R1	suffer Arg1:T3 Arg2:T4
+R2	lead_to Arg1:T4 Arg2:T1
+R3	lead_to Arg1:T4 Arg2:T2
+R4	lead_to Arg1:T7 Arg2:T8

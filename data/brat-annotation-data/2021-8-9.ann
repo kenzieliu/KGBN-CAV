@@ -1,0 +1,17 @@
+T1	Ide 0 10	BlackBerry
+T2	Vul 55 81	QNX BadAlloc vulnerability
+T3	Com 296 299	QNX
+T4	Ide 420 423	BMW
+T5	Ide 425 429	Ford
+T6	Ide 435 445	Volkswagen
+T7	Com 454 457	QNX
+T8	Com 506 532	driver assistance software
+R1	related_to Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T3 Arg2:T2
+R3	related_to Arg1:T3 Arg2:T4
+R4	related_to Arg1:T3 Arg2:T5
+R5	related_to Arg1:T3 Arg2:T6
+R6	consists_of Arg1:T7 Arg2:T8
+R7	related_to Arg1:T8 Arg2:T4
+R8	related_to Arg1:T8 Arg2:T5
+R9	related_to Arg1:T8 Arg2:T6

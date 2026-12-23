@@ -1,0 +1,45 @@
+Manipulating S_Con_lead_to_1
+and O
+tuning B_Con_lead_to_1
+of I_Con_lead_to_1
+vehicle I_Con_lead_to_1
+functions E_Con_lead_to_1
+using O
+an O
+OBD-CAN O
+device O
+. O
+
+CAN B_Com_suffer_1
+bus E_Com_suffer_1
+recording O
+and O
+reverse B_AM_M_1
+engineering E_AM_M_1
+. O
+
+Reverse O
+engineer O
+CAN B_Com
+Bus E_Com
+signals O
+for O
+control B_Com
+panel E_Com
+. O
+
+Replay S_AM_lead_to_1
+of O
+reverse O
+engineered O
+CAN O
+messages O
+. O
+
+Control B_Con_lead_to_1
+of I_Con_lead_to_1
+car's I_Con_lead_to_1
+control I_Con_lead_to_1
+panel E_Con_lead_to_1
+. O
+

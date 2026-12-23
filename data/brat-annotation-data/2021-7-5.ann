@@ -1,0 +1,6 @@
+T1	Con 19 27	stealing
+T2	Veh 30 53	luxury Mercedes vehicle
+T3	Con 148 154	thefts
+T4	AM 343 348	relay
+R1	lead_to Arg1:T4 Arg2:T1
+R2	lead_to Arg1:T4 Arg2:T3

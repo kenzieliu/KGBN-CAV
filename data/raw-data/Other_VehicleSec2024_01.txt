@@ -1,0 +1,1 @@
+False sensor readings can lead an autonomous vehicle's controller to act on an inaccurate estimate of its motion. AVMON checks whether the reported state is consistent with the vehicle's control inputs and predicted behavior. Researchers evaluated the monitor in simulation and on a radio-controlled car, where it detected manipulated sensor data in real time.

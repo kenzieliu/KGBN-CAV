@@ -1,0 +1,8 @@
+T1	Ide 0 4	Ford
+T2	Com 90 94	fobs
+T3	Ide 150 154	Ford
+T4	Com 245 252	car fob
+T5	Con 431 452	keyless car thieves f
+T6	Con 456 483	gaining unauthorized access
+R1	related_to Arg1:T2 Arg2:T1
+R2	related_to Arg1:T4 Arg2:T3

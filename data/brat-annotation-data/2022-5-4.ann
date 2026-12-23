@@ -1,0 +1,25 @@
+T1	Com 4 25	keyless entry systems
+T2	Ide 114 118	Ford
+T3	Com 192 199	key fob
+T4	AM 200 212	relay attack
+T5	Com 218 238	keyless entry system
+T6	Con 396 406	car thefts
+T7	Ide 491 495	Ford
+T8	Com 584 591	key fob
+T9	AM 592 605	relay attacks
+T10	CoA 634 655	authentication system
+T11	Com 705 708	key
+T12	CoA 822 843	authentication system
+T13	Com 911 918	key fob
+T14	Com 1056 1059	key
+T15	Com 1255 1258	key
+T16	AM 1453 1470	man-in-the-middle
+T17	CoA 1562 1565	NFC
+T18	Com 1617 1629	radio signal
+R1	suffer Arg1:T3 Arg2:T4
+R2	lead_to Arg1:T4 Arg2:T6
+R3	suffer Arg1:T5 Arg2:T4
+R4	suffer Arg1:T8 Arg2:T9
+R5	mitigates Arg1:T10 Arg2:T9
+R6	mitigates Arg1:T12 Arg2:T9
+R7	mitigates Arg1:T17 Arg2:T16

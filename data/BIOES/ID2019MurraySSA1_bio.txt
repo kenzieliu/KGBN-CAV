@@ -1,0 +1,37 @@
+Influencing B_Con
+the I_Con
+driving I_Con
+behavior E_Con
+of O
+an O
+autonomous O
+car O
+by O
+manipulating O
+navigation O
+signals O
+. O
+
+Spoofing S_AM_M_m
+wrong O
+position B_Con_lead_to_1
+offset E_Con_lead_to_1
+of O
+the O
+GNSS B_Com_suffer_1
+signals E_Com_suffer_1
+. O
+
+Vehicle O
+drove B_Con_lead_to_1
+of I_Con_lead_to_1
+the I_Con_lead_to_1
+streets E_Con_lead_to_1
+by O
+4m O
+of O
+the O
+original O
+position O
+. O
+

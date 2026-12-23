@@ -1,0 +1,1 @@
+Researchers identified CVE-2024-39081 in a Bluetooth tire pressure monitoring system in October 2024. Interference with messages between the sensor system and its app could change displayed readings and trigger false warnings, leaving drivers uncertain about actual tire conditions.

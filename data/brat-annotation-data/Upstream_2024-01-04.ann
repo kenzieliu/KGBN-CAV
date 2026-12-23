@@ -1,0 +1,8 @@
+T1	Vul 2 21	configuration issue
+T2	Com 66 76	head units
+T3	Ide 85 115	Japanese vehicle manufacturers
+T4	Vul 128 142	CVE-2024-39339
+T5	Con 150 190	expose diagnostic traces and system logs
+T6	Con 192 280	Personal information and passwords associated with the head unit could also be disclosed
+R1	hasVulnerability Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T2 Arg2:T4

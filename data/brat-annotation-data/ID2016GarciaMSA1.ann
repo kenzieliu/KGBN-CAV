@@ -1,0 +1,23 @@
+T1	Com 12 15	ECU
+T2	Com 20 24	Chip
+T3	Com 42 46	Chip
+T4	Com 55 58	ECU
+T5	Con 60 76	Information Gain
+T6	Com 80 84	Chip
+T7	Com 89 92	ECU
+T8	Com 112 120	Firmware
+T9	Com 132 140	Firmware
+T10	Com 157 174	global master key
+T11	AM 178 197	Reverse Engineering
+T12	Com 205 213	Firmware
+T13	AM 215 234	Reverse Engineering
+T14	Com 242 250	Firmware
+T15	Con 252 274	Reading the Master Key
+T16	AM 276 295	Reverse engineering
+T17	Com 303 326	algorithm for unlocking
+T18	Con 340 357	Unlocking the car
+R1	suffer Arg1:T12 Arg2:T11
+R2	lead_to Arg1:T13 Arg2:T15
+R3	suffer Arg1:T14 Arg2:T13
+R4	lead_to Arg1:T16 Arg2:T18
+R5	suffer Arg1:T17 Arg2:T16

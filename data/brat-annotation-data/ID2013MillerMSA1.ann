@@ -1,0 +1,23 @@
+T1	Com 11 23	CAN messages
+T2	Com 25 37	CAN messages
+T3	AV 69 72	OBD
+T4	Con 109 135	Obtainment of CAN messages
+T5	AM 137 156	Reverse Engineering
+T6	Com 157 176	Lane Keeping System
+T7	Com 177 189	CAN messages
+T8	AM 191 210	Reverse Engineering
+T9	Com 235 254	Lane Keep Assistant
+T10	Con 256 272	Information Gain
+T11	Com 276 302	Lane Keeping Functionality
+T12	Con 304 325	Steering intervention
+T13	AM 329 335	replay
+T14	Com 345 357	CAN messages
+T15	Com 365 387	Lane Keeping Assistant
+R1	hasInterface Arg1:T2 Arg2:T3
+R2	suffer Arg1:T7 Arg2:T5
+R3	consists_of Arg1:T7 Arg2:T6
+R4	lead_to Arg1:T8 Arg2:T10
+R5	suffer Arg1:T9 Arg2:T8
+R6	lead_to Arg1:T13 Arg2:T12
+R7	suffer Arg1:T14 Arg2:T13
+R8	consists_of Arg1:T14 Arg2:T15

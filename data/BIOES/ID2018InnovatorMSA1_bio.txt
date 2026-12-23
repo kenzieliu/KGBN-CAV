@@ -1,0 +1,76 @@
+USB O
+Malware O
+attack O
+enables O
+attackers O
+to O
+extract B_Con
+private I_Con
+data E_Con
+from O
+the O
+Infotainment B_Com
+system E_Com
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+Infotainment S_Com_suffer_1
+. O
+
+Acquiring O
+information O
+about O
+Infotainment S_Com
+functions O
+. O
+
+A O
+maliciously O
+crafted O
+USB O
+device O
+plugged O
+into O
+a O
+vehicle O
+can O
+infect O
+the O
+infotainment B_Com
+system E_Com
+with O
+malware O
+. O
+
+Misusing O
+SMS B_Com
+service E_Com
+to O
+extract B_Con
+information E_Con
+. O
+
+When O
+a O
+phone O
+is O
+connected O
+to O
+the O
+infotainment B_Com
+system E_Com
+, O
+the O
+virus O
+can O
+read O
+the O
+phone's O
+SMS O
+and O
+other O
+private O
+data O
+. O
+

@@ -1,0 +1,8 @@
+T1	Com 45 61	third party tool
+T2	Com 67 77	OBD Dongle
+T3	Com 79 92	alarm systems
+T4	AM 135 148	Eavesdropping
+T5	Com 149 160	TPMS sensor
+T6	Com 167 178	TPMS sensor
+T7	Con 245 296	False pressure and temperature values are displayed
+R1	suffer Arg1:T5 Arg2:T4

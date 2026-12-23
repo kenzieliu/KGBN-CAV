@@ -1,0 +1,31 @@
+Relay B_AM_suffer_1
+attack E_AM_suffer_1
+on O
+keyless B_Com_suffer_1
+entry I_Com_suffer_1
+system E_Com_suffer_1
+of O
+at O
+least O
+65 O
+vehicles O
+. O
+
+Relay B_AM_M_m
+Attack E_AM_M_m
+on O
+Keyless B_Com_suffer_1
+Entry I_Com_suffer_1
+System E_Com_suffer_1
+. O
+
+Vehicles O
+were O
+stolen S_Con_lead_to_1
+. O
+
+Thieves O
+were O
+caught O
+. O
+

@@ -1,0 +1,605 @@
+Sniffing the Wi-Fi connection .	S_AM_M_m O S_Com_suffer_1 O O
+The researchers found that the Viper mobile app,was connecting to two different servers -- one used by Viper , and another run by Calamp .	O O O O O B_Com I_Com O O O O O O O O O O S_Com O O O O O S_Ide_related_to_1 O
+Access to V850 .	O O S_Com O
+Vehicle was stolen .	O O S_Con_lead_to_1 O
+Breaking defended and undefended networks .	B_Con I_Con I_Con I_Con E_Con O
+Attacks are affecting the reception of data pakets for jamming attacks .	O O B_Con_M_m I_Con_M_m I_Con_M_m I_Con_M_m I_Con_M_m E_Con_M_m O B_AM_lead_to_1 E_AM_lead_to_1 O
+Sending of any CAN messages possible due to full control over ECU .	O O O O O O O O O O O S_Com O
+The malware infected Windows systems and disrupted some of the company's operations , such as email management .	O O O B_Com E_Com O O O O O O O O O O O O O
+Spoofing Messages to CAN network .	S_AM_M_m O O S_Com_suffer_1 O O
+A vulnerability ( CVE-2021-45046) was disclosed in Apache Log4j , a Java-based logging utility .	O O O O O O O B_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O O O O O O
+Vehicle diagnostics tool can be compromized in such a way that it can infect multiple vehicles to which the tool is connected .	O B_Com E_Com O O O O O O O O O O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O O O O
+Manipulation of communication logging .	B_Con I_Con I_Con E_Con O
+The vulnerability could potentially allow an attacker to read arbitrary files from Blackberry's QNX SDP and run arbitrary executables with the web server's privileges .	O O O O O O O O B_Con I_Con E_Con O O B_Com_related_to_1 E_Com_related_to_1 O B_Con I_Con E_Con O O B_Com O O O
+User accounts were acquired .	B_Con I_Con I_Con E_Con O
+Hyundai came up with a $170 security kit to deal with the issue .	S_Ide_related_to_1 O O O O O B_CoA_mitigates_1 E_CoA_mitigates_1 O O O O O O
+Exploitation of weak secret keys by cryptoanalysis of the Megamos cipher .	O O B_Vul I_Vul E_Vul O O O O B_Com E_Com O
+Once disabled , the thieves can easily gain access , unlock doors , start the engine , and steal it .	O O O O O O O B_Con E_Con O B_Con E_Con O B_Con I_Con E_Con O O S_Con O O
+The ANPR camera system's internal management dashboard was left unsecured and could have been accessed by simply entering its IP address into a web browser .	O S_Com B_Com O B_Com I_Com E_Com O O O O O O O O O O O O O O O O O O O
+The Head Unit HU_NBT (aka Infotainment ) component on BMW i Series , BMW X Series , BMW 3 Series , BMW 5 Series , and BMW 7 Series vehicles produced in 2012 through 2018 allows a remote attack via Bluetooth when in pairing mode , leading to a Head Unit reboot .	O B_Com_M_m I_Com_M_m E_Com_M_m O S_Com_M_m O O O B_Veh_M_m I_Veh_M_m E_Veh_M_m O B_Veh_M_m I_Veh_M_m E_Veh_M_m O B_Veh_M_m I_Veh_M_m E_Veh_M_m O B_Veh_M_m I_Veh_M_m E_Veh_M_m O O B_Veh_M_m I_Veh_M_m I_Veh_M_m E_Veh_M_m O O O O O O O O O O S_AV_hasInterface_m O O O O O O O O B_Con I_Con E_Con O
+CAN messages was captured via connection to OBD .	B_Com E_Com O O O O O S_AV O
+It was reported that the thieves were using relay technology that dramatically improved the experience of drivers and also allowed criminals to exploit weaknesses in electronic security .	O O O O O O O O S_AM_M_m O O O O O O O O O O O O O O O O O O O
+Parts manufacturer Gedia Automotive Group , has been forced to shut down its IT systems and send staff home due to a massive cyber attack .	O O B_Ide_related_to_1 I_Ide_related_to_1 E_Ide_related_to_1 O O O O O B_Con I_Con I_Con I_Con E_Con O O O O O O O O O O O
+The vulnerability , in which a race condition occurs while calling user space input-output-control from two different threads , can cause issues in video related to the infotainment system .	O O O O O O B_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O O O O O O O O O O O O O O B_Com E_Com O
+Setting EBP into Bootrom Mode .	O S_Com O O O O
+Attacking Deep Neural Networks with Adversarial Examples .	O B_Com I_Com E_Com O O O O
+An issue was discovered on Realtek RTL8195AM , RTL8711AM , RTL8711AF , and RTL8710AF devices .	O O O O O S_Ide_M_m S_Com_M_m O S_Com_M_m O S_Com_M_m O O S_Com_M_m O O
+Spoofing GPS data to Tesla Model 3 and Tesla Model S to influence the driving behavior of the vehicles .	S_AM_M_m B_Com_M_1 E_Com_M_1 O B_Veh_consists_of_1 I_Veh_consists_of_1 E_Veh_consists_of_1 O B_Veh_consists_of_1 I_Veh_consists_of_1 E_Veh_consists_of_1 O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O
+Hackers were believed to have used relay devices to hack and steal BMWs and Mercedes vehicles during a spate of keyless car thefts across the UK’s Hampshire district .	O O O O O O O O O O O O S_Veh_consists_of_1 O B_Veh_consists_of_1 E_Veh_consists_of_1 O O O O B_Con I_Con E_Con O O O O O O
+SMS messages can be used in insecure OBD Dongle to send malicious CAN commands to the vehicle .	B_Com E_Com O O O O O B_Com E_Com O O O O O O O O O
+Automated attacks influence robotic vehicles .	O O O B_Veh E_Veh O
+AVMON checks whether the reported state is consistent with the vehicle's control inputs and predicted behavior .	S_CoA_mitigates_1 O O O O O O O O O O O O O O O O
+Obtainment of CAN messages .	O O B_Com E_Com O
+Misleading the detector of traffic sign and face recognition .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O B_Com I_Com I_Com I_Com E_Com O
+Internal Collision Attacks: Find internal collisions in a cipher by analyzing energy absorption or electromagnetic radiation .	O O O O O O O O S_Com_suffer_1 O O O O O O O O
+Car theft or break-ins. Tracking , starting , and stopping a vehicle remotely of ex-girlfriends car .	B_Con_lead_to_1 E_Con_lead_to_1 O O S_Con O S_Con O O B_Con I_Con I_Con E_Con O O O O
+The thieves had to drive the vehicles non-stop to their destination directly and had to leave the engine on even when refueling .	O O O O O O O O O O O O O O O O O S_Com O O O O O
+The OPS said vehicle thefts usually happened in one of two ways: The driver-side door was mechanically breached , at which point thieves accessed the vehicle’s engine control module ( ECM ) port to reprogram a new key .	O O O O O O O O O O O O O O O O O O O O O O O O O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O S_Com_consists_of_1 O O O O O O S_Com_consists_of_1 O
+Car theft .	B_Con_lead_to_1 E_Con_lead_to_1 O
+ELM327 OBD2 Bluetooth device misused to send malicious messages via OBD to trigger vehicle functions .	O O O O O O O O O O S_AV O B_Con I_Con E_Con O
+In September 2024 , researchers in China demonstrated that a Bluetooth Low Energy relay could undermine proximity checks between a vehicle and its authorized PhoneKey .	O O O O O O O O O O B_AM_M_m I_AM_M_m I_AM_M_m E_AM_M_m O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O O O S_Com_M_1 O
+Key fob spoofing attack unlocks car in a few minutes .	B_Com_suffer_1 E_Com_suffer_1 B_AM_M_1 E_AM_M_1 B_Con_lead_to_1 E_Con_lead_to_1 O O O O O
+Steering intervention by spoofing a valid CAN message of the Intelligent Parking System .	B_Con_lead_to_1 E_Con_lead_to_1 O S_AM_M_m O O B_Com_M_1 E_Com_M_1 O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O
+Criminals have been exploiting technology to get into cars and drive them away without using a physical key fob in Cheshire , UK .	O O O O O O O O O O O O O O O O O B_Com E_Com O O O O O
+Replay CAN message on the bus .	S_AM_M_m S_Com O O O S_Com_suffer_1 O
+The device , examples of which police have confiscated , intercepts the signals sent by the key fob while looking for the linked car , allowing criminals to open it and steal the contents or even the vehicle itself .	O O O O O O O O O O O O O O O O B_Com E_Com O O O O O O O O O O O O O B_Con I_Con E_Con O O O O O O
+A CVE-352 Cross-Site Request Forgery ( CSRF ) vulnerability exists that could allow an attacker to impersonate the user or carry out actions on their behalf when crafted malicious parameters are submitted in POST requests sent to the charging station web server .	O S_Vul_hasVulnerability_1 B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O S_Vul_hasVulnerability_1 O O O O O O O O O B_Con I_Con E_Con O O O O O O O O O O O O O O B_AV_hasInterface_1 E_AV_hasInterface_1 O O O B_Com_M_m I_Com_M_m I_Com_M_m E_Com_M_m O
+Access to CAN via OBD .	O O S_Com_suffer_1 O S_AV_based_on_1 O
+Firmware functions could be identified .	S_Com O O O O O
+Car thieves in a Birmingham road hacked and stole a Mercedes C Class Coupe using a relay attack station , despite not having the keys .	O O O O O O O O S_Con O B_Veh_consists_of_1 I_Veh_consists_of_1 I_Veh_consists_of_1 E_Veh_consists_of_1 O O O O O O O O O O O O
+Vehicle could not be started .	B_Con I_Con I_Con I_Con E_Con O
+Among the stolen vehicles were 23 vans .	O O S_Con O O O O O
+Researchers from IoT security firm Vdoo disclosed a new set of critical vulnerabilities in a Realtek Wi-Fi module .	O O O O O S_Ide O O O O O O O O O S_Ide_related_to_1 B_Com_related_to_1 E_Com_related_to_1 O
+The issue affected owners of various Mazda vehicles with model years ranging from 2014 to 2017 that were tuned in to the station .	O O O O O O S_Ide_related_to_1 O O O O O O O O O O O O O O O O O
+Adversarial examples are used to trigger the Autowiper function in a Tesla .	O O O O O O O B_Com E_Com O O O O
+Eavesdropping of the communication between the transponder and the antenna / immobilizer .	S_AM_M_m O O O O O S_Com_suffer_1 O O S_Com_suffer_1 O S_Com_suffer_1 O
+The network nodes interpret the network as occupied and therefore cannot send any data .	O O O O O O O O O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Execution of Trivial Jamming Attack .	O O B_AM_lead_to_1 I_AM_lead_to_1 E_AM_lead_to_1 O
+Two vulnerabilities were found on a Vehicle Parking Management System .	O O O O O O B_Com_M_1 I_Com_M_1 I_Com_M_1 E_Com_M_1 O
+Colorado State University researchers found that wireless connections on electronic logging devices could expose trucks to unauthorized control .	O O O O O O B_AV_hasInterface_1 E_AV_hasInterface_1 O B_Com_M_1 I_Com_M_1 E_Com_M_1 O O S_Veh_consists_of_1 O B_Con E_Con O
+The results highlight that the more complex an ECU is , the more vulnerabilities exist in it and the percentage of the high risk vulnerabilities rises .	O O O O O O O O S_Com O O O O O O O O O O O O O O O O O O
+Researchers at the Ubiquitous System Security Lab of Zhejiang University and the University of Michigan's Security and Privacy Research Group found a way to blind autonomous vehicles to obstacles using simple audio signals .	O O O O O O O O O O O O O O O O O O O O O O O O B_Con I_Con I_Con I_Con E_Con O O O O O
+The flaws found in the Realtek RTL8710C Wi-Fi, which is in use in the automotive industry , affect all embedded and IoT devices that use the component to connect to Wi-Fi networks .	O O O O O S_Ide_related_to_1 B_Com_related_to_1 O O O O O O O O O O O O O O O O O O O O O O O O O O
+The researcher was able to access the server by registering with a non-existent Daimler corporate email and decided to share the information on multiple file sharing sites .	O O O O O O O O O O O O O S_Ide O O O O O O O O O O O O O O
+Unlock voice controlled cars and start engine .	S_Con O O O O B_Con E_Con O
+Firmware of the navigation device could be changed .	S_Com_consists_of_1 O O S_Com_consists_of_1 O O O S_Con O
+Getting Access via Internet to the Web/telnet console ( Root Shell ) and Getting Access via the SMS Administration Interface by establishing a 2G connection .	O O O O O O B_Com E_Com O O O O O O O O O B_Com I_Com E_Com O O O O O O
+Relay attack on keyless entry system of 100 Toyota and Lexus vehicles .	B_AM_M_m E_AM_M_m O B_Com_M_1 I_Com_M_1 E_Com_M_1 O O S_Ide_related_to_1 O S_Ide_related_to_1 O O
+Starting and stopping the engine .	B_Con I_Con I_Con I_Con E_Con O
+Root access to the infotainment system .	B_Con_lead_to_1 E_Con_lead_to_1 O O B_Com_suffer_1 E_Com_suffer_1 O
+Obtaining the MAC .	B_Con I_Con E_Con O
+The tests involved a 2016 Model S and Model X that used camera systems supplied by Mobileye Inc .	O O O O O B_Veh_M_m E_Veh_M_m O B_Veh_M_m E_Veh_M_m O O B_Com_M_m E_Com_M_m O O B_Ide_related_to_1 E_Ide_related_to_1 O
+Unlocking the door locks by replaying the unlocking routine between the smartphone app and the backend server of the vehicle manufacturer .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O S_AM_M_m O B_Com_suffer_1 E_Com_suffer_1 O O B_Com E_Com O O B_Com O O O O O O
+Using the same credentials as the app , the researchers were also able to log in and gain complete access to the Calamp server .	O O O O O O O O O O O O O O O O O O O O O O B_Com E_Com O
+They communicated with the Mercedes backend servers and spoofed legitimate requests of Mercedes App users correlated to a different car .	O O O O B_Com I_Com E_Com O O O O O B_Com E_Com O O O O O O O
+Obtainment of CAN messages .	O O S_Com O O
+Activation of different services ( Start/Stop of charging , air conditioning , ...) by spoofing of messages .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O B_Com E_Com O O O S_AM_M_m O O O
+Extracting the Pre-Shared-Key of the Wi-Fi connection by brute force attack .	O O S_Com_M_m O O S_Com_consists_of_1 O O B_AM_suffer_1 I_AM_suffer_1 E_AM_suffer_1 O
+Improper input validation vulnerability in Tizen bootloader prior to Firmware update JUL-2021 Release allows arbitrary code execution using param partition in wireless firmware download mode .	B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O B_Com_M_1 E_Com_M_1 O O O O O O O B_Con I_Con E_Con O B_AV_hasInterface_1 E_AV_hasInterface_1 O O O O O O
+Software attack: Key derivation algorithm could be identified .	B_AM_suffer_1 O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O
+Spoofing GPS signal .	S_AM_suffer_1 S_Com_suffer_1 O O
+Identified browser vulnerability was exploited by a memory corruption bug .	O S_Com_hasVulnerability_1 O O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Car theft or break-ins. Relay attack on keyless entry system of seven vehicle models .	B_Con_lead_to_1 E_Con_lead_to_1 O O B_AM_M_m E_AM_M_m O B_Com_suffer_m I_Com_suffer_m E_Com_suffer_m O O O O O
+Car theft .	B_Con_lead_to_1 E_Con_lead_to_1 O
+A study combined trust assessments with a controller that adjusts vehicle motion when a threat is detected .	O O O B_CoA_mitigates_1 E_CoA_mitigates_1 O O B_CoA_mitigates_1 I_CoA_mitigates_1 I_CoA_mitigates_1 I_CoA_mitigates_1 I_CoA_mitigates_1 I_CoA_mitigates_1 I_CoA_mitigates_1 I_CoA_mitigates_1 I_CoA_mitigates_1 E_CoA_mitigates_1 O
+Thus , vehicles can be tracked and immobilized by an attacker .	O O O O O S_Con O S_Con O O O O
+The attackers penetrated the company's backup files , deleted , and encrypted them .	O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O O O O
+According to the police , thieves were able to gain access to vehicles by redirecting the wireless signal from a car’s key fob .	O O O O O O O O O O O O O O O O O O O O O B_Com_related_to_1 E_Com_related_to_1 O
+The attack is also valid for the Mercedes-Benz infotainment system , though with fewer potentially damaging consequences .	O O O O O O O S_Ide_related_to_1 B_Com_related_to_1 E_Com_related_to_1 O O O O O O O O
+Vehicle was stolen .	O O S_Con_lead_to_1 O
+Obtain any car's vehicleHealthReports list , get access to vehicleHealthReport details of any car ( date of the report , mileage , full diagnostics details of the car and more ) . During a security investigation of Skoda mobile app API , the health report generation function can be attacked by a denial of service attack .	B_Con I_Con I_Con E_Con O O B_Con I_Con I_Con I_Con E_Con O O O O O O O O O O O O O O O O O O O O O O O O O O S_Ide_related_to_1 B_Com_M_m I_Com_M_m E_Com_M_m O O B_Com_M_m I_Com_M_m I_Com_M_m E_Com_M_m O O O O O B_AM_suffer_1 I_AM_suffer_1 I_AM_suffer_1 E_AM_suffer_1 O
+In June 2024 , ransomware interrupted a US software provider whose dealership management platform served about 15,000 dealers .	O O O O S_AM_M_1 O O B_Ide_related_to_1 I_Ide_related_to_1 E_Ide_related_to_1 O B_Com_M_m I_Com_M_m E_Com_M_m O O O O O
+Spoofing of steering commands .	S_AM_lead_to_1 O O O O
+Croydon , London’s local police reported an increased number of car theft cases using relay devices .	O O O O O O O O O O B_Con E_Con O O O O O
+They identified a lack of access control for Ferrari and could create , modify , and delete employee administrator accounts and modify Ferrari-owned web pages through the content management system .	O O O B_Vul_related_to_1 I_Vul_related_to_1 I_Vul_related_to_1 E_Vul_related_to_1 O S_Ide_related_to_1 O O S_Con O S_Con O O B_Con I_Con I_Con E_Con O B_Con I_Con I_Con E_Con O O B_Com I_Com E_Com O
+The hacker demonstrated two methods to do it: The first method is to replace the LBC (Lithium Battery Control ) ECU into the new battery .	O O O O O O O O O O O O O O O S_Com O I_Com E_Com O O O O O O O
+Spoofing CAN messages to internal networks by spoofing commands via Bluetooth connection .	S_AM_suffer_1 S_Com_suffer_1 O O O O O S_AM_based_on_1 O O B_AV_based_on_1 E_AV_based_on_1 O
+The vulnerability can potentially lead to local escalation of privilege where user execution privileges are usually needed .	O O O O O O B_Con I_Con I_Con E_Con O O O O O O O O
+A vehicle localization system using Normal Distributions Transform relied heavily on nearby structures in a stored LiDAR map .	O B_Com_hasVulnerability_1 I_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+The researcher demonstrated that Li Xiang One recognized a projected picture of a car as an actual vehicle and a projected human figure as a human .	O O O O B_Veh I_Veh E_Veh O O O O O O O O O O O O O O O O O O O O
+Among the millions of endpoints in a connected car's ecosystem , analysts found 29 potential cybersecurity attack vectors and ranked five as the highest risks , which derived from the use of connected cars in satellite , cellular , Wi-Fi, Bluetooth , RDS , eSIM-based telematics , and other types of connectivity to send and receive data .	O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O S_AV O S_AV O O S_AV O S_AV O B_AV E_AV O O O O O O O O O O O O
+Malware Integration .	B_Con E_Con O
+Unlocking the car .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+The operator brought in security specialists and worked with authorities to determine which records were affected and limit further exposure .	O O B_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA I_CoA E_CoA O
+Accessing Smart Alarm system with user smartphone .	O B_Com I_Com E_Com O B_Com E_Com O
+Approximately 80,000 vehicles were stolen in 2021 in Canada , according to Équité Association , an organization which analyzes auto thefts across Canada .	O O B_Con I_Con E_Con O O O O O O O O O O O O O O B_Con E_Con O O O
+The main MiCODUS MV720 GPS tracker web server has an authenticated insecure direct object reference vulnerability on endpoint and parameter device IDs , which accept arbitrary device IDs without further verification .	O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O B_Com_M_m O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O O O B_Con I_Con I_Con I_Con I_Con I_Con E_Con O
+Spoofing messages in the same cycle as the regular message .	S_AM O O O O O O O O O O
+Other vehicles targeted were Toyota Innova and Honda .	O O O O B_Veh E_Veh O S_Ide O
+One of the wireless interfaces in MiR200 and MiR100 robots , come with a pre-configured Wi-Fi mode that has well known credentials .	O O O B_Com_M_m E_Com_M_m O S_Veh_consists_of_1 O S_Veh_consists_of_1 O O O O O O B_Com_M_m E_Com_M_m O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+The build relies on a CANserver , an ESP32-based device specifically built for hooking up to the CAN bus on Tesla vehicles and sharing the data externally .	O O O O O S_Com O O B_Com E_Com O O O O O O O B_Com_related_to_1 E_Com_related_to_1 O S_Ide_related_to_1 O O O O O O O
+Researchers disclosed two flaws in an Indian motorcycle manufacturer's companion app in April 2024 .	O O B_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O B_Ide_related_to_1 I_Ide_related_to_1 O B_Com_M_m E_Com_M_m O O O O
+Second-hand Tesla owners are jailbreaking the vehicles’ software in order to restore features like autopilot and supercharging that Tesla remotely disabled after the vehicle’s warranty and/or ownership changed .	O S_Ide O O O O O O O O O B_Con E_Con O O O O O O O O O O O O O O O O
+Most dongles didn’t filter out undefined CAN messages , making them vulnerable to undefined malicious CAN injections .	O S_Com_hasVulnerability_1 B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O O O O O
+Adversarial examples can be used to mislead traffic sign recognition .	O O O O O O O B_Com I_Com E_Com O
+Manipulation of Routing Tables .	B_Con I_Con I_Con E_Con O
+A hacker , recognized as Radoslav Gerganov , gained access to a Hyundai Tucson's head unit and was able to add and delete features from the system .	O O O O O O O O O O O O B_Veh_consists_of_1 E_Veh_consists_of_1 B_Com_consists_of_1 E_Com_consists_of_1 O O O O B_Con I_Con I_Con E_Con O O O O
+Three vulnerabilities were found in the oretnom23 automotive shop management system v1.0, allowing attackers to change the admin password , dump all database credentials and gain admin access and view internal data .	O O O O O O B_Com_hasVulnerability_m I_Com_hasVulnerability_m I_Com_hasVulnerability_m I_Com_hasVulnerability_m E_Com_hasVulnerability_m O O O O B_Con I_Con I_Con E_Con O B_Con I_Con I_Con E_Con O B_Con I_Con E_Con O B_Con I_Con E_Con O
+A vulnerability was found in NVIDIA chip series , among which was the Jetson AGX Xavier™ series , a chip used in the automotive industry , where an error in the IOMMU configuration may allow an unprivileged attacker with physical access to the board direct read or write access to the entire system address space through the PCI bus .	O O O O O B_Com E_Com O O O O O O B_Com I_Com E_Com O O O O O O O O O O O O O O O B_Com E_Com O O O O O O O O O O O B_Con I_Con I_Con I_Con E_Con O O O O O O O O B_Com E_Com O
+Seven vulnerabilities were found on Qualcomm Snapdragon chips .	O O O O O S_Ide_M_m B_Com_M_m E_Com_M_m O
+The disruption spread to administrative , sales and financial operations .	O B_Con I_Con I_Con O O I_Con I_Con I_Con E_Con O
+Access to the car .	B_Con I_Con I_Con E_Con O
+Influencing the driving behavior of an autonomous car by manipulating navigation signals .	B_Con I_Con I_Con E_Con O O O O O O O O O
+Key fob commands can be read and analyzed .	B_Com E_Com O O O O O O O
+An issue was discovered in Insyde InsydeH2O with kernel 5.0 through 5.5. DMA attacks on the VariableRuntimeDxe shared buffer used by SMM and non-SMM code could cause TOCTOU race-condition issues that could lead to corruption of SMRAM and escalation of privileges .	O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O B_Com_M_m E_Com_M_m O O O O O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O B_Con I_Con E_Con O O O O B_Con I_Con E_Con O B_Con I_Con E_Con O
+Researchers found an exploitable code execution vulnerability in the web-based management of WAGO's programmable automation controllers , used in the automotive industry .	O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O B_Com_M_1 E_Com_M_1 O O B_Com_M_m I_Com_M_m E_Com_M_m O O O O O O O
+Researchers found a vulnerability in Intel Processors that could affect cars and embedded systems .	O O O O O B_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O O O O O O O O
+The attacker could then , for example , send incorrect information to the backend about the vehicle's location .	O O O O O O O O O O O O O S_Com O O O O O
+Successful attacks on Faster RCNN ( can be generalized to YOLO 9000). Successful attacks with large pertubations ( can be transferred to the real world). Simple defense mechanisms cannot detect adversarial attacks .	O O O B_Com_M_m E_Com_M_m O O O O O B_Com_M_m O O O O O O O O O O O O O O O O O O O B_AM_M_m E_AM_M_m O
+Reverse Engineering of the Cipher .	B_AM_M_m E_AM_M_m O O S_Com_suffer_1 O
+Influencing the driving behavior of an autonomous car by manipulating navigation signals .	B_Con I_Con I_Con E_Con O O O O O O O O O
+Steering intervention by spoofing of a valid CAN message of the parking assistance system .	B_Con_lead_to_1 E_Con_lead_to_1 O S_AM_M_m O O O S_Com_suffer_1 O O O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O
+Sniffing CAN traffic .	S_AM_suffer_1 O O O
+The vehicle , engineered to do as the key fob says , opens the door , allowing the thieves to either take the car’s content or , in some cases , the vehicle itself .	O O O O O O O O B_Com E_Com O O O O O O O O O O O B_Con I_Con I_Con E_Con O O O O O O O O O O
+Vehicle theft by using RollJam device to spoof the key fob .	B_Con E_Con O O O O O O O B_Com E_Com O
+Relay attack on keyless entry system of several vehicles .	B_AM_suffer_1 E_AM_suffer_1 O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O
+A Canadian company hacked Tesla’s software , and it is now offering some of its Tesla software performance upgrades at a discount .	O O O O O S_Com_related_to_1 O O O O O O O O O S_Ide_related_to_1 S_Com_related_to_1 O O O O O O
+Reverse Engineering message protocol .	B_AM_suffer_1 E_AM_suffer_1 B_Com_suffer_1 E_Com_suffer_1 O
+Manipulating a car by compromizing component connections .	B_Con I_Con E_Con O O O O O
+) Tesla Model X vehicles before 2020-11-23 do not perform certificate validation during an attempt to pair a new key fob with the body control module ( BCM ). This allows an attacker ( who is inside a vehicle , or is otherwise able to send data over the CAN bus ) to start and drive the vehicle with a spoofed key fob .	O B_Veh_M_m I_Veh_M_m E_Veh_M_m O O O B_Vul_hasVulnerability_m I_Vul_hasVulnerability_m I_Vul_hasVulnerability_m I_Vul_hasVulnerability_m E_Vul_hasVulnerability_m O O O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O O B_Com_M_m I_Com_M_m E_Com_M_m O S_Com_M_m O O O O O O O O O O O O O O O O O O O O O B_AV_hasInterface_m E_AV_hasInterface_m O O B_Con I_Con I_Con I_Con E_Con O O O O O O
+Steering intervention by replay of valid CAN messages of the Lane Keeping Assistant .	B_Con_lead_to_1 E_Con_lead_to_1 O S_AM_M_m O O B_Com_M_1 E_Com_M_1 O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O
+Monitoring BIOS measurements .	O B_Com E_Com O
+Sporadic Partial Jamming Attack to disrupt the WAVE ( Wireless Access in Vehicular Environments ) Standard network .	B_AM_suffer_m I_AM_suffer_m I_AM_suffer_m E_AM_suffer_m O O O S_Com_suffer_1 O B_Com_suffer_1 E_Com_suffer_1 O O O O O O O
+Identification of Denial-of-Service-Vulnerabilities in the 802.11 Protocol .	O O S_Vul_hasVulnerability_1 O O B_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O
+Reverse Engineering Infotainment .	B_AM_suffer_1 E_AM_suffer_1 S_Com_suffer_1 O
+Lane detection models made errors when exposed to misleading luminous road markings in low light .	B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 B_Con_lead_to_1 E_Con_lead_to_1 O O O B_AM_M_m I_AM_M_m I_AM_M_m E_AM_M_m O O O O
+The ransomware operators behind Conti ransomware claimed that they breached the Volkswagen Group .	O O O O O O O O O O O B_Ide E_Ide O
+Unauthorized start/stop video stream of rear camera .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O
+Sending remote commands to the CAN bus possible .	O O O O O B_Com_suffer_1 E_Com_suffer_1 O O
+The device can be found on the dark web and is marketed for €5,000. Several keyless entry pickup trucks were stolen in Port Hope and Lindsay , Ontario , Canada .	O O O O O O O O O O O O O O O B_Com E_Com O O O S_Con_lead_to_1 O O O O O O O O O O
+The MQTT messages sent by the vehicles or the backend are not encrypted or authenticated .	O B_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O O O O O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+US safety advocates argue that Hyundai and Kia's anti-theft upgrade patch released on February 14 , aimed at fighting car theft incidents , is insufficient .	O O O O O S_Ide O S_Ide B_CoA I_CoA E_CoA O O O O O O O O B_Con E_Con O O O O O
+Reverse Engineering Firmware .	B_AM_suffer_1 E_AM_suffer_1 S_Com_suffer_1 O
+Version 0.5 of the GARO WALLBOX GLB+ T2EV7 exposes a cross-site scripting flaw in the software update settings .	O O O O S_Ide_M_m I_Com_M_1 I_Com_M_1 E_Com_M_1 O O B_Vul_hasVulnerability_m I_Vul_hasVulnerability_m E_Vul_hasVulnerability_m O O B_Com_hasVulnerability_1 I_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O
+The Michigan State Police bulletin said hundreds of Fiat-Chrysler vehicles have been stolen .	O O O O O O O O B_Veh_consists_of_1 E_Veh_consists_of_1 O O S_Con O
+Relay attack on keyless entry system of a BMW and an Audi .	B_AM_suffer_1 E_AM_suffer_1 O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O O O O
+The combination of this vulnerability with the lack of wireless network protection exposes all transferred car data to the public .	O O O O O O O B_Vul I_Vul I_Vul I_Vul E_Vul B_Con I_Con I_Con I_Con I_Con I_Con I_Con E_Con O
+Engine and brakes could be disabled .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+In June 2024 , a researcher reported CVE-2024-35213 in the SGI image codec of a platform used to build automotive applications .	O O O O O O O S_Vul_hasVulnerability_1 O O B_Com_hasVulnerability_1 I_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O O B_Com I_Com I_Com I_Com I_Com E_Com O
+Tesla Model X vehicles before 2020-11-23 have key fobs that rely on five VIN digits for the authentication needed for a body control module ( BCM ) to initiate a Bluetooth wake-up action .	B_Veh_M_m I_Veh_M_m E_Veh_M_m O O O O B_Com_M_m E_Com_M_m O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O S_Com_consists_of_1 O O B_Con I_Con I_Con I_Con E_Con O
+Exploiting browser vulnerabilities via Ethernet port .	O B_Vul E_Vul O B_AV E_AV O
+Spoofing cloned key signals to unlock and start the vehicle .	S_AM_M_m O O O O S_Con_lead_to_1 O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Users of Bluetooth devices were negatively impacted by a phenomenon called bluejacking .	O O S_Com O O O O O O O O O O
+Relay attack on keyless entry system of a Ford .	B_AM_suffer_1 E_AM_suffer_1 O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O
+Capturing the CAN data traffic .	O O B_Com I_Com E_Com O
+Attacking a LiDAR based autonomous driving detection system by using adversarial examples .	O O S_Com_consists_of_1 O B_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O
+Changes to LiDAR data in transit can leave an autonomous vehicle processing a scene that differs from the sensor's original observation .	B_AM_M_m I_AM_M_m I_AM_M_m I_AM_M_m I_AM_M_m E_AM_M_m O O O B_Veh E_Veh B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Hackers reverse-engineered the signals and circuits on an EV and a J1772 charger , the most common interface for managing EV charging in North America .	O O O S_Com_M_m O S_Com_M_m O O S_Veh_M_m O O B_Com_M_m E_Com_M_m O O O O O O O S_Veh O O O O O
+Security researchers at the Sky-Go team found 19 vulnerabilities in a Mercedes-Benz E-Class car , allowing them to open its doors remotely and start the engine .	O O O O O O O O O O O B_Veh_M_m I_Veh_M_m E_Veh_M_m O O O O B_Con I_Con I_Con E_Con O B_Con I_Con E_Con O
+According to the Canadian Automobile Association (CAA), the vehicle and fob communicate using low-power radio signals that are only effective within approximately 36 inches of the car door or ignition start/stop button and some thieves have developed special equipment to amplify the communication signals .	O O O O O O O O O O S_Com O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O
+Rejection of message transmissions and reception .	B_Con I_Con I_Con I_Con I_Con E_Con O
+Eavesdropping private data .	B_Con I_Con E_Con O
+Obtainment of CAN messages .	O O S_Com O O
+Real worls attack: Adversarial Examples for Clarifai .	O O O O O O S_Com O
+After that , they plug into the vehicle's onboard diagnostic port under the steering column .	O O O O O O O O B_Com I_Com E_Com O O O O O
+According to Toronto police , most stolen vehicles are with keyless ignitions or push-to-start models .	O O O O O O O O O O B_Com_M_m E_Com_M_m O S_Com_M_m O O
+A vulnerability known as CVE-2022-33216, affecting the Qualcomm QCA6595AU chip , a component found in infotainment systems in various OEMs , was detected by security researchers on 14.2.23. Exploiting the vulnerability might lead to the denial of services and crash the affected infotainment system .	O O O O O O O S_Ide_related_to_1 B_Com_M_1 E_Com_M_1 O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O O O O O O O O O B_Con I_Con E_Con O S_Con O O B_Com_consists_of_1 E_Com_consists_of_1 O
+By clicking install , users downloaded malware directly to their computer .	O O O O O B_Con_lead_to_1 E_Con_lead_to_1 O O O O O
+Triggering windshield wipers , unlocking car , remote start of the vehicle , turning lights on and off .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O B_Con_lead_to_1 E_Con_lead_to_1 O B_Con_lead_to_1 E_Con_lead_to_1 O O O O B_Con_lead_to_1 E_Con_lead_to_1 O O O O
+In February 2024 , a ransomware group claimed to have taken 22 GB of sensitive data from the US division of a Japanese automaker .	O O O O O O O O O O B_Con I_Con I_Con I_Con I_Con E_Con O O B_Ide I_Ide I_Ide I_Ide I_Ide E_Ide O
+General attack , to manipulate an On-Board-Unit input .	O O O O O O B_Com E_Com O
+Vehicle decelerates which is against the drivers set cruise control speed .	B_Con_lead_to_1 E_Con_lead_to_1 O O O O O O B_Com E_Com O O
+The combination could expose charger controls to a remote party without the owner's permission .	O O O B_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con E_Con O
+Portscanning of the Infotainment system .	O O O B_Com_M_m E_Com_M_m O
+Firmware download by connecting ECU to a debugger .	S_Com_consists_of_1 O O O S_Com_consists_of_1 O O O O
+To steal the vehicles , thieves use a relay attack , in which a device is used to capture the signal of a car key fob inside a house and then amplified to open car doors .	O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O B_AM_M_m E_AM_M_m O O O O O O O O O O O O O O B_Com_suffer_1 E_Com_suffer_1 O O O O O O O O O O O
+Vulnerabilities in BMW and Rolls Royce's authentication systems were found that allowed access to employee applications and dealer portals .	O O S_Ide_related_to_1 O B_Ide_related_to_1 E_Ide_related_to_1 B_Com_M_m E_Com_M_m O O O O B_Con I_Con I_Con E_Con O O O O
+Obtainment of Firmware .	B_Con I_Con E_Con O
+Operations were disrupted .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Vehicle was stolen .	O O S_Con_lead_to_1 O
+Analyzing the D-Bus services .	O O B_Com E_Com O
+A vulnerability known as CVE-2023-29389, affecting Toyota RAV4 2021 was discovered by a security researcher .	O O O O O O B_Veh I_Veh E_Veh O O O O O O O
+Overwrite interrupt controller code of the chip to shift memory each time an interrupt occurs .	O B_Com E_Com O O O O O O O O O O O O O
+Replay CAN message on the bus .	S_AM_suffer_1 O O O O S_Com_suffer_1 O
+Sending the standard command for reading sensitive memory areas of the ECU via OBD .	O O O O O B_Con I_Con E_Con O O O S_Com O S_AV_hasInterface_1 O
+B-H Transfer , a US-based trucking company , was targeted by ransomware in February , just as COVID-19 spread across the US .	B_Ide E_Ide O O O O O O O O O S_AM_lead_to_1 O O O O O O O O O O O
+The police service noted a shift in trends regarding vehicle thefts and saw a sudden spike in CRV thefts from owner driveways and more vehicles taken from car dealerships outside their hours of operation .	O O O O O O O O O B_Con E_Con O O O O O O S_Veh O O O O O O O O O O O O O O O O O
+Malware attack on diagnostic tool can lead to a distribution of the malware on attached vehicles .	O O O B_Com E_Com O O O O B_Con I_Con I_Con E_Con O O O O
+Furthermore , in Staffordshire , Fiat 500 models and Ford Transit vans are being targeted with an increase in thefts in recent months to December 2021 .	O O O O O B_Veh E_Veh O O B_Veh I_Veh E_Veh O O O O O O O O O O O O O O O
+Brute Force Attack to get the Bluetooth PIN and pairing of the Bluetooth devices .	B_AM_M_m I_AM_M_m E_AM_M_m O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O O O O
+Conventional network traffic: email , web browsing , file transfer and telnet traffic .	O O O S_Com O B_Com E_Com O B_Com E_Com O B_Com E_Com O
+Relay attack on keyless go system .	B_AM_M_m E_AM_M_m O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O
+In a video , the researchers demonstrated that they could take over the infotainment screen in the Tesla to access the CAN-BUS and claimed that they could perform a wide-scale attack by amplifying the signal on the device .	O O O O O O O O O O O O O O O O O S_Ide O B_Con I_Con E_Con O O O O O O O O O O O O O O O O O
+Relay attack on keyless entry system of a vehicle .	B_AM_suffer_1 E_AM_suffer_1 O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O
+The company did not issue a recall , but is advising owners of affected vehicles to bring their vehicles to a dealership for a software update .	O O O O O O O O O O O O O O O O O O O O O O O O B_CoA E_CoA O
+Reverse engineering of the cipher .	B_AM_M_m E_AM_M_m O O S_Com_suffer_1 O
+An unshielded charging cable can pick up interference that disrupts power-line communications between an electric vehicle and its charger .	O B_Com_M_m I_Com_M_1 E_Com_M_1 O O O S_AM_M_m O B_Con_lead_to_1 I_Con_M_m I_Con_M_m I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_M_m O
+Breaking checksum validation by sending the firmware checksum via brute force ( success possible in 9 hours because if checksum fails the attacker could simply try again). Malicious firmware is accepted by ECU .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O B_Com_suffer_1 E_Com_suffer_1 O B_AM_M_1 E_AM_M_1 O O O O O O O O O O O O O O O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O S_Com O
+The researchers noted that it would have been possible for an attacker to unlock the doors and trunk , change seat positions , and enter both steering and acceleration mode but not manipulate drive control of the car .	O O O O O O O O O O O O O B_Con I_Con E_Con O O O B_Con I_Con E_Con O O O O S_Con O S_Con O O O B_Con I_Con E_Con O O O O
+Deactivation of the ECU communication over CAN by using a standard diagnostic function .	B_Con I_Con I_Con I_Con E_Con O S_Com O O O O O O O
+Reverse Engineering Firmware .	B_AM_suffer_1 E_AM_suffer_1 S_Com_suffer_1 O
+BlackBerry , a vehicle software provider , addressed the QNX BadAlloc vulnerability and confirmed that it places many sectors at risk , including automotive systems , heavy machinery , rail , industrial controls , and aerospace .	S_Ide_related_to_1 O O O O O O O O B_Vul_M_m I_Vul_M_m E_Vul_M_m O O O O O O O O O O O O O O O O O O O O O O O O O
+Researchers found a vulnerability in OBDeleven OBD-II which allowed hackers to unlock its premium features free of charge .	O O O O O B_Com E_Com O O O O B_Con I_Con I_Con E_Con O O O O
+Car theft .	B_Con_lead_to_1 E_Con_lead_to_1 O
+A researcher reversed engineered the content of Tesla's dashcam hard drive and found that none of the dashcam recording outputs was signed .	O O O O O O O O S_Com_M_m B_Com_M_m E_Com_M_m O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Telematic and Infotainment unit of Nissan Leaf compromised to establish a honeypot via its backend server to intercept connection attempts and GPS locations .	S_Com_consists_of_1 O B_Com_consists_of_1 E_Com_consists_of_1 O B_Veh_M_m E_Veh_M_m O O O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O
+The update handler allows remote input to affect the content that the management page displays in an operator's browser .	O B_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O O O O B_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con E_Con O
+Such an attack could result in denial of service , code execution , escalation of privileges , and impact on data integrity and confidentiality .	O O O O O O B_Con I_Con E_Con O B_Con E_Con O B_Con I_Con E_Con O O B_Con I_Con I_Con E_Con O S_Con O
+Remote vehicle functions can be triggered by attacker .	B_Com I_Com E_Com O O S_Con_lead_to_1 O O O
+A researcher was able to hack into Uber using a vulnerability in Portainer , a Docker container management system .	O O O O O O O S_Veh O O O O O O O O O O O O
+The former officer left the stolen vehicles in communal car parks to allow time for any GPS system to track them down .	O O O O O O O O O O O O O O O O S_Com O O O O O O
+Tesla Model 3 was hacked in under two minutes at the Pwn2Own annual hacking contest by a team of French security researchers .	B_Veh I_Veh E_Veh O O O O O O O O O O O O O O O O O O O O
+Exploitation of weak crypto-keys. Secret key obtained after 3x216 attempts to authenticate ( 30 minutes). DoS possible .	O O B_Vul O B_Con I_Con E_Con O O O O O O O O S_Con O O
+Reading memory contents from the telematics ECU without sufficient authentication .	B_Con I_Con E_Con O O B_Com_hasInterface_1 E_Com_hasInterface_1 O O O O
+Turn on/off vehicle .	B_Con I_Con E_Con O
+The attacker retains the ability to unlock indefinitely .	O O O O O O B_Con E_Con O
+Collecting private data .	B_Con I_Con E_Con O
+A misconfiguration in the debug interface in Mercedes-Benz HERMES 2.1 allows an attacker with direct physical access to device hardware to obtain cellular modem information .	O S_Vul_hasVulnerability_1 O O B_Com_M_1 E_Com_M_1 O S_Ide_related_to_1 B_Veh_M_m E_Veh_M_m O O O O O O O O O O O B_Con I_Con I_Con E_Con O
+Furthermore , they claimed it was possible to stop the chargers from charging their own vehicles , and use them to charge the attacker’s vehicle for free charging .	O O O O O O O O O O O O O O O O O O O O O B_Con I_Con I_Con E_Con O O O O
+Forescout Research Labs , with support from Medigate Labs , discovered a set of 13 new vulnerabilities affecting the Nucleus TCP/IP stack , collectively called NUCLEUS:13. 13 new vulnerabilities were identified that allow for remote code execution , denial of service , and information leaks from the Nucleus TCP/IP stack .	O O O O O O O O O O O O O O O O O O O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O O O O O O O O O O O O O B_AM_M_m I_AM_M_m E_AM_M_m O O O O O O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O
+Backend sends command for door release .	S_Com O O O O O O
+Sustained Partial Jamming Attack: the malicious node sends one long message which consumes 75% of the total bandwidth of each service interval sent once per interval .	B_AM_lead_to_1 I_AM_lead_to_1 I_AM_lead_to_1 O O O O O O O O O O O O O O O O O O O O O O O O
+Sensor inputs are manipulated .	B_Con I_Con I_Con E_Con O
+Firmware modification ( including CRC adaption ) and loading modified firmware on ECU .	S_Com O O O B_Com E_Com O O O O O O S_Com O
+Firmware Modification of the Park Assistance Module .	S_Com_consists_of_1 O O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O
+Researchers have detected a vulnerability in a misconfigured back-end server run by Calamp , a telematics service provider (TSP) company .	O O O O O O O S_Vul_M_m B_Com_M_1 E_Com_M_1 O O S_Ide_M_m O O O O O O O O
+Theft alert is forwarded to thief .	B_Con I_Con I_Con I_Con I_Con E_Con O
+Previous owner retains access to vehicle and is able to flash lights , start ventialation and sees park position .	O O O O O O O O O O B_Con E_Con O B_Con E_Con O B_Con I_Con E_Con O
+Extraction of the Firmware .	O O O S_Com O
+Relay attack on keyless entry system of a Mini Cooper .	B_AM_M_m E_AM_M_m O B_Com_M_1 I_Com_M_1 E_Com_M_1 O O B_Veh_consists_of_1 E_Veh_consists_of_1 O
+Relay Attack on Keyless Entry System .	B_AM_M_m E_AM_M_m O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O
+Popular car models such as the Ford Fiesta and Focus were among the most stolen in the UK .	O O O O O O B_Veh_consists_of_1 E_Veh_consists_of_1 O S_Veh_consists_of_1 O O O O S_Con O O O O
+Bridging of two CAN networks by flashing modified firmware on the telematics ECU .	O O O S_Com O O O O O O O B_Com E_Com O
+The report indicated that relay attacks accounted for 93% of recorded thefts in 2020 , a 27% increase over the last 5 years .	O O O O B_AM_M_m E_AM_M_m O O O O O O O O O O O O O O O O O O
+Masked car thieves stole a £17,000 Nissan from its owner's driveway in less than a minute by using a relay device to scan the key fob through the front door .	O O O S_Con O O S_Ide O O O O O O O O O O O O O O O O O O O O O O O O
+Strong braking of the vehicle .	B_Con_lead_to_1 E_Con_lead_to_1 O O O O
+These include: Mazda CX-30, MG HS Excite T-GDI, Subaru Forester e-Boxer XE Premium , and Vauxhall Corsa Ultimate Turbo 100 .	O O B_Veh O B_Veh I_Veh I_Veh O B_Veh I_Veh I_Veh I_Veh E_Veh O O B_Veh I_Veh I_Veh I_Veh E_Veh O
+It was reported that the vulnerability was a Man-in-the-Middle ( MitM ) attack or , more specifically , a replay attack in which an attacker intercepts the RF signals normally sent from a remote key fob to the car , manipulates these signals , and re-sends them later to unlock the car at will .	O O O O O O O O S_AM_M_m O S_AM_M_m O O O O O O O O B_AM_M_m E_AM_M_m O O O O O O O O O O O O B_Com_M_1 I_Com_M_1 E_Com_M_1 O O O O O O O O O O O O O S_Con_M_m O O O O O
+Black box attack: Performance drops by 15%. Relay attack on keyless entry system of several vehicles .	O O O O O O O B_AM_M_m E_AM_M_m O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O
+Inject shell code into DMA buffer by using fake pointers .	O O O O B_Com E_Com O O O O O
+Tire Pressure Monitoring System ( TPMS ) signals can be intercepted and spoofed .	B_Com I_Com I_Com E_Com O S_Com O O O O O O O O
+Globally block vehicle health reports for any car .	B_Con I_Con I_Con I_Con E_Con O O O O
+Observing node behavior by a side-channel. Privacy is violated and a link between a person and an identifier can be observed .	O O O O O O B_Con I_Con E_Con O O O O O O O O O O O O O
+Ford has urgently updated its security advice for all their owners in response to drivers fobs being jammed in a Tesco car park in Hertfordshire , UK .	S_Ide_related_to_1 O O O O O O O O O O O O O O S_Com_related_to_1 O O O O O O O O O O O O
+Daimler Mercedes-Benz Me app 2.11.0-846 for iOS vulnerable for traffic interception which can lead to acquiring private data or controlling vehicle functions .	B_Veh_consists_of_1 E_Veh_consists_of_1 B_Com_M_m E_Com_M_m O O O O O O S_AM_M_1 O O O O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Car theft .	B_Con_lead_to_1 E_Con_lead_to_1 O
+A CWE-1021 Improper Restriction of Rendered UI Layers or Frames vulnerability exists that could cause unintended modifications of the product settings or user accounts when deceiving the user to use the web interface rendered within iframes .	O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O O B_Con I_Con I_Con I_Con I_Con E_Con O O O O O O O O O O B_Com_M_1 E_Com_M_1 O O O O
+Though the thieves stole most of the vehicles at night , they recently stole a number of cars in broad daylight .	O O O S_Con O O O O O O O O O S_Con O O O O O O O O
+CAN messages was captured via connection to OBD .	B_Com_hasInterface_1 E_Com_hasInterface_1 O O O O O S_AV_hasInterface_1 O
+Custom Android app and an Arduino is used to send malicious messages over the CAN bus to control vehicle features like ESP or hazard lights .	O O O O O O O O O O O O O O B_AV E_AV O B_Con I_Con E_Con O S_Com O B_Com E_Com O
+Secret Keys were extracted .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+A major concern about bluejacking is that hackers are able to unlock and lock smart locks and car doors .	O O O O O O O O O O O S_Con O S_Con O O O O O O
+Engine start possible .	B_Con E_Con O O
+Defining or receiving a specific navigation route might cause the system to freeze and reboot after a few transmissions .	O O O O O O O O O O O O B_Con I_Con E_Con O O O O O
+Fuzzing Bluetooth messages .	S_AM_suffer_1 S_Com_suffer_1 O O
+Determination of all ECUs , services and subroutines .	O O O S_Com O S_Com O S_Com O
+Information Gain of WLAN data protocols .	B_Con_lead_to_1 E_Con_lead_to_1 O B_Com I_Com E_Com O
+Reading and Spoofing of CAN messages in order to get knowledge about the Gateway ECU functionality .	O O S_AM O B_Com E_Com O O O O O O O B_Com E_Com O O
+The police in Gurugram , India , reported that 4,118 vehicles were stolen in 2019 , including several hundred Toyota Fortuner vehicles .	O O O O O O O O O O B_Con I_Con E_Con O O O O O O B_Veh I_Veh E_Veh O
+The IROAD Q9 dashcam can allocate resources improperly while handling multifactor pairing requests .	O B_Com_M_m I_Com_M_m E_Com_M_m O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O
+Information Gain of D-Bus Servcies .	B_Con_lead_to_1 E_Con_lead_to_1 O B_Com E_Com O
+Information Gain of Firmware .	B_Con_lead_to_1 E_Con_lead_to_1 O S_Com O
+Monitoring Radio Data System .	O B_Com I_Com E_Com O
+Turning signal could be suppressed .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+A device on the same local network could place unintended demands on the camera's resources during pairing .	O O O O O B_AV_hasInterface_1 E_AV_hasInterface_1 O B_Con I_Con I_Con I_Con I_Con I_Con E_Con O O O
+Road objects are hidden with 36 % to 62 % success rate .	B_Con I_Con I_Con E_Con O O O O O O O O O
+For JLR , they discovered a vulnerability in user accounts that discloses the PII of vehicle owners .	O S_Veh O O O O O O O O O B_Con I_Con E_Con O O O O
+Manipulating a car by replacing an On-Board Unit .	B_Con I_Con E_Con O O O O O O
+They combined individual scenarios to study how a compromise could progress across applications handling sensitive information .	O O O O O O O O O O O O B_Com I_Com I_Com E_Com O
+Download of PAM firmware via diagnostic tool .	O O B_Com E_Com O O O O
+An integer underflow may occur due to lack of check when received data length from font_mgr_qsee_request_service is bigger than the minimal value of the segment header , which may result in a buffer overflow , in Snapdragon Automobile , Snapdragon Mobile , Snapdragon Wear in MDM9206 , MDM9607 , MDM9650 , SD 210/SD 212/SD 205 , SD 425 , SD 430 , SD 450 , SD 625 , SD 650/52, SD 820 , SD 820A , SD 835 , SD 845 , SD 850 .	O B_Con E_Con O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O S_Com_consists_of_1 O O O O O O O O O O O O O O O O B_Con E_Con O O B_Com_M_m E_Com_M_m O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O
+Capturing CAN data traffic .	O S_Com O O O
+Firmware Extraction .	S_Com O O
+There is an out-of-bounds array access in RemoteDiagnosisApp .	O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O S_Com_M_m O
+Spoofing of messages to activate different components .	S_AM_M_m O O O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+The test showed that the vehicle could exchange messages with an owner's phone even when the owner was far from the car .	O O O O O O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Obtainment of Bluetooth PIN .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Spoofing Attacks on test bench ( CAN Injection). ECU on test bench: Control of steering , speedometer , navigation , mileage and other functions .	B_AM_M_m E_AM_M_m O O O O B_AM_M_m O S_Com_M_1 O O O O O O O O O O O O O O O O
+Advanced driver-assistance systems are susceptible to attacks by phantom objects - depthless objects projected or glued to the floor manipulating the ADASs and autopilot preception system to recognize the fake object as an actual obstacle or a road sign .	B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O O O O O O O O O S_Com_consists_of_1 O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O O O O O
+The associated fleet management service also lost functionality during the disruption .	O O B_Com I_Com E_Com O B_Con_lead_to_1 E_Con_lead_to_1 O O O O
+A researcher modified his motorcycle dashboard and added a custom shift notification by sending CAN-BUS messages .	O O O O B_Com E_Com O O O O O O O O S_Com O O
+Among the most stolen vehicles are Land Rovers and Range Rovers .	O O O O O O B_Veh E_Veh O B_Veh E_Veh O
+The Bluetooth functionality in Lemur Vehicle Monitors BlueDriver before 2016-04-07 supports unrestricted pairing without a PIN , which allows remote attackers to send arbitrary CAN commands by leveraging access to a device inside or adjacent to the vehicle , as demonstrated by a CAN command to disrupt braking or steering .	O B_Com_M_m E_Com_M_m O B_Ide_M_m I_Ide_M_m E_Ide_M_m S_Com_M_m O O O B_Vul_M_1 I_Vul_M_1 I_Vul_M_1 I_Vul_M_1 E_Vul_M_1 O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B_Con I_Con I_Con E_Con O
+The newly created tool patches the firmware and alters the message to allow steering over CAN and connection to a Comma.ai device .	O O O O O O S_Com O O O O O O O O S_Com O O O O S_Ide O O
+Sending malicious messages to communicate with board computer .	O O O O O O B_Com E_Com O
+A potential software bug affecting the electric motor of the Volkswagen ( VW ) ID.4 electric vehicle led to a recall of 20,904 vehicles .	O O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O O S_Ide_related_to_1 O S_Ide_related_to_1 O B_Veh_M_m I_Veh_M_m E_Veh_M_m O O O O O O O O
+The vulnerable vehicles are 2016-2021 Kia and Hyundai vehicle models without an engine immobilizer .	O O O O O S_Ide O S_Ide O O B_Vul_M_m I_Vul_M_m I_Vul_M_m E_Vul_M_m O
+Columbus police say there have been 43 reported vehicle break-ins so far in 2021 in the German Village area .	O O O O O O O O B_Con_lead_to_1 E_Con_lead_to_1 O O O O O O O O O O
+Tracking vehicle location based on location broadcast of connected vehicles .	B_Con I_Con E_Con O O B_AV E_AV O O O O
+A stack-based buffer overflow exists in the client code that takes care of WPA2's 4-way-handshake via a malformed EAPOL-Key packet with a long keydata buffer .	O B_Vul_M_m I_Vul_M_m E_Vul_M_m O O O B_Com_M_m E_Com_M_m O O O O O O O O O O O O O O O O O
+By exploiting this vulnerability , an attacker is able to permanently unlock the affected vehicles .	O O O O O O O O O O B_Con E_Con O O O O
+Getting full control ( root ) on StarLink Head Unit by flashing malicious firmware update via USB port connection .	B_Con I_Con E_Con O O O O B_Com I_Com E_Com O O O O O O B_AV E_AV O O
+Manipulation of Routing Tables .	B_Con I_Con I_Con E_Con O
+Belt tensioner can be activated by any time .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O
+Reverse Engineering of the logic behind the Intelligent Parking System .	B_AM_M_m E_AM_M_m O O O O O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O
+CAN messages was captured via connection to OBD .	B_Com_hasInterface_1 E_Com_hasInterface_1 O O O O O S_AV_hasInterface_1 O
+Breaking the security access by reverse engineering the data traffic and reverse engineering the security access algorithm with extracted seed and key pairs .	B_Con_M_m I_Con_M_m I_Con_M_m E_Con_M_m O B_AM_M_m E_AM_M_m O B_Com_suffer_1 E_Com_suffer_1 O B_AM_M_m E_AM_M_m O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O B_Com I_Com I_Com E_Com O
+Their research revealed that BrakTooth affects over 1400 different product types including laptops , smartphones , audio equipment , home entertainment systems , automotive infotainment systems , and more .	O O O O S_Vul O O O O O O O O O O O O O O O O O O B_Com I_Com E_Com O O O O
+TPMS sensor signals can be read and analysed .	B_Com E_Com O O O O O O O
+The thieves have been targeting models with a proximity key , the kind of key you use for a push-button start .	O O O O O O O O B_Com E_Com O O O O S_Com O O O O O O O
+Security investigation of three vehicle tracking app APIs uncovered several vulnerabilities .	O O O O O B_Com I_Com E_Com O O O O
+Relay attack on keyless go system .	B_AM_M_m E_AM_M_m O B_Com_M_m I_Com_M_m E_Com_M_m O
+The other exposed sensitive information through a web service .	O O B_Con I_Con E_Con O O B_AV_hasInterface_1 E_AV_hasInterface_1 O
+As a result , Hondas and Acuras were open to replay Man-in-the-Middle ( MitM ) attacks , where a nearby attacker intercepts the RF codes sent by the remote keyless system and later uses them to lock , unlock , or remote start the car .	O O O O S_Veh_consists_of_1 O S_Veh_consists_of_1 O O O O S_AM_M_m O S_AM_M_m O O O O O O O O O O O O O O B_Com_M_m I_Com_M_m E_Com_M_m O O O O O S_Con_M_m O S_Con_M_m O O B_Con_M_m I_Con_M_m I_Con_M_m E_Con_M_m O
+Video feeds showed the thieves hacking one family’s Black Audi Q7 and an Infiniti Fx35 .	O O O O O O O O B_Veh_consists_of_1 I_Veh_consists_of_1 E_Veh_consists_of_1 O O B_Veh_consists_of_1 E_Veh_consists_of_1 O
+In the dynamic trial , the models misclassified green signals in every attack trial and red signals in 86 percent of trials .	O O O O O O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Spoof odometer values with hardware dongle .	O B_Com E_Com O O O O
+Car theft .	B_Con_lead_to_1 E_Con_lead_to_1 O
+Called Brokenwire , the method interferes with the control communications that transpire between the vehicle and charger to wirelessly abort the charging sessions from a distance of as far as 47m (151ft). The researchers explained that while it may only be an inconvenience for individuals , interrupting the charging process of critical vehicles , such as electric ambulances , could have life-threatening consequences .	O O O O O B_Con I_Con I_Con I_Con E_Con O O O O O O O O O B_Con I_Con E_Con O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O S_Con O O
+Side Channel Attack through Template Attack .	B_AM_lead_to_1 I_AM_lead_to_1 E_AM_lead_to_1 O O O O
+In less than 3 minutes , a BMW M2 was stolen from its owners driveway in Poland using a relay device .	O O O O O O O B_Veh E_Veh O S_Con O O O O O O O O O O O
+Downloading a new calibration update for ECU from manufacturer .	O O O B_Com_suffer_1 I_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O
+2 years after hacking Indian car-rental platform , Zoomcar , the hackers publicly offered the information of 3.5 million app users for sale on the dark web .	O O O O O B_Com E_Com O S_Com O O O B_Con I_Con I_Con E_Con O O O O O O O O O O O O
+Heap overflow and DoS of firmware .	B_Con E_Con O B_Con I_Con E_Con O
+Complete Jamming Attack: the malicious node constantly sends small messages the size of a WAVE heart-beat message , essentially consuming 100% of the total bandwidth ( minus the pauses for each AIFS interval in between transmissions ). Attacks are affecting the reception of data pakets for jamming attacks .	B_AM_M_m I_AM_M_m O O O O O O O O O O O O S_Com_suffer_1 O O O O O O O O O O O O O O O O O O O O O O O O B_Con_M_m I_Con_M_m I_Con_M_m I_Con_M_m I_Con_M_m E_Con_M_m O B_AM_lead_to_1 E_AM_lead_to_1 O
+An internal memo from the Michigan State Police said thieves were breaking into people’s cars and using a special tablet to program a new key fob , meaning the original key would no longer work .	O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O S_Com_M_m O O O O O
+Safety-critical systems can be controlled .	B_Con I_Con I_Con I_Con E_Con O
+Relay attack on keyless entry system of several vehicles .	B_AM_M_m E_AM_M_m O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O
+Renesas V850 can be accessed from RCC via a serial connection .	B_Com E_Com O O O O S_Com O O O O O
+The researchers found a way to exploit the peripheral clock gating feature implemented in the vehicles to reduce the amount of power the ECUs consume , which enables ECUs that aren’t actively being used to shutdown to conserve energy and uncovered a new attack strategy that could turn off this signal , eventually enabling them to craft raw data onto the vehicle’s network and shut down any ECU they had desired .	O O O O O O O O B_Com I_Com I_Com E_Com O O O O O O O O O O O S_Com O O O O S_Com O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B_Con I_Con I_Con E_Con O O O O
+Misclassification of images via untargeted attack with adversarial examples .	B_Con I_Con E_Con O O O O O O O
+The failures of the media control units in these vehicles could sever the owner’s access to their vehicle’s backup camera , climate controls , and Tesla’s Autopilot driver assistance system .	O O O O B_Com_M_m I_Com_M_m E_Com_M_m O O O O B_Con I_Con I_Con E_Con O O O B_Com_M_m E_Com_M_m O B_Com_M_m E_Com_M_m O O S_Ide_related_to_1 B_Com_M_m I_Com_M_m I_Com_M_m E_Com_M_m O
+The trunk can be unlocked .	O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Sporadic Partial Jamming Attack: the attacker sporadically sends many messages , the size of a WAVE heart-beat message , consuming 75% of the total bandwidth .	B_AM_M_m I_AM_M_m I_AM_M_m O O O O O O O O O O O O S_Com_suffer_m O O O O O O O O O O
+The database was accessible at a US-based network address .	O O O O O O B_AV_hasInterface_1 I_AV_hasInterface_1 E_AV_hasInterface_1 O
+The CANdash worked in a simple fashion , snooping the Tesla’s CAN bus for all the information relevant to the vehicle’s operation .	O O O O O O O O O O O B_Com_related_to_1 E_Com_related_to_1 O O O O O O O O O O
+Approach vehicle owners with information about the vehicle's registration , the owner's details and get them to hand over their keys .	O O O O O O O O O O O O O O O O O O O O S_Com_suffer_1 O
+The researches also bought a second-hand infotainment unit and discovered the previous owner’s personal details .	O O O O O O B_Com E_Com O O O O O O O O
+Relay attack on keyless entry system of two Mercedes .	B_AM_M_m E_AM_M_m O B_Com_M_1 I_Com_M_1 E_Com_M_1 O O S_Ide_related_to_1 O
+Product: AndroidVersions: Android-10 Android-11 Android-12 Android-9 Android ID: A-182808318. In onCreate of BluetoothPairingSelectionFragment.java, there is a possible EoP due to a tapjacking or overlay attack .	O O S_Com_consists_of_1 S_Com_consists_of_1 S_Com_consists_of_1 S_Com_consists_of_1 O O O O S_Com_M_m O O O O O O S_Vul_hasVulnerability_1 O O O O O O O O
+The Pioneer DMH-WT7600NEX receiver fails to verify the server certificate adequately when its telematics component downloads data over HTTPS .	O S_Ide_M_m I_Com_related_to_1 E_Com_related_to_1 B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O B_Com_M_1 E_Com_M_1 O O O S_AV_hasInterface_1 O
+Key fob signal amplified .	B_Com_suffer_1 E_Com_suffer_1 O O O
+On Mercedes-Benz C Class AMG Premium Plus c220 BlueTec vehicles , the Bluetooth stack mishandles %x and %c format-string specifiers in a device name in the COMAND infotainment software .	O B_Veh_M_m I_Veh_M_m I_Veh_M_m I_Veh_M_m I_Veh_M_m I_Veh_M_m I_Veh_M_m E_Veh_M_m O O O B_Com_M_m E_Com_M_m B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O
+Vehicle was stolen .	O O S_Con_lead_to_1 O
+Denial of service due to memory corruption while extracting ape header from clips in Snapdragon Auto , Snapdragon Compute , Snapdragon Connectivity , Snapdragon Consumer IOT , Snapdragon Industrial IOT , Snapdragon Mobile , Snapdragon Voice & Music , Snapdragon Wearables An improper authentication vulnerability exists in curl 7.33.0 to and including 7.82.0 which might allow reuse OAUTH2-authenticated connections without properly making sure that the connection was authenticated with the same credentials as set for this transfer .	B_Con I_Con E_Con O O B_Vul_hasVulnerability_m E_Vul_hasVulnerability_m O O O O O S_Com_hasVulnerability_1 O B_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O O O O O O O O O O O O O O O O O O O O O O O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O S_Com_hasVulnerability_1 O O O O O O O O B_Con I_Con E_Con O O O O O O O O O O O O S_Com O O O O O O
+Relay attack on keyless entry system of a Nissan .	B_AM_suffer_1 E_AM_suffer_1 O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O
+Monitoring WLAN connection .	O S_Com O O
+A vulnerability ( CVE-2021-45105) was disclosed in Apache Log4j , a Java-based logging utility .	O O O O O O O B_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O O O O O O
+The hacker tried to extract the firmware over the CAN bus but failed .	O O O O O O S_Com_M_m O O B_Com_consists_of_1 E_Com_consists_of_1 O O O
+Hackers offered to sell VPN access to a major automotive manufacturer in South Korea .	O O O B_Con I_Con E_Con O O O O O O O O O
+Relay attack on keyless entry system of six vehicles .	B_AM_suffer_1 E_AM_suffer_1 O O I_Com_suffer_1 E_Com_suffer_1 O O O O
+Additionally , four undocumented commands were found , which indicated that two independent DST40 implementations and two unknown cryptographic functions were implemented .	O O O O O O O O O O O O O S_Com O O O O B_Com E_Com O O O
+Spoofing commands to trigger vehicle functions via the attached infected OBD Dongle .	S_AM_M_m O O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O O O O
+In addition , the theft crew reprogramed the vehicle to stop recognizing the true owners’ electronic keys .	O O O O O O O O O O O O O O O B_Com E_Com O
+A Polish criminal network stole at least 34 cars worth $1.6 million using keyless technologies .	O O O O S_Con O O O O O O O O S_Com O O
+The group claimed that the database contained 384,319 records from a “call center” that managed customers of different car suppliers .	O O O O O S_Com O O O O O O O O O O O O O O O
+Relay attack on keyless entry system of a vehicle .	B_AM_M_m E_AM_M_m O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O
+Network node can be tracked and messages can be observed .	B_Con I_Con I_Con I_Con E_Con O B_Con I_Con I_Con E_Con O
+A vehicle information service failed to restrict each account to its own vehicles .	O B_Com_hasVulnerability_1 I_Com_hasVulnerability_1 E_Com_hasVulnerability_1 B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Firmware download from Engine ECU .	S_Com_consists_of_1 O O B_Com_M_m E_Com_M_m O
+CAN-to-USB-Converter and oscilloscope connected to ECU .	O O O O O S_Com O
+Relay attack on keyless entry system of a Land Rover .	B_AM_suffer_1 E_AM_suffer_1 O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O O
+Researchers reported in May 2024 that interference with the radio access network disrupted telematics on a Chinese manufacturer's electric vehicle .	O O O O O O B_AM_M_m I_AM_M_m I_AM_M_m I_AM_M_m I_AM_M_m E_AM_M_m B_Con_lead_to_1 S_Com_M_m O O B_Ide_related_to_1 O B_Veh_M_m E_Veh_M_m O
+Mercedes-Benz’ connected car app pulled in information from other accounts , allowing users to see other car owners’ names , recent activity , phone numbers , and more .	O O B_Com E_Com O O O O O O O O O O O O O O O O O O O O O O O O O
+This results in access to the mobiel apps of all cars .	O O O B_Con I_Con I_Con I_Con E_Con O O O O
+Opening/closing doors and boot .	B_Con E_Con O O O
+In late October 2021 , Mercedes-Benz private data , including the company’s critical infrastructure platform and Beijing Benz Automotive API system , were leaked to the dark web .	O O O O O S_Ide_related_to_1 O O O O O O B_Com_related_to_1 I_Com_related_to_1 E_Com_related_to_1 O B_Ide_related_to_1 E_Ide_related_to_1 B_Com_related_to_1 I_Com_related_to_1 E_Com_related_to_1 O O S_Con O O O O O
+This affects Tizen before 5.0 M1 , and Tizen-based firmwares including Samsung Galaxy Gear series before build RE2 .	O O S_Com O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O B_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O
+Vulnerabilities in the web management console had exposed charger logs and could grant administrative privileges or allow unauthorized commands .	S_Vul_mitigates_1 O O B_AV I_AV E_AV O B_Con I_Con E_Con O O B_Con I_Con E_Con O B_Con I_Con E_Con O
+An attacker would be required to be on the same Wi-Fi network as the devices that use the RTL8710C module or know the network's pre-shared key .	O O O O O O O O O O O O O O O O O O B_Com E_Com O O O O O O O
+Simulated vehicles subsequently left their lanes , missed signals or crossed onto sidewalks .	O O O B_Con I_Con O O I_Con I_Con I_Con I_Con I_Con E_Con O
+Installing cellular device to the telematics ECU leads to remote access to the attached CAN network .	O O O O O B_Com E_Com O O B_Con E_Con O O O S_Com O O
+They evaluated the monitor on a Toyota Prius and in the BeamNG.tech simulator .	O O O O O O S_Ide_M_m E_Veh_related_to_1 O O O O O O
+Blackberry's QNX is widely used in infotainment systems and digital instrument clusters , and the QNX SDP is aimed at supporting the development of connected car applications .	O S_Com_M_m O O O O B_Com_consists_of_1 E_Com_consists_of_1 O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O B_Com E_Com O O O O O O O O O O O
+The data can then be piped wirelessly to an Android phone running CANdash to display all the desired information .	O O O O O O O O O B_Com E_Com O O O O O O O O O
+Deactivation of Smart Junction Box by spoofing commands via wireless connection .	S_Con_lead_to_1 O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O S_AM_M_1 O O B_AV_based_on_1 E_AV_based_on_1 O
+A researcher discovered a vulnerability in Tesla model 3 browser which allowed hackers to deny some of the services in the vehicle's driving interface .	O O O O O O B_Veh_consists_of_1 I_Veh_consists_of_1 E_Veh_consists_of_1 S_Com_M_m O O O O B_Con I_Con I_Con I_Con E_Con O O O O O O
+According to new data from Tracker , a vehicle tracking and fleet management service , vehicle thefts , among which were keyless vehicles , increased in the first half of 2021 as lockdown restrictions began to be lifted .	O O O O O O O O O O O O O O O B_Con E_Con O O O O S_Com_M_m O O O O O O O O O O O O O O O O O
+Reverse Engineering Diagnostic Functions .	B_AM_M_m E_AM_M_m B_Com_suffer_1 E_Com_suffer_1 O
+There is still a place for improvement , as the spoofing devices can emulate the key even in approaching the vehicle .	O O O O O O O O O O O O O O O S_Com O O O O O O
+The researchers posted videos demonstrating the use of a radio transceiver to lock , unlock , and remote start a 10th generation ( 2016-2021) Honda Civic .	O O O O O O O O O O O O S_Con O S_Con O O B_Con E_Con O O O O O B_Veh E_Veh O
+The method the thieves used was that one would go to the front door of an unsuspecting house because many people store key fobs near the front door .	O O O O O O O O O O O O O O O O O O O O O O B_Com E_Com O O O O O
+Command Injection possible .	B_AM_M_m E_AM_M_m O O
+There has been a total of 33 keyless vehicle thefts that had been reported in the town to that day .	O O O O O O O B_Con I_Con E_Con O O O O O O O O O O O
+A vulnerability in Pod Point , UK’s largest domestic car charging provider’s electric car charging app led to exposure of full names , addresses , and charge history of thousands of consumers .	O O O B_Ide_related_to_1 E_Ide_related_to_1 O O O O O O O B_Com_related_to_1 I_Com_related_to_1 I_Com_related_to_1 E_Com_related_to_1 O O S_Con O O O O O O O O O O O O O O
+Collecting private data .	B_Con I_Con E_Con O
+This issue is fixed by limiting JNDI data source names to the java protocol in Log4j2 versions 2.17.1, 2.12.4, and 2.3.2. It was found that the fix to address CVE-2021-44228 in Apache Log4j 2.15.0 was incomplete in certain non-default configurations .	O O O O O O S_Com_consists_of_1 O O O O O O O O S_Com_consists_of_1 O O O O O O O O O O O O O S_Vul_hasVulnerability_1 O B_Com_M_m E_Com_M_m O O B_Vul_M_m I_Vul_M_m I_Vul_M_m I_Vul_M_m E_Vul_M_m O
+CCTV footage revealed two thieves unlocking the keyless car using a wireless relay device , which received the keyfob signal from inside the owner's house and tricked the car into unlocking .	O O O O O B_Con I_Con I_Con E_Con O O O O O O O O O S_Com O O O O O O O O O O O S_Con O
+According to the police , the vehicles were stolen by criminals who then exported them abroad for sale .	O O O O O O O O S_Con O O O O O O O O O O
+This happened after Honda and Acura cars were hit with the Y2K22 bug that reset the navigation system's clock to January 1st , 2002 , with no way to change it to the correct time .	O O O S_Ide O S_Ide O O O O O B_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O B_Con I_Con I_Con I_Con E_Con O O O O O O O O O O O O O O O O O
+Communication with Board Computer .	O O B_Com E_Com O
+EAD algorithm uses adversarial examples to attack image classifiers based on deep convolutional neural networks .	O O O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O O B_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O
+CAN messages was captured via connection to OBD .	B_Com_hasInterface_1 E_Com_hasInterface_1 O O O O O S_AV_hasInterface_1 O
+Car thieves smashed the window of a £46,000 Audi in Birmingham and started the car using a relay gadget bought online .	O O O O O O O O S_Ide O O O B_Con I_Con E_Con O O O O O O O
+A hacker made the Mercedes ' MBUX infotainment system work on an old Mercedes W203 through an Arduino linked to the CAN bus which decoded CAN frames and sent them to the Android tablet over a USB connection .	O O O O S_Ide_M_m O S_Com_M_m B_Com_M_m E_Com_M_m O O O O B_Veh E_Veh O O O O O O B_AV_hasInterface_m E_AV_hasInterface_m O O S_Com O O O O O O B_Com E_Com O O S_Com O O
+A CWE-798: Use of Hard-coded Credentials vulnerability exists in EVlink City ( EVC1S22P4 / EVC1S7P4 all versions prior to R8 V3.4.0.1 ), EVlink Parking ( EVW2 / EVF2 / EV.2 all versions prior to R8 V3.4.0.1 ), and EVlink Smart Wallbox ( EVB1A all versions prior to R8 V3.4.0.1 ) that could an attacker to gain unauthorized administrative privileges when accessing to the charging station web server .	O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O B_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O O O O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O O O O O B_Con I_Con I_Con E_Con O O O O B_Com_M_1 I_Com_M_1 I_Com_M_1 E_Com_M_1 O
+In addition , they explained that suspects use technology to find a key fob signal inside homes and use that technology to amplify and transfer the key fob signal to unlock , start and steal the vehicles .	O O O O O O O O O O O O B_Com E_Com O O O O O O O O O O O O B_Com E_Com O O S_Con O O O B_Con I_Con E_Con O
+Visser Precision , a parts contractor for Tesla was hit by a “cybersecurity incident,” which led to exposure of confidential documents belonging to the OEM .	B_Ide E_Ide O O O O O S_Ide O O O O O O O O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O O
+Compromising the head unit by spoofing of diagnostic CAN messages .	O O B_Com_M_m E_Com_M_m O S_AM_M_1 O B_AV_M_m E_AV_M_m O O
+An intruder with access to a vehicle's CAN bus can impersonate another controller by replaying messages .	O O O O O O O B_AV_M_m E_AV_M_m O B_AM_M_m I_AM_M_m E_AM_M_m O B_AM_M_m E_AM_M_m O
+Information Gain of Data Flow in the internal Ethernet network .	B_Con E_Con O O O O O B_Com I_Com E_Com O
+The company also offers to upgrade Model 3 Dual Motor vehicles to a Model 3 Performance , however , this service is more invasive , requires professional hardware installation , and will disable the capability to receive software updates from Tesla .	O O O O O O B_Veh_related_to_1 E_Veh_related_to_1 O O O O O B_Veh_related_to_1 E_Veh_related_to_1 O O O O O O O O O O O O O O O O O O O O O O O O O S_Ide_M_m O
+Spoofing remote commands to the CAN-bus to trigger vehicle functions .	S_AM_M_m O O O O S_Com_suffer_1 O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+If the attacker is connected to the WiFi network of a dealership she can activate all PassThru devices ( worm possible). Firmware Extraction .	O O O O O O O O O O O O O O B_Con I_Con I_Con E_Con O O O O O O
+Sniffing the speed relevant CAN messages for Cruise Control .	S_AM_suffer_1 O O O O O O B_Com_suffer_1 E_Com_suffer_1 O
+Display adverserial pictures to trigger autowipers .	O O O O O S_Com O
+Private RSA keys and self-signed certificates used in approximately 35,000 online devices .	B_Com I_Com E_Com O B_Com E_Com O O O O O O O
+Information Gain of Firmware Functionality .	B_Con_lead_to_1 E_Con_lead_to_1 O S_Com O O
+Connecting to local OBD Dongle WLAN network .	O O O B_Com I_Com I_Com E_Com O
+Manipulation of forwarded data .	B_Con I_Con I_Con E_Con O
+This can result in an information leak and remote code execution in some environments and local code execution in all environments .	O O O O O B_Con E_Con O B_Con I_Con E_Con O O O O B_Con I_Con E_Con O O O O
+Different capture-replay attacks of key fob signals enable attackers to unlock and start the vehicle .	O O E_AM_M_m O B_Com_suffer_1 E_Com_suffer_1 O O O O S_Con_lead_to_1 O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+After killing the engine the vehicle could not be started again .	O O O S_Com O O O O O O O O
+Use of a loss function to generate adversarial examples with Houdini in order to mislead human pose recognition , semantic segmentation and speech recognition .	O O O O O O O O O O O O O O O B_Com I_Com E_Com O B_Com E_Com O B_Com E_Com O
+Duke University researchers demonstrated in February 2024 that a vehicle radar could report objects that were absent from the road .	O O O O O O O O O B_Com_suffer_1 E_Com_suffer_1 O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Information Gain of Diagnostic Functions and Protocols .	B_Con_lead_to_1 E_Con_lead_to_1 O B_Com E_Com O S_Com O
+Twenty six vulnerabilities were found on Qualcomm Snapdragon chips .	O O O O O O S_Ide_M_m B_Com_M_m E_Com_M_m O
+Surveillance cameras captured two men in black hoodies stealing a Volkswagen Golf sedan that was parked in a busy Chicago street .	O O O O O O O O S_Con O B_Veh E_Veh O O O O O O O O O O
+The two high-value Range Rovers and a top-of-the-range Mercedes-Benz were stolen by thieves .	O O O B_Veh E_Veh O O O S_Ide O S_Con O O O
+A researcher has earned $10,000 from Tesla after discovering a stored cross-site scripting (XSS) vulnerability that could have been exploited to obtain and possibly modify vehicle information .	O O O O O O S_Ide_M_m O O O O B_Vul_related_to_1 E_Vul_related_to_1 O O O O O O O O B_Con I_Con I_Con I_Con I_Con E_Con O
+Jam HTTP request to get vehicle health reports .	O B_Com_consists_of_1 E_Com_consists_of_1 O O O O O O
+The flaw enabled testing or debugging modes that can allow an unauthorized user with physical access to obtain enhanced privileges on the system .	O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O O O O O B_Con I_Con E_Con O O O O
+Several vulnerbailities found in a Skoda Octavia vRS 2017 during a security investigation .	O O O O O B_Veh_consists_of_1 I_Veh_consists_of_1 I_Veh_consists_of_1 E_Veh_consists_of_1 O O O O O
+Recording communication between vehicle and key fob .	O O O O O B_Com E_Com O
+Sixty-six of the thefts involved relay or reprogramming technology .	O O O O O S_AM_lead_to_1 O O O O
+In addition , a fairly new auto theft technique , dubbed CAN Invader in Japan , which exploits the Controller Area Network ( CAN bus ) and is particularly difficult to prevent , was used to hack into the vehicles .	O O O O O O O O O O O O O O O O O O O B_Com I_Com E_Com O B_Com E_Com O O O O O O O O O O O O O O O O
+However , the connection to the ECU was done via the app’s API , regardless of the payment status , and the vulnerability allowed users to use the app directly via the API without making a payment .	O O O O O O S_Com O O O O B_Com E_Com O O O O O O O O O O O O O O O O O O O S_Com B_Con I_Con I_Con E_Con O
+The vulnerability allowed him to control and get information about any car in the fleet and send commands to those cars .	O O O O O S_Con O B_Con E_Con O O O O O O O O O O O O O
+Gaining access to vehicle by Playback Attack .	B_Con E_Con O O O O O O
+An automotive update service may deliver software whose supply chain history has never been checked by the vehicle .	O B_Com I_Com E_Com O O S_Com_hasVulnerability_1 O B_Vul_M_m I_Vul_M_m I_Vul_M_m I_Vul_M_m I_Vul_M_m I_Vul_M_m I_Vul_M_m I_Vul_M_m I_Vul_M_m E_Vul_M_m O
+Despite its small size and low price , this device includes a sub-gigahertz radio that can receive and transmit messages at close range , just like key fobs and other close-range hacking gadgets .	O O O O O O O O O O O O O O O O O O O O O O O O O O B_Com E_Com O O O O O O
+Buffer overflow with paired Android phone and Trojan app .	B_Con E_Con O O O O O B_Con E_Con O
+Sending arbitrary NGTP messages to the vehicle directly to trigger BMW Remote Services .	O O S_Com O O O O O O O S_Ide_related_to_1 B_Com_related_to_1 E_Com_related_to_1 O
+The Telematics Control Unit (aka Telematic Communication Box or TCB), when present on BMW vehicles produced in 2012 through 2018 , allows a remote attack via a cellular network .	O B_Com_M_m I_Com_M_m E_Com_M_m O O I_Com_M_m E_Com_M_m O O O O O S_Ide_M_m E_Veh_M_m O O O O O O O O O O O O B_AV_hasInterface_m E_AV_hasInterface_m O
+Road objects could not be detected by the LiDAR .	B_Con I_Con I_Con I_Con I_Con E_Con O O S_Com O
+Browser privileges .	S_Com O O
+The police also warned owners of push-to-start vehicles (where radio transmission of the key fob also acts as the engine switch ) of the potential of having their cars quietly and easily stolen as well .	O O O O O O O O O O O O O B_Com E_Com O O O O S_Com O O O O O O O O O O O O S_Con O O O
+Service/Business disruption , Manipulate car systems of robotic vehicle , over a period of time , the attacker will be able to significantly deviate the robotic vehicle from its original mission path .	B_Con E_Con O B_Con I_Con E_Con O O O O O O O O O O O O O O O O O B_Con I_Con I_Con E_Con O O O O O O
+Obtainment of measurements from BIOS .	O O S_Com_consists_of_1 O S_Com_consists_of_1 O
+The hackers attempted to blackmail the company , demanding large sums of money , and put pressure on Stadler by threatening to publish the private data .	O O O O O O O O O O O O O O O O O O S_Ide O O O B_Con I_Con I_Con E_Con O
+The researchers labeled ten additional masquerade and suspension scenarios as simulated traffic for evaluating intrusion detectors .	O O O O O S_AM O S_AM O O O O O O B_CoA E_CoA O
+The airbag detonation algorithm allows injury to passenger-car occupants via predictable Security Access (SA) data to the internal CAN bus (or the OBD connector). This affects the airbag control units (aka pyrotechnical control units or PCUs ) of unspecified passenger vehicles manufactured in 2014 or later , when the ignition is on and the speed is less than 6 km/h. Specifically , there are only 256 possible key pairs , and authentication attempts have no rate limit .	O B_Com_M_m I_Com_M_m E_Com_M_m O O O O O O O O O O O O O O B_AV_hasInterface_m E_AV_hasInterface_m O O B_AV_hasInterface_m O O O O B_Com_M_m I_Com_M_m E_Com_M_m O B_Com_M_m I_Com_M_m E_Com_M_m O S_Com_M_m O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O
+Install new media skin via USB .	O O S_Com O O O O
+Testing of two open-source implementations of the Open Charge Point Protocol revealed errors in the way charging software handled messages .	O O O O O O O B_AV_hasInterface_m I_AV_hasInterface_m I_AV_hasInterface_m E_AV_hasInterface_m O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 B_Com_M_m E_Com_M_m I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Experts urged motorists to keep their keys in empty drinks cans or even the microwave after a locked BMW was stolen without obtaining the key .	O O O O O O O O O O O O O O O O O O S_Ide_M_m O S_Con O O O S_Com_related_to_1 O
+Location tracking , Control car systems .	B_Con E_Con O B_Con I_Con E_Con O
+This affects Tizen before 5.0 M1 , and Tizen-based firmwares including Samsung Galaxy Gear series before build RE2 .	O O S_Com O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O B_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O
+Thus , speed limits were not recognized correctly .	O O O I_Con I_Con I_Con I_Con E_Con O
+Acceleration and deceleration of the vehicle .	S_Con_lead_to_1 O S_Con_lead_to_1 O O O O
+Restoring service in that case required hardware replacement .	O O O O O O B_CoA E_CoA O
+Software attack: Attack on the insmod program that loads the data into the kernel by copying the paging table entry responsible for mapping the virtual target address to the kernel paging table to a specific location .	B_AM_lead_to_1 O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O
+The stolen vehicles were two Lexus RX5s , three Toyota 4Runners , and a Toyota Highlander .	O S_Con O O O B_Veh_M_m E_Veh_M_m O O B_Veh_M_m E_Veh_M_m O O O B_Veh_M_m E_Veh_M_m O
+Seeds and keys could be read .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Manipulating vehicle sensors .	O O S_Com O
+The flaw , CVE-2024-21462, could temporarily interrupt service on an affected unit .	O O O O O B_Con I_Con I_Con I_Con I_Con I_Con E_Con O
+Infection of the system with malware .	B_Con I_Con I_Con I_Con I_Con E_Con O
+Privilege Escalation to root access with valid credentials .	B_AM_M_m E_AM_M_m O O O O O O O
+The vulnerability was detected on the remote keyless entry system of the vehicles .	O O O O O O B_Com_M_1 I_Com_M_1 I_Com_M_1 E_Com_M_1 O O O O
+A third-party adapter allowed a device running an operating system other than iOS to connect to a vehicle through CarPlay .	O B_Com E_Com O O O O O O O O O O O B_AM_M_m I_AM_M_m I_AM_M_m I_AM_M_m I_AM_M_m E_AM_M_m O
+Identification of crypto and hash algorithms , used tables and constants from the firmware .	O O O O O O O O O O O O O S_Com O
+In test-bed experiments , one failure left the charger unable to communicate .	O O O O O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Maliciously update remote firmware .	B_Con I_Con I_Con E_Con O
+Key could be calculated .	S_Com O O O O
+A researcher examining a Japanese automaker's insurance brokerage site in January 2024 found exposed cloud credentials .	O O O O B_Ide_related_to_1 O B_Com_M_m I_Com_M_m E_Com_M_m O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Portscanning via USB-Ethernet-Interface due to non existing security mechanisms .	O O S_AV O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Obtainment of CAN messages .	O O S_Com O O
+Daimler Mercedes-Benz COMAND 17/13.0 50.12 of Mercedes-Benz C-Class 2018 vehicles vulnerable for denial of service attacks through the navigation system .	B_Com_M_m I_Com_M_m E_Com_M_m O O O B_Veh_consists_of_1 I_Veh_consists_of_1 E_Veh_consists_of_1 O O O B_AM_M_m I_AM_M_m I_AM_M_m E_AM_M_m O O B_Com_M_m E_Com_M_m O
+Information Gain of the Cipher .	B_Con_lead_to_1 E_Con_lead_to_1 O O S_Com O
+Engine shutdown by any speed .	B_Con_lead_to_1 E_Con_lead_to_1 O O O O
+Researchers at Duke University demonstrated the first attack strategy that can fool industry-standard autonomous vehicle sensors into believing nearby objects are closer ( or further ) than they appear without being detected .	O O O O O O O O O O O O O O O S_Com O O O O O O O O O O O O O O O O O
+An issue was discovered on Vgate iCar 2 Wi-Fi OBD2 Dongle devices .	O O O O O B_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O
+In a driving simulation , spurious LiDAR returns caused a scan-matching system to accumulate errors in both its map and its estimate of vehicle position .	O O O O O B_AM_M_1 I_AM_M_1 E_AM_M_1 O O B_Com_suffer_1 E_Com_suffer_1 O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Police in Glasgow , Scotland , reported a spike in keyless car thefts .	O O O O O O O O O O B_Con I_Con E_Con O
+An artist manipulated Google Maps ' navigation system by slowly pulling a wagon filled with 99 phones through a vacant Berlin street .	O O O B_Com O O I_Com E_Com O O O O O O O O O O O O O O O
+The dongle opens an unprotected wireless LAN that cannot be configured with encryption or a password .	O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O O O O O
+Failure of the vehicle lightning .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+The flaw , CVE-2024-21550, allowed untrusted content from charging communications to reach the web interface , putting operators ' browser sessions at risk .	O O O O O O O O O O O O O B_AV_hasInterface_1 E_AV_hasInterface_1 O B_Con_lead_to_1 O O I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Relay attack on keyless entry system of a Mercedes .	B_AM_M_m E_AM_M_m O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O
+The Oblivious Plug&Charge study examined how to limit this disclosure .	O B_CoA E_CoA O O O O O O O O
+Several hard-coded password hashes that could be used to deduce the original passwords .	O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O B_Con I_Con I_Con E_Con O
+By exploiting this vulnerability , an attacker is able to permanently unlock the affected vehicle .	O O O O O O O O O O B_Con E_Con O O O O
+Replay of a valid CAN message in order to open and close the window .	S_AM_M_m O O O B_Com_suffer_1 E_Com_suffer_1 O O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Eavesdropping attack on the TPM communication .	B_AM_suffer_1 E_AM_suffer_1 O O B_Com_suffer_1 E_Com_suffer_1 O
+Was ZDI-CAN-5264. The pkgmgr system service in Tizen allows an unprivileged process to perform package management actions , due to improper D-Bus security policy configurations .	O O O B_Com_M_m I_Com_M_m E_Com_M_m O S_Com_consists_of_1 O O B_Con I_Con I_Con I_Con I_Con I_Con E_Con O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+This is related to a non-expiring rolling code and counter resynchronization .	O O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 O O
+Access to vehicle .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Keyless ignition systems continue to be targeted , including the Honda CR-V which was the most targeted vehicle in Ontario .	B_Com_M_m I_Com_M_m E_Com_M_m O O O O O O O B_Veh_consists_of_1 E_Veh_consists_of_1 O O O O O O O O O
+The Enlightenment system service in Tizen allows an unprivileged process to fully control or capture windows , due to improper D-Bus security policy configurations .	O B_Com_M_m I_Com_M_m E_Com_M_m O S_Com_consists_of_1 O O B_Con I_Con I_Con I_Con I_Con I_Con I_Con E_Con O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+The driving software itself showed relatively little performance loss .	O B_Com_suffer_1 E_Com_suffer_1 O O O O O O O
+Voltlog explained that CAN bus interface boards were not strong in terms of technical aspects and designed his own wireless CAN bus hacking and development module called the ESP32 CanLite .	O O O B_Com E_Com O O O O O O O O O O O O O O O B_Com E_Com O O O O O O O O O
+Spoofing remote vehicle functions using acquired user credentials .	S_AM_M_m B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O O O O O
+Toyota 2017 Model Year DCU ( Display Control Unit ) allows an unauthenticated attacker within Bluetooth range to cause a denial of service attack and execute an arbitrary command .	B_Veh_M_m I_Veh_M_m E_Veh_M_m O S_Com_M_m O B_Com_M_m I_Com_M_m E_Com_M_m O O O O O O S_AV_M_m O O O O B_AM_M_m I_AM_M_m E_AM_M_m O O O O O O O
+Relay attack on keyless entry system of a Range Rover .	B_AM_suffer_1 E_AM_suffer_1 O B_Com_M_1 I_Com_M_1 E_Com_M_1 O O B_Veh_M_m E_Veh_M_m O
+The OPS added that over 230 cars were reported stolen by the end of May 2022 , compared to half during the same time frame in 2021 .	O O O O O O O O O S_Con O O O O O O O O O O O O O O O O O O
+In Schneider Electric Evlink Charging Station versions prior to v3.2.0-12_v1, the Web Interface has an issue that may allow a remote attacker to gain administrative privileges without properly authenticating remote users .	O B_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O B_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O B_Con I_Con E_Con O O O O O O
+The month before , a Jeep Grand Cherokee Trackhawk and Dodge Challenger Hellcat were stolen from the Jefferson North Assembly Plant in Detroit .	O O O O O B_Veh I_Veh I_Veh E_Veh O B_Veh I_Veh E_Veh O S_Con O O O O O O O O O
+Reverse Engineering of the firmware from the telematics ECU .	B_AM_suffer_1 E_AM_suffer_1 O O S_Com_M_1 O O B_Com_consists_of_1 E_Com_consists_of_1 O
+When the system next starts , it tries to re-calculate the route , which will cause a boot loop .	O O O O O O O O O O O O O O O O O B_Con E_Con O
+Unusual sequences of CAN identifiers can reveal changes to vehicle traffic that are difficult to spot in isolated frames .	O O O S_AV O O O O O O O O O O O O O O O O
+Enabling high beam assist which is a feature that can be bought from Skoda .	B_Con I_Con I_Con E_Con O O O O O O O O O S_Ide_related_to_1 O
+EAD algorithm uses adversarial examples to attack image classifiers based on deep convolutional neural networks .	O O O B_Com E_Com O O B_Com_consists_of_1 E_Com_consists_of_1 O O B_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O
+In tests with Autoware and AWSIM , the changes affected both route planning and steering control .	O O O S_Com O O O O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+The issue occurs when user input is used in the LDAP search filter .	O O O O O O O O O O B_Com I_Com E_Com O
+Wrong fuel indication displayed in the instrument cluster .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O B_Com E_Com O
+Misleading Traffic Recognition System by applying adversarial examples .	O B_Com I_Com E_Com O O O O O
+Thus , the attacker is able to send malicious messages or compromize the network .	O O O O O O O B_Con I_Con E_Con O B_Con I_Con E_Con O
+In Android before security patch level 2018-04-05 on Qualcomm Snapdragon Automobile , Snapdragon Mobile , and Snapdragon Wear MDM9206 , MDM9607 , MDM9650 , MSM8909W , SD 210/SD 212/SD 205 , SD 400 , SD 410/12, SD 425 , SD 430 , SD 450 , SD 615/16/SD 415 , SD 617 , SD 625 , SD 650/52, SD 800 , SD 808 , SD 810 , SD 820 , SD 820A , SD 835 , SD 845 , SD 850 , in some corner cases , ECDSA signature verification can fail .	O S_Com_M_m O O O O O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+A tech firm from Bulgaria is selling devices for car thieves which are strikingly similar to old Nintendo Game Boys consoles .	O O O O O O O O O B_Con E_Con O O O O O O O O O O O
+Random gateways ( some of them installed in cars ) can be located .	O S_Com O O O O O O O O O O S_Con O
+Automated parking software produced unsafe or incorrect behavior in 74 simulated parking scenarios during an evaluation of Autoware.Universe. The APSFUZZ team traced these cases to five underlying problems and reported them to the developers .	B_Com_hasVulnerability_1 I_Com_hasVulnerability_1 E_Com_hasVulnerability_1 B_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con E_Con O O O O O O O O O O O O B_Vul_M_m I_Vul_M_m E_Vul_M_m O O O O O O O
+David Colombo , a self-described information technology security specialist , claimed that he had found flaws in software that allowed him to unlock doors , open windows , start cars without keys , and disable their security systems .	O O O O O O O O O O O O O O O O O O O O O O B_Con E_Con O B_Con E_Con O B_Con I_Con I_Con E_Con O O B_Con I_Con I_Con E_Con O
+Car theft .	B_Con_lead_to_1 E_Con_lead_to_1 O
+The main allegations were that simply recording signals from a Honda or Acura keyfob was enough to compromise the vehicle .	O O O O O O O O O O O O S_Ide_related_to_1 S_Com_M_1 O O O O O O O
+A new app , called TesMla , takes advantage of several security flaws found inside the Tesla Model 3's keyless entry system .	O O O O O O O O O O O O O O O O B_Veh_consists_of_1 I_Veh_consists_of_1 E_Veh_consists_of_1 B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O
+Connecting mobile device with OBD-dongle. Pairing between mobile device and OBD-Dongle possible without password .	O B_Com E_Com O O O O B_Com E_Com O S_Com_hasVulnerability_1 O B_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Scanning port 7050 via cellular connection .	O O O O S_AV O O
+Spoofing message for activating the parking brake .	S_AM_M_m O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Obtainment of private data and vehicle data by eavesdropping via malicious app which is distributed by social engineering .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O S_AM_lead_to_1 O O O O O O O B_AM E_AM O
+The wnoti system service in Samsung Galaxy Gear series allows an unprivileged process to take over the internal notification message data , due to improper D-Bus security policy configurations .	O B_Com_M_m I_Com_M_m E_Com_M_m O B_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O B_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con I_Con E_Con O O O O I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Obtainment of Firmware .	B_Con I_Con E_Con O
+Since user password only requires six characters , several attacks , such as brute force , are possible .	O O O O O O O O O O O O O B_AM_M_m E_AM_M_m O O O O
+Exploiting the vulnerability might lead to buffer overflow and crash the affected infotainment system .	O O O O O O B_Con E_Con O S_Con O O B_Com_consists_of_1 E_Com_consists_of_1 O
+Vehicle theft by using RollJam device to spoof the key fob .	B_Con E_Con O O O O O O O B_Com E_Com O
+Sending of diagnostic message to change the fuel indication in the instrument cluster .	O O B_Com E_Com O O O B_Com_consists_of_1 E_Com_consists_of_1 O O B_Com_consists_of_1 E_Com_consists_of_1 O
+In May 2024 , researchers in Singapore showed that changes in illumination could repeatedly distort how a vehicle camera recorded a road sign .	O O O O O O O O O B_AM_M_m I_AM_M_m E_AM_M_m O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_M_m I_Con_M_m I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Unlocking vehicles and starting the engine .	B_Con_lead_to_1 E_Con_lead_to_1 O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+In Android before security patch level 2018-04-05 on Qualcomm Snapdragon Automobile , Snapdragon Mobile , and Snapdragon Wear MDM9206 , MDM9607 , MDM9650 , MSM8909W , SD 210/SD 212/SD 205 , SD 400 , SD 425 , SD 430 , SD 450 , SD 615/16/SD 415 , SD 617 , SD 625 , SD 650/52, SD 808 , SD 810 , SD 820 , SD 820A , SD 835 , SD 845 , repeated enable or disable eMBMS requests may result in a double free condition .	O S_Com_M_m O O O O O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Reverse Engineering Firmware .	B_AM_M_m E_AM_M_m S_Com_M_m O
+Controlling vehicle speed by spoofing false CAN messages .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O S_AM_M_m O S_Com_suffer_1 O O
+The vehicle had to be immobilized with its key fob for the device to work .	O O O O O O O O B_Com E_Com O O O O O O
+With access granted , blank keys could be programmed to a vehicle to make it appear that nothing is wrong with it .	O O O O O S_Com_M_m O O O O O O O O O O O O O O O O O
+The compromised records included financial statements , employment details and copies of identification documents .	B_Con I_Con I_Con I_Con I_Con O O I_Con I_Con I_Con I_Con I_Con I_Con E_Con O
+Slight changes or route modifications can lead to accidents .	O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O S_Con_lead_to_1 O
+Distinguishes 512 KeeLoq rounds from a random permutation -> 16 bits of the key can be found .	O O S_Com O O O O O O O O O O O O O O O
+The cars are missing an anti-theft device so that they can be started without the key .	O O O B_Vul_related_to_1 I_Vul_related_to_1 I_Vul_related_to_1 E_Vul_related_to_1 O O O O O O O O S_Com O
+Monitoring Security Access .	O B_Com E_Com O
+The car will unlock and start as if the thief had a valid key fob .	O O O S_Con O O O O O O O O O B_Com E_Com O
+Vehicle theft of a Tesla by capture-replay attack of valid key fob signals .	B_Con_lead_to_1 E_Con_lead_to_1 O O O O O O O O O O O O
+In Android before 2018-04-05 or earlier security patch level on Qualcomm Snapdragon Automobile , Snapdragon Mobile , and Snapdragon Wear MDM9206 , MDM9650 , MSM8909W , SD 210/SD 212/SD 205 , SD 400 , SD 410/12, SD 425 , SD 430 , SD 450 , SD 615/16/SD 415 , SD 617 , SD 625 , SD 650/52, SD 800 , SD 808 , SD 810 , SD 820 , SD 820A , SD 835 , SD 845 , and SD 850 , lack of input validation in OEMCrypto_GenerateSignature() can cause buffer over read .	O S_Com_M_m O O O O O O O O B_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O S_Com_M_m O O B_Con I_Con E_Con O
+A breach at a European supplier of fleet management devices surfaced on an underground forum in May 2024 .	O O O O B_Ide_related_to_1 I_Ide_related_to_1 I_Ide_related_to_1 I_Ide_M_m I_Ide_M_m E_Ide_M_m O O O O O O O O O
+People can use this hack to replace the video and metadata of a dashcam recording with a similar vehicle that had a crash to get entitled for free repair if they have third party insurance .	O O O O O O O O O O O O O S_Com O O O O O O O O O O O O O O O O O O O O O O
+An attacker can bypass the code-signing protection mechanism for firmware updates , and consequently obtain a root shell .	O O O O O O O O O O O O O O B_Con I_Con I_Con O O
+Information Gain of Communication between Transponder and Immobilizer .	B_Con_lead_to_1 E_Con_lead_to_1 O O O S_Com O S_Com O
+Unauthorized priority requests could interrupt ordinary traffic flow .	B_AM_M_1 I_AM_M_1 E_AM_M_1 O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Control over many vehicle functions by building a mobile testing platform and spoofing of CAN messages .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O O O O O O O O O
+Reverse Engineering of the logic behind the Lane Keep Assistant .	B_AM_M_m E_AM_M_m O O O O O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O
+Analysis of physical components of the Head Unit .	O O O O O O B_Com E_Com O
+Spoofing CAN bus commands remotely .	S_AM_M_m B_Com_suffer_1 E_Com_suffer_1 O O O
+Read the car's internal data: temperatures , fuel levels , diagnostic trouble codes , etc .	B_Con I_Con I_Con I_Con O O O O O O O O O O O O
+CAN messages was captured via connection to OBD .	S_Com_hasInterface_1 O O O O O O S_AV_hasInterface_1 O
+Sending different seeds to the diagnostic tester in order to capture the relating keys .	O O O O O O O O O O O O O S_Com O
+Still , the reason Tesla was being singled out was that they demonstrated the vulnerability of Tesla vehicles .	O O O O S_Ide O O O O O O O O O O O S_Ide O O
+Monitoring CAN messages .	O B_Com E_Com O
+A maliciously crafted USB device plugged into a vehicle can infect the infotainment system with malware .	O O O O O O O O O O O O B_Com E_Com O O O
+Manipulating and tuning of vehicle functions using an OBD-CAN device .	S_Con_lead_to_1 O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O O
+Attacks are affecting the reception of data pakets for jamming attacks .	O O B_Con_M_m I_Con_M_m I_Con_M_m I_Con_M_m I_Con_M_m E_Con_M_m O B_AM_lead_to_1 E_AM_lead_to_1 O
+Implementation of end-to-end attack that runs the implemented software modem and calls the car until it authenticates , changes the timout from 12 to 60 secondes and then recalls the car to exploit the found buffer overflow vulnerability .	O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B_Vul I_Vul E_Vul O
+Eventually there is an assertion failure in libmpdclient because libqtappfw passes in a NULL pointer .	O O O O B_Con E_Con O O O O O O O O O O
+A CWE-759: Use of a One-Way Hash without a Salt vulnerability exists in EVlink City ( EVC1S22P4 / EVC1S7P4 all versions prior to R8 V3.4.0.1), EVlink Parking ( EVW2 / EVF2 / EV.2 all versions prior to R8 V3.4.0.1 ), and EVlink Smart Wallbox ( EVB1A all versions prior to R8 V3.4.0.1 ) that could lead an attacker to get knowledge of charging station user account credentials using dictionary attacks techniques .	O O O O O B_Vul_hasVulnerability_m I_Vul_hasVulnerability_m I_Vul_hasVulnerability_m I_Vul_hasVulnerability_m I_Vul_hasVulnerability_m E_Vul_hasVulnerability_m O O B_Com_M_1 E_Com_M_1 O O O O O O O O O O B_Com_M_1 E_Com_M_1 O O O O O O O O O O O O O O B_Com_M_1 I_Com_M_1 E_Com_M_1 O O O O O O O O O O O O O O O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O B_AM_M_m E_AM_M_m O O
+Firmware is signed with RSA , but not encrypted .	S_Com_hasVulnerability_1 O O O O O O B_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+Relay attack on keyless go system .	B_AM_M_m E_AM_M_m O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O
+Starting of the engine ( even without a valid key). Remote Code Execution .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O O O O O O B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+An issue was discovered in the Hyundai Gen5W_L in-vehicle infotainment system AE_E_PE_EUR.S5W_L001.001.211214. The decryption binary used to decrypt firmware files has an information leak that allows an attacker to read the AES key and initialization vector from memory .	O O O O O O B_Veh_M_m E_Veh_M_m B_Com_M_m I_Com_M_m E_Com_M_m O O B_Com_M_m E_Com_M_m O O O S_Com O O O B_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O O O O O O O B_Com E_Com O B_Com E_Com O O O
+In addition , Tesla added that in case thieves still manage to succeed , owners will be able to track their stolen car through the Tesla mobile app and alert police .	O O O S_Ide O O O O O O O O O O O O O O O O O B_Con_lead_to_1 E_Con_lead_to_1 O O B_Com_related_to_1 I_Com_related_to_1 E_Com_related_to_1 O O O O
+Toll Group , an Australian transportation company , was struck by a targeted ransomware attack leading the company to disable their systems as a precautionary measure .	B_Ide E_Ide O O O O O O O O O O O B_AM_M_m E_AM_M_m O O O O B_CoA_mitigates_1 I_CoA_mitigates_1 E_CoA_mitigates_1 O O O O O
+Shared Key could be cracked within four days by using four GPUs .	B_Com E_Com O O S_Con O O O O O O O O
+Residents reported 42 luxury vehicles stolen in the span of four weeks .	O O O O O S_Con O O O O O O O
+Manipulating sensor inputs .	O B_Com E_Com O
+CCTV footage showed a man hacking into the vehicle without using a physical key to open the doors .	O O O O O O O O O O O O B_Com E_Com O O O O O
+Relay attack on keyless go system .	B_AM_M_m E_AM_M_m O B_Com_suffer_1 I_Com_suffer_1 E_Com_suffer_1 O
+Access to cryptographic secret keys and certificates .	B_Con I_Con I_Con I_Con E_Con O O O
+False sensor readings can lead an autonomous vehicle's controller to act on an inaccurate estimate of its motion .	O O O O O O B_Veh_consists_of_1 O S_Com_M_1 O B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+The March 2024 study showed that a compromised logger could alter recorded data and potentially carry malicious software between trucks .	O O O O O O O O S_Com O B_Con I_Con E_Con O O B_Con I_Con I_Con I_Con E_Con O
+During a security investigation of Skoda mobile app API , a researcher establishes a connection and opens a new account .	O O O O O S_Ide_related_to_1 B_Com_related_to_1 I_Com_related_to_1 E_Com_related_to_1 O O O O O O O O O O O O
+An attacker could potentially install persistent malicious head unit firmware and execute arbitrary code as the root user .	O O O O B_Con I_Con I_Con I_Con I_Con E_Con O B_Con I_Con E_Con O O O O O
+A vulnerability was found in the Bluetooth pairing dialog within the Android Automotive Operating System ( AAOS), allowing a hacker to enable Bluetooth without user consent .	O O O O O O B_Com_M_m I_Com_M_m E_Com_M_m O O B_Com_consists_of_1 I_Com_consists_of_1 I_Com_consists_of_1 E_Com_consists_of_1 O O O O O O B_Con I_Con I_Con I_Con E_Con O
+This could lead to local escalation of privilege with no additional execution privileges needed .	O O O O B_Con I_Con I_Con E_Con O O O O O O O
+Analysis of firmware ISO image .	O O S_Com O O O
+In addition , police say that from May through July of 2021 , more than 30 Mitsubishi Outlanders were stolen , and that led to an investigation that ended up linking the three men to a conspiracy involving five separate vehicle thefts valued in excess of £180,000 ( over $330,000). A team of Dutch forensic researchers reverse engineered a Tesla’s vehicles data storage system .	O O O O O O O O O O O O O O O O B_Veh_M_m E_Veh_M_m O S_Con O O O O O O O O O O O O O O O O O O O O B_Con E_Con O O O O O O O O O O O O O O O O O O O B_Com I_Com E_Com O
+Denial of service on WLAN communication by jamming attacks .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O B_Com_suffer_1 E_Com_suffer_1 O B_AM_M_1 E_AM_M_1 O
+Vehicle doors were opened .	B_Con_lead_to_1 I_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O
+Three BMWs were stolen , including a BMW M4 .	O S_Veh O S_Con O O O B_Veh E_Veh O
+Exploiting buffer overflow vulnerability in command processing .	O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 O B_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O
+Car theft .	B_Con_lead_to_1 E_Con_lead_to_1 O
+This enables anyone within the range of the WLAN to connect to the network without authentication .	O O O O O O O O O O B_Con I_Con I_Con I_Con I_Con E_Con O
+Monitoring CAN messages .	O B_Com_hasInterface_1 E_Com_hasInterface_1 O
+Activation of sunroof , truning signals and seat adjustment .	B_Con_lead_to_1 I_Con_lead_to_1 E_Con_lead_to_1 O B_Com E_Com O B_Com E_Com O
+However , there was a situation in which the traffic recognition did not work anymore ( Denial-of-Service). ELM327 OBD2 Bluetooth device misused to send malicious messages via Tesla's diagnostic interface to trigger vehicle functions .	O O O O O O O O O B_Com E_Com O O O O O O O O O O O O O O O O O B_AV E_AV O B_Con I_Con E_Con O
+Vulnerablities in SmartAlarm Systems lead to control over engine start and stop functions as well as the car alarm .	O O B_Com E_Com O O B_Con I_Con I_Con I_Con I_Con E_Con O O O O O B_Com E_Com O
+He bricked the car during the firmware update process and had to troubleshoot it .	O O O O O O S_Com O O O O O O O O
+A hacker could compromise an MV720 device to track or immobilize the vehicle carrying it , collect tracking information , and manipulate data .	O O O O O B_Com E_Com O S_Con O B_Con I_Con E_Con O O O B_Con I_Con E_Con O O B_Con E_Con O
+Among the stolen vehicle models were BMW , Volkswagen , and Ford cars .	O O O O O O S_Ide_related_to_1 O S_Ide_related_to_1 O O B_Veh_consists_of_1 E_Veh_consists_of_1 O
+They were able to limit the vehicle's rate of charging , block the battery charging , and overcharged the vehicle .	O O O O B_Con I_Con I_Con I_Con I_Con E_Con O B_Con I_Con I_Con E_Con O O B_Con I_Con E_Con O
+An issue was discovered in WinAPRS 2.9.0. A buffer overflow in national.txt processing allows a local attacker to cause a denial of service or possibly achieve code execution .	O O O O O B_Com_consists_of_1 O O B_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O B_Com_M_m E_Com_M_m O O O O O O O B_Con I_Con E_Con O O B_Con I_Con E_Con O
+Tracker’s latest data reports that 92% of the stolen cars it recovered from January to June were taken by tech-savvy thieves compromising the signal from the vehicle’s key fob .	O O O O O O O O O O O O O O O O O O O O O O O O O O O B_Com E_Com O
+Fooling gradient-based algorithms for machine learning by generation of adversarial examples .	O B_Com E_Com O O O O O O O O O
+Replay of valid key fob signal which was intercepted before .	S_AM_M_m O O B_Com_suffer_1 E_Com_suffer_1 O O O O O O
+Multiple versions of GARO Wallbox GLB/GTB/GTC are affected by incorrect access control .	O O O B_Com_M_m E_Com_M_m O O O O B_Vul_hasVulnerability_1 I_Vul_hasVulnerability_1 E_Vul_hasVulnerability_1 O
+This indirectly allows an attacker to use a custom version of AppUpgrade and .lge.upgrade.xml files .	O O O O O O O O O O O S_Com O B_Com E_Com O
+An issue was discovered on Vgate iCar 2 Wi-Fi OBD2 Dongle devices .	O O O O O B_Com_hasVulnerability_1 I_Com_hasVulnerability_1 I_Com_hasVulnerability_1 I_Com_hasVulnerability_1 I_Com_hasVulnerability_1 E_Com_hasVulnerability_1 O O
+Reverse Engineering of the CID Firmware .	B_AM_suffer_1 E_AM_suffer_1 O O S_Com_consists_of_1 S_Com_M_1 O
+Dissolution of pseudonyms .	B_Con I_Con E_Con O
+Getting entry to the factory mode , which exposes information about the vehicle's powertrain .	O O O O O O O O B_Con E_Con O O O S_Com O
+Getting navigation ECU firmware by Manufacturer ( CD or ISO image ) and Reverse Engineering of the firmware .	O B_Com_M_m E_Com_M_m S_Com_M_m O O O S_Com_M_m O B_Com_M_m E_Com_M_m O O B_AM_M_m E_AM_M_m O O S_Com O
+A vulnerability was found in Tesla vehicles allowing attackers to open the charging port via a 315MHz RF signal containing a fixed sequence of approximately one hundred symbols .	O O O O O S_Ide O O O O B_Con I_Con I_Con E_Con O O O O O O O O O O O O O O O
+Car theft .	B_Con_lead_to_1 E_Con_lead_to_1 O

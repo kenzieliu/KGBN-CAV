@@ -1,0 +1,9 @@
+T1	AM 50 73	changes in illumination
+T2	Con 91 140	distort how a vehicle camera recorded a road sign
+T3	Com 105 119	vehicle camera
+T4	Com 175 188	vision system
+T5	Con 189 236	ignored signs that remained present on the road
+R1	suffer Arg1:T3 Arg2:T1
+R2	suffer Arg1:T4 Arg2:T1
+R3	lead_to Arg1:T1 Arg2:T2
+R4	lead_to Arg1:T1 Arg2:T5

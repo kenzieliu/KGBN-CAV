@@ -1,0 +1,6 @@
+T1	Com 48 89	Project Worlds Official Car Rental System
+T2	Con 236 258	modify the information
+T3	AM 278 291	SQL injection
+T4	Con 353 389	upload and execute an arbitrary file
+R1	suffer Arg1:T1 Arg2:T3
+R2	lead_to Arg1:T3 Arg2:T2

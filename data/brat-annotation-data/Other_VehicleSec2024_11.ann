@@ -1,0 +1,6 @@
+T1	AM 0 24	False trajectory reports
+T2	Con 29 105	distort a connected vehicle's picture of traffic approaching an intersection
+T3	Veh 39 56	connected vehicle
+T4	CoA 177 204	trajectory anomaly detector
+R1	lead_to Arg1:T1 Arg2:T2
+R2	mitigates Arg1:T4 Arg2:T1

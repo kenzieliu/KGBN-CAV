@@ -1,0 +1,9 @@
+T1	Con 118 131	vehicle crime
+T2	Con 167 180	keyless theft
+T3	Com 221 233	immobilizers
+T4	Com 238 251	keyless entry
+T5	AM 293 305	relay attack
+R1	suffer Arg1:T3 Arg2:T5
+R2	suffer Arg1:T4 Arg2:T5
+R3	lead_to Arg1:T5 Arg2:T1
+R4	lead_to Arg1:T5 Arg2:T2

@@ -1,0 +1,87 @@
+Forcing O
+Bit O
+Error O
+in O
+CAN B_Com
+communication E_Com
+. O
+
+Inducing O
+a O
+bit O
+error O
+into O
+the O
+target O
+ECU S_Com
+to O
+increase O
+the O
+error O
+counter O
+until O
+the O
+ECU S_Com
+goes O
+into O
+a O
+bus-off O
+state O
+. O
+
+Error O
+Frames O
+on O
+CAN S_Com
+. O
+
+Spoofing B_AM_suffer_1
+Attack E_AM_suffer_1
+Using O
+Bus-off O
+Attacks O
+against O
+a O
+Specific O
+ECU S_Com_suffer_1
+of O
+the O
+CAN B_Com
+Bus E_Com
+. O
+
+Spoofing S_AM
+messages O
+in O
+the O
+same O
+cycle O
+as O
+the O
+regular O
+message O
+. O
+
+As O
+a O
+result O
+, O
+the O
+receiving O
+ECU O
+cannot O
+detect O
+the O
+spoofing O
+. O
+
+Changing O
+the O
+displayed O
+speed O
+in O
+the O
+instrument O
+cluster O
+. O
+

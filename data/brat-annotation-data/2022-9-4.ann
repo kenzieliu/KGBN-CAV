@@ -1,0 +1,36 @@
+T1	Ide 0 7	Hyundai
+T2	Ide 12 15	Kia
+T3	Vul 97 127	lack keyless ignition hardware
+T4	Ide 129 136	Hyundai
+T5	CoA 157 169	security kit
+T6	Ide 230 237	Hyundai
+T7	Ide 261 268	Hyundai
+T8	Ide 428 435	Hyundai
+T9	Veh 478 484	Accent
+T10	Veh 486 493	Elantra
+T11	Veh 495 505	Elantra GT
+T12	Veh 507 513	Sonata
+T13	Veh 515 523	Veloster
+T14	Veh 525 530	Venue
+T15	Veh 532 536	Kona
+T16	Veh 538 544	Tucson
+T17	Veh 546 554	Santa Fe
+T18	Veh 556 570	Santa Fe Sport
+T19	Veh 572 583	Santa Fe XL
+T20	Veh 588 596	Palisade
+T21	Com 617 626	steel key
+T22	Com 646 664	engine immobilizer
+R1	related_to Arg1:T3 Arg2:T4
+R2	mitigates Arg1:T5 Arg2:T3
+R3	related_to Arg1:T9 Arg2:T7
+R4	related_to Arg1:T10 Arg2:T7
+R5	related_to Arg1:T11 Arg2:T7
+R6	related_to Arg1:T12 Arg2:T7
+R7	related_to Arg1:T13 Arg2:T7
+R8	related_to Arg1:T14 Arg2:T7
+R9	related_to Arg1:T15 Arg2:T7
+R10	related_to Arg1:T16 Arg2:T7
+R11	related_to Arg1:T17 Arg2:T7
+R12	related_to Arg1:T18 Arg2:T7
+R13	related_to Arg1:T19 Arg2:T7
+R14	related_to Arg1:T20 Arg2:T7

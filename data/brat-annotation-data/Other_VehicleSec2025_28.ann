@@ -1,0 +1,6 @@
+T1	Com 2 29	vehicle localization system
+T2	Vul 67 124	relied heavily on nearby structures in a stored LiDAR map
+T3	Com 108 124	stored LiDAR map
+T4	Con 173 207	position errors of up to 23 meters
+T5	Con 241 299	left their lanes, missed signals or crossed onto sidewalks
+R1	hasVulnerability Arg1:T1 Arg2:T2

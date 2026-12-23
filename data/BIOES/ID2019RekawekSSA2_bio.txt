@@ -1,0 +1,46 @@
+During O
+a O
+security O
+investigation O
+of O
+Skoda S_Ide_related_to_1
+mobile B_Com_M_m
+app I_Com_M_m
+API E_Com_M_m
+, O
+the O
+health B_Com_M_m
+report I_Com_M_m
+generation I_Com_M_m
+function E_Com_M_m
+can O
+be O
+attacked O
+by O
+a O
+denial B_AM_suffer_1
+of I_AM_suffer_1
+service I_AM_suffer_1
+attack E_AM_suffer_1
+. O
+
+Jam O
+HTTP B_Com_consists_of_1
+request E_Com_consists_of_1
+to O
+get O
+vehicle O
+health O
+reports O
+. O
+
+Globally B_Con
+block I_Con
+vehicle I_Con
+health I_Con
+reports E_Con
+for O
+any O
+car O
+. O
+

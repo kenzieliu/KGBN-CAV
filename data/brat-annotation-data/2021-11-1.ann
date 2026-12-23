@@ -1,0 +1,14 @@
+T1	Com 69 83	steering wheel
+T2	Veh 91 100	BMW M140I
+T3	Com 109 126	turn signal stalk
+T4	Com 145 171	inertial measurement units
+T5	Com 216 225	Bluetooth
+T6	Com 347 353	stereo
+T7	Com 358 367	Bluetooth
+T8	Con 371 385	blare an alarm
+T9	Com 395 409	steering wheel
+R1	consists_of Arg1:T1 Arg2:T2
+R2	consists_of Arg1:T3 Arg2:T2
+R3	consists_of Arg1:T4 Arg2:T2
+R4	consists_of Arg1:T5 Arg2:T2
+R5	consists_of Arg1:T6 Arg2:T2

@@ -1,0 +1,7 @@
+T1	Veh 96 107	Nissan cars
+T2	AM 115 128	relay attacks
+T3	Con 132 148	unlock the doors
+T4	Con 172 188	start the engine
+T5	Con 370 396	steal about 62 Nissan cars
+R1	lead_to Arg1:T2 Arg2:T3
+R2	lead_to Arg1:T2 Arg2:T5

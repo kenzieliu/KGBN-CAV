@@ -1,0 +1,38 @@
+T1	Com 11 23	CAN messages
+T2	Com 40 56	CAN data traffic
+T3	Com 72 84	CAN messages
+T4	AM 118 126	Spoofing
+T5	Con 145 168	open the vehicle window
+T6	Con 206 224	Opening the window
+T7	Com 246 257	window lift
+T8	AM 259 265	Replay
+T9	Com 277 288	CAN message
+T10	Con 301 326	open and close the window
+T11	AM 328 336	Spoofing
+T12	Con 355 383	surpress the blinking lights
+T13	Con 396 430	Turning signal could be suppressed
+T14	Con 432 463	Activation of the control light
+T15	Com 471 489	instrument cluster
+T16	AM 493 501	spoofing
+T17	Com 502 514	CAN messages
+T18	Com 532 542	airbag ECU
+T19	AM 544 552	Spoofing
+T20	Con 571 597	activate the control light
+T21	Com 605 623	instrument cluster
+T22	Com 625 645	Airbag control light
+T23	Com 653 671	instrument cluster
+T24	Com 731 742	CAN traffic
+T25	AM 756 764	Spoofing
+T26	Com 768 780	CAN messages
+T27	Com 817 828	Gateway ECU
+T28	Com 863 884	Gateway functionality
+R1	lead_to Arg1:T4 Arg2:T5
+R2	lead_to Arg1:T4 Arg2:T6
+R3	suffer Arg1:T7 Arg2:T4
+R4	lead_to Arg1:T8 Arg2:T10
+R5	suffer Arg1:T9 Arg2:T8
+R6	lead_to Arg1:T11 Arg2:T12
+R7	lead_to Arg1:T11 Arg2:T13
+R8	lead_to Arg1:T16 Arg2:T14
+R9	lead_to Arg1:T19 Arg2:T20
+R10	consists_of Arg1:T22 Arg2:T23

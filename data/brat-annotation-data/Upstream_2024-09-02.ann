@@ -1,0 +1,10 @@
+T1	AM 60 86	Bluetooth Low Energy relay
+T2	AV 60 80	Bluetooth Low Energy
+T3	Con 93 119	undermine proximity checks
+T4	Com 157 165	PhoneKey
+T5	Con 206 286	exchange messages with an owner's phone even when the owner was far from the car
+R1	based_on Arg1:T1 Arg2:T2
+R2	suffer Arg1:T4 Arg2:T1
+R3	hasInterface Arg1:T4 Arg2:T2
+R4	lead_to Arg1:T1 Arg2:T3
+R5	lead_to Arg1:T1 Arg2:T5

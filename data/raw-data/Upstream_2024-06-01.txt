@@ -1,0 +1,1 @@
+In June 2024, a researcher reported CVE-2024-35213 in the SGI image codec of a platform used to build automotive applications. Affected applications could lose image processing services, crash or run unauthorized code. The platform supported infotainment, driver assistance and telematics functions.

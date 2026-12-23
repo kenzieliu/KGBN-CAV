@@ -1,0 +1,9 @@
+T1	Com 36 66	EV charging management systems
+T2	Vul 78 110	six previously undisclosed flaws
+T3	AV 121 130	OCPP 1.6J
+T4	Com 178 186	chargers
+T5	Com 197 215	management servers
+T6	Con 249 273	interruptions to service
+T7	Con 278 309	unauthorized access to firmware
+R1	hasVulnerability Arg1:T1 Arg2:T2
+R2	hasInterface Arg1:T1 Arg2:T3

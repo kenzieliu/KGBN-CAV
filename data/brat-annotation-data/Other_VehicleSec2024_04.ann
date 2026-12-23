@@ -1,0 +1,7 @@
+T1	AV 50 76	Open Charge Point Protocol
+T2	Vul 86 138	errors in the way charging software handled messages
+T3	Com 104 121	charging software
+T4	Com 314 334	EV charging stations
+R1	hasVulnerability Arg1:T3 Arg2:T2
+R2	hasInterface Arg1:T3 Arg2:T1
+R3	hasInterface Arg1:T4 Arg2:T1

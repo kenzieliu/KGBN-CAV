@@ -1,0 +1,4 @@
+T1	Veh 87 100	Chevrolet SUV
+T2	AM 140 152	relay attack
+T3	Con 208 225	stole possessions
+R1	lead_to Arg1:T2 Arg2:T3

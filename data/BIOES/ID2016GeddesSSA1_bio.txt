@@ -1,0 +1,43 @@
+Blocking O
+door O
+lock O
+signals O
+of O
+several O
+vehicles O
+to O
+steal B_Com
+objects E_Com
+from O
+the O
+vehicles O
+. O
+
+Signal B_AM_M_m
+jamming E_AM_M_m
+of O
+locking O
+commands O
+from O
+key B_Com_suffer_1
+fobs E_Com_suffer_1
+. O
+
+Vehicles O
+were O
+prevented O
+from O
+door O
+locking O
+. O
+
+Items O
+like O
+laptops O
+were O
+stolen S_Con_lead_to_1
+from O
+the O
+cars O
+. O
+

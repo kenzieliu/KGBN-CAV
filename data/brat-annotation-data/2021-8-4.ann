@@ -1,0 +1,10 @@
+T1	Con 40 60	vehicles were stolen
+T2	Ide 146 152	Toyota
+T3	Veh 157 171	Lexus vehicles
+T4	Con 254 260	stolen
+T5	Com 297 310	keyless entry
+T6	Com 315 336	push-start technology
+R1	related_to Arg1:T5 Arg2:T2
+R2	consists_of Arg1:T5 Arg2:T3
+R3	related_to Arg1:T6 Arg2:T2
+R4	consists_of Arg1:T6 Arg2:T3

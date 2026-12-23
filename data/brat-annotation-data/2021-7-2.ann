@@ -1,0 +1,7 @@
+T1	Con 48 65	vehicle break-ins
+T2	AM 238 252	keyless attack
+T3	Con 311 320	unlocking
+T4	Com 371 378	key fob
+R1	lead_to Arg1:T2 Arg2:T1
+R2	lead_to Arg1:T2 Arg2:T3
+R3	suffer Arg1:T4 Arg2:T2

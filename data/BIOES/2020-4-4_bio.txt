@@ -1,0 +1,45 @@
+Aebi B_Ide_related_to_1
+Schmidt E_Ide_related_to_1
+announced O
+that O
+its O
+systems S_Com_related_to_1
+were O
+hit O
+by O
+a O
+malware-based O
+cyber O
+attack O
+. O
+
+The O
+malware O
+infected O
+Windows B_Com
+systems E_Com
+and O
+disrupted O
+some O
+of O
+the O
+company's O
+operations O
+, O
+such O
+as O
+email O
+management O
+. O
+
+They O
+had O
+to O
+temporarily O
+switch B_Con
+off I_Con
+the I_Con
+affected I_Con
+systems E_Con
+. O
+

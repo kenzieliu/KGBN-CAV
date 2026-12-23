@@ -1,0 +1,6 @@
+T1	Ide 0 21	RailWorks Corporation
+T2	AM 113 130	ransomware attack
+T3	Con 147 194	exposure of personally identifiable information
+T4	AM 276 286	ransomware
+R1	lead_to Arg1:T2 Arg2:T3
+R2	lead_to Arg1:T4 Arg2:T3

@@ -1,0 +1,80 @@
+Telematic S_Com_consists_of_1
+and O
+Infotainment B_Com_consists_of_1
+unit E_Com_consists_of_1
+of O
+Nissan B_Veh_M_m
+Leaf E_Veh_M_m
+compromised O
+to O
+establish O
+a O
+honeypot O
+via O
+its O
+backend B_Com_consists_of_1
+server E_Com_consists_of_1
+to O
+intercept O
+connection O
+attempts O
+and O
+GPS S_Com_consists_of_1
+locations O
+. O
+
+Extracting O
+SRAM S_Com
+and O
+Flash B_Com
+data E_Com
+. O
+
+Car O
+manufacturer O
+domain O
+URL O
+was O
+found O
+. O
+
+Credentials O
+of O
+this O
+domain O
+were O
+not O
+owned O
+any O
+longer O
+. O
+
+Setting O
+up O
+a O
+honeypot O
+with O
+the O
+acquired O
+domain O
+credentials O
+. O
+
+Connections O
+requests O
+to O
+domain O
+were O
+noticed O
+. O
+
+Car B_Con
+locations I_Con
+and I_Con
+GPS I_Con
+coordinates I_Con
+could I_Con
+be I_Con
+monitored E_Con
+. O
+

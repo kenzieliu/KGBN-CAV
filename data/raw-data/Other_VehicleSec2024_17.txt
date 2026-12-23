@@ -1,0 +1,1 @@
+A commercial vehicle network filter blocked some forged traffic but allowed all messages using Unified Diagnostic Services. In tests of embedded vehicle networks, researchers found that this exception left controllers exposed to unauthorized diagnostic activity. The study identified diagnostic traffic as a gap in the filter's coverage.

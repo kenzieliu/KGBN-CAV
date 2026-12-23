@@ -1,0 +1,8 @@
+T1	AM 0 8	Spoofing
+T2	Com 29 32	GPS
+T3	Con 42 68	display of false positions
+T4	AM 70 78	Spoofing
+T5	Com 79 82	GPS
+R1	lead_to Arg1:T1 Arg2:T3
+R2	suffer Arg1:T2 Arg2:T1
+R3	suffer Arg1:T5 Arg2:T4

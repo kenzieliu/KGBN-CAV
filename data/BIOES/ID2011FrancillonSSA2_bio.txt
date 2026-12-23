@@ -1,0 +1,49 @@
+Relay B_AM_suffer_1
+attack E_AM_suffer_1
+on O
+keyless B_Com_suffer_1
+entry I_Com_suffer_1
+system E_Com_suffer_1
+of O
+a O
+vehicle O
+. O
+
+Relay S_AM_M_m
+over O
+the O
+air O
+attack: O
+Same O
+concept O
+as O
+over O
+cable O
+but O
+here O
+the O
+attacker O
+uses O
+an O
+emitter O
+and O
+a O
+transceiver O
+to O
+relay S_AM_M_m
+the O
+signals O
+. O
+
+Access B_Con_M_m
+to I_Con_M_m
+the I_Con_M_m
+vehicle E_Con_M_m
+. O
+
+Starting B_Con_M_m
+of I_Con_M_m
+the I_Con_M_m
+engine E_Con_M_m
+. O
+

@@ -1,0 +1,6 @@
+T1	AV 78 85	CAN bus
+T2	Con 89 113	control vehicle features
+T3	Com 119 122	ESP
+T4	Com 126 139	hazard lights
+T5	Com 166 173	CAN Bus
+T6	Con 183 211	Control lights of car system

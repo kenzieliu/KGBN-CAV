@@ -1,0 +1,1 @@
+Researchers examined eleven potential attacks on infotainment systems running Automotive Grade Linux. They combined individual scenarios to study how a compromise could progress across applications handling sensitive information. For four of the scenarios, the study proposed ways to identify suspicious network activity using Suricata.

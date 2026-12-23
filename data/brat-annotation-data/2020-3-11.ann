@@ -1,0 +1,18 @@
+T1	Veh 43 56	Tesla model 3
+T2	Com 57 64	browser
+T3	Con 90 115	deny some of the services
+T4	Con 244 267	disable the speedometer
+T5	Com 269 280	web browser
+T6	Com 282 298	climate controls
+T7	Com 300 312	turn signals
+T8	Com 314 324	navigation
+T9	Com 326 349	autopilot notifications
+T10	Vul 455 482	improper process separation
+T11	Veh 486 499	Tesla model 3
+R1	consists_of Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T2 Arg2:T10
+R3	consists_of Arg1:T5 Arg2:T11
+R4	consists_of Arg1:T6 Arg2:T11
+R5	consists_of Arg1:T7 Arg2:T11
+R6	consists_of Arg1:T8 Arg2:T11
+R7	consists_of Arg1:T9 Arg2:T11

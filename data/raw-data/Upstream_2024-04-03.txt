@@ -1,0 +1,1 @@
+Researchers disclosed two flaws in an Indian motorcycle manufacturer's companion app in April 2024. One affected permissions for the emergency contact feature. The other exposed sensitive information through a web service. The findings were recorded as CVE-2024-33308 and CVE-2024-33309.

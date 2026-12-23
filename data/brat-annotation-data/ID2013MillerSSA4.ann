@@ -1,0 +1,12 @@
+T1	Con 0 12	Deceleration
+T2	AM 48 56	spoofing
+T3	Com 68 85	pre-collision CAN
+T4	Com 105 108	CAN
+T5	AV 113 116	OBD
+T6	Com 133 136	CAN
+T7	Com 209 212	CAN
+T8	Con 214 226	Deceleration
+R1	lead_to Arg1:T2 Arg2:T1
+R2	based_on Arg1:T2 Arg2:T5
+R3	suffer Arg1:T3 Arg2:T2
+R4	suffer Arg1:T4 Arg2:T2

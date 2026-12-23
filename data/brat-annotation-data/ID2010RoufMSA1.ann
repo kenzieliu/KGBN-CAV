@@ -1,0 +1,29 @@
+T1	Con 0 20	Tracking of vehicles
+T2	Com 39 51	TPMS sensors
+T3	Com 70 79	responses
+T4	Com 100 112	TPMS sensors
+T5	Com 224 250	TPMS sensors transmissions
+T6	Con 353 369	Information Gain
+T7	Com 373 390	Signal Modulation
+T8	Com 395 408	Coding Scheme
+T9	Com 422 439	TPMS data traffic
+T10	AM 471 484	Eavesdropping
+T11	Con 591 611	Tracking of vehicles
+T12	Con 622 657	Triggering of tire pressure warning
+T13	AM 684 692	spoofing
+T14	Com 696 709	TPMS messages
+T15	AM 711 719	Spoofing
+T16	AM 844 852	spoofing
+T17	Con 877 905	Triggering of warning lights
+T18	Com 942 960	instrument cluster
+T19	AM 962 977	Packet spoofing
+T20	Con 982 995	drain battery
+T21	Con 1031 1042	ECU crashed
+T22	Con 1051 1088	TPMS service was no longer functional
+R1	consists_of Arg1:T3 Arg2:T2
+R2	suffer Arg1:T9 Arg2:T10
+R3	lead_to Arg1:T10 Arg2:T11
+R4	lead_to Arg1:T13 Arg2:T12
+R5	suffer Arg1:T14 Arg2:T13
+R6	lead_to Arg1:T16 Arg2:T17
+R7	lead_to Arg1:T19 Arg2:T20

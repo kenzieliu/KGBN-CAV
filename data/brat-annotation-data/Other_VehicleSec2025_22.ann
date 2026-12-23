@@ -1,0 +1,8 @@
+T1	AV 21 47	Open Charge Point Protocol
+T2	Vul 59 81	five security failures
+T3	AM 140 176	charger impersonation during startup
+T4	AM 181 241	interference with changes to communication security settings
+T5	Com 296 321	physical charging station
+R1	hasInterface Arg1:T5 Arg2:T1
+R2	based_on Arg1:T3 Arg2:T1
+R3	based_on Arg1:T4 Arg2:T1

@@ -1,0 +1,8 @@
+T1	Com 115 135	Nucleus TCP/IP stack
+T2	AM 246 263	denial of service
+T3	Com 296 316	Nucleus TCP/IP stack
+T4	Com 375 382	Nucleus
+T5	CoA 490 506	released patches
+R1	suffer Arg1:T1 Arg2:T2
+R2	suffer Arg1:T3 Arg2:T2
+R3	mitigates Arg1:T5 Arg2:T2

@@ -1,0 +1,27 @@
+Extracting O
+sensitive O
+information O
+like O
+vehicle O
+location O
+can O
+lead O
+to O
+vehicle B_Con
+theft E_Con
+. O
+
+Extraction O
+of O
+sensitive O
+user O
+data O
+. O
+
+Accces B_Con
+on I_Con
+sensitive I_Con
+user I_Con
+data E_Con
+. O
+

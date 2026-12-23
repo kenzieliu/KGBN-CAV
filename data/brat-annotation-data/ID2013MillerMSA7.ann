@@ -1,0 +1,35 @@
+T1	AM 16 35	Reverse Engineering
+T2	Com 36 44	Firmware
+T3	Com 64 90	calibration update for ECU
+T4	AM 110 129	Reverse Engineering
+T5	Ide 137 143	Toyota
+T6	Com 144 169	Update Calibration Wizard
+T7	Com 172 175	CUW
+T8	Con 178 194	Information Gain
+T9	Com 249 257	Firmware
+T10	Con 297 313	Information Gain
+T11	Com 336 355	calibration updates
+T12	AM 357 376	Reverse Engineering
+T13	Com 377 393	Update Algorithm
+T14	AM 395 414	Reverse Engineering
+T15	Com 415 431	update algorithm
+T16	Com 436 455	calibration updates
+T17	Con 457 473	Information Gain
+T18	Com 477 493	Update Algorithm
+T19	Com 498 517	calibration updates
+T20	Com 535 553	Calibration Update
+T21	Com 607 610	ECU
+T22	Com 659 669	engine ECU
+T23	Con 751 777	Flashing of malicious code
+T24	Com 781 784	ECU
+R1	suffer Arg1:T2 Arg2:T1
+R2	suffer Arg1:T3 Arg2:T4
+R3	lead_to Arg1:T4 Arg2:T8
+R4	suffer Arg1:T6 Arg2:T4
+R5	related_to Arg1:T6 Arg2:T5
+R6	suffer Arg1:T7 Arg2:T4
+R7	suffer Arg1:T13 Arg2:T12
+R8	lead_to Arg1:T14 Arg2:T17
+R9	suffer Arg1:T15 Arg2:T14
+R10	consists_of Arg1:T15 Arg2:T16
+R11	consists_of Arg1:T18 Arg2:T19

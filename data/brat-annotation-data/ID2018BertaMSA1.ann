@@ -1,0 +1,5 @@
+T1	Com 24 34	OBD device
+T2	Com 54 57	CAN
+T3	Com 181 188	CAN-Bus
+T4	AV 314 317	SMS
+T5	Con 319 362	Safety-critical functions can be controlled

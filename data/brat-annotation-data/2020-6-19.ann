@@ -1,0 +1,9 @@
+T1	Ide 91 94	BMW
+T2	Com 97 112	connected drive
+T3	Com 223 232	BMW's API
+T4	Com 310 319	BMW's API
+T5	Ide 391 394	BMW
+T6	Con 428 452	activation of headlights
+T7	Con 465 476	unlock/lock
+R1	related_to Arg1:T2 Arg2:T1
+R2	related_to Arg1:T3 Arg2:T1

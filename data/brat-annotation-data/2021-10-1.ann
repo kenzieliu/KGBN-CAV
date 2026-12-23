@@ -1,0 +1,10 @@
+T1	Con 76 91	break into cars
+T2	Com 220 233	keyless entry
+T3	Com 238 246	ignition
+T4	Com 265 276	keyless fob
+T5	Veh 366 387	Mitsubishi Outlanders
+T6	Con 393 399	stolen
+T7	Con 510 524	vehicle thefts
+R1	consists_of Arg1:T2 Arg2:T5
+R2	consists_of Arg1:T3 Arg2:T5
+R3	consists_of Arg1:T4 Arg2:T5

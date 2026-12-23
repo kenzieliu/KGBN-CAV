@@ -1,0 +1,96 @@
+Different O
+capture-replay O
+attacks E_AM_M_m
+of O
+key B_Com_suffer_1
+fob E_Com_suffer_1
+signals O
+enable O
+attackers O
+to O
+unlock S_Con_lead_to_1
+and O
+start B_Con_lead_to_1
+the I_Con_lead_to_1
+vehicle E_Con_lead_to_1
+. O
+
+Eavesdropping S_AM_suffer_1
+key B_Com_suffer_1
+fob E_Com_suffer_1
+commands O
+. O
+
+Engine S_Com
+start O
+command O
+could O
+be O
+gathered O
+. O
+
+Replaying S_AM_M_m
+engine S_Com_suffer_1
+start O
+command O
+. O
+
+Engine B_Con_lead_to_1
+could I_Con_lead_to_1
+be I_Con_lead_to_1
+started I_Con_lead_to_1
+remotely E_Con_lead_to_1
+. O
+
+Replaying S_AM_M_m
+engine S_Com_suffer_1
+start O
+command O
+. O
+
+Engine B_Con_lead_to_1
+could I_Con_lead_to_1
+be I_Con_lead_to_1
+started I_Con_lead_to_1
+remotely E_Con_lead_to_1
+for O
+one O
+time O
+. O
+
+After O
+killing O
+the O
+engine S_Com
+the O
+vehicle O
+could O
+not O
+be O
+started O
+again O
+. O
+
+The O
+continously O
+repeated O
+starting O
+command O
+led O
+to O
+a O
+state O
+in O
+which O
+the O
+vehicle O
+did B_Con
+not I_Con
+accept I_Con
+any I_Con
+other I_Con
+key I_Con
+fob I_Con
+commands E_Con
+. O
+

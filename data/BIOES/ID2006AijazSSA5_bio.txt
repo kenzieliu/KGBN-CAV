@@ -1,0 +1,32 @@
+Manipulating B_Con
+a I_Con
+car E_Con
+by O
+executing O
+malicious O
+code O
+. O
+
+General O
+attack O
+, O
+to O
+manipulate O
+an O
+On-Board-Unit B_Com
+input E_Com
+. O
+
+Execution O
+of O
+malicious O
+code O
+. O
+
+Malicious B_Con
+code I_Con
+can I_Con
+be I_Con
+executed E_Con
+. O
+

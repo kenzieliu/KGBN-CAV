@@ -1,0 +1,8 @@
+T1	Con 0 26	Obtainment of private data
+T2	AM 47 60	eavesdropping
+T3	AM 103 121	social engineering
+T4	Com 155 174	Infotainment System
+T5	Com 283 306	Infotainment Microphone
+T6	Com 368 371	GPS
+T7	Con 401 429	private data can be obtained
+R1	lead_to Arg1:T2 Arg2:T1

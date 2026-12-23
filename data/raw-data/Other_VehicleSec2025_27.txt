@@ -1,0 +1,1 @@
+Lane detection models made errors when exposed to misleading luminous road markings in low light. In digital tests, failure rates ranged from roughly one third of cases to all cases, depending on the model and conditions. Physical tests on a device running Openpilot also showed that the markings could disrupt perception.

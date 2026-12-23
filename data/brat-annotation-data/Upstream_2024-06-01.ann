@@ -1,0 +1,7 @@
+T1	Vul 36 50	CVE-2024-35213
+T2	Com 58 73	SGI image codec
+T3	Com 79 125	platform used to build automotive applications
+T4	Con 155 185	lose image processing services
+T5	Con 187 192	crash
+T6	Con 196 217	run unauthorized code
+R1	hasVulnerability Arg1:T2 Arg2:T1

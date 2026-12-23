@@ -1,0 +1,9 @@
+T1	Con 0 37	Controlling several vehicle functions
+T2	Veh 43 57	Chevrolet Volt
+T3	AM 99 107	Spoofing
+T4	Com 108 115	CAN Bus
+T5	Con 125 163	Control of different vehicle functions
+R1	lead_to Arg1:T3 Arg2:T1
+R2	lead_to Arg1:T3 Arg2:T5
+R3	consists_of Arg1:T4 Arg2:T2
+R4	suffer Arg1:T4 Arg2:T3

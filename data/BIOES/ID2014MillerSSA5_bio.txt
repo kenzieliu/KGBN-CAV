@@ -1,0 +1,43 @@
+Spoofing S_AM_suffer_m
+CAN S_Com_suffer_1
+messages O
+to O
+internal B_Com_suffer_1
+networks E_Com_suffer_1
+by O
+spoofing S_AM_based_on_1
+commands O
+via O
+RDS B_AV_based_on_1
+connection E_AV_based_on_1
+. O
+
+Spoofing S_AM_M_m
+Messages O
+to O
+CAN S_Com_suffer_1
+network O
+. O
+
+Wireless B_Con_lead_to_1
+access I_Con_lead_to_1
+of I_Con_lead_to_1
+vehicle E_Con_lead_to_1
+possible O
+-> O
+ECUs S_Com
+which O
+are O
+connected O
+to O
+bus B_Com
+system E_Com
+can O
+be O
+used O
+for O
+sending O
+CAN S_Com
+messages O
+. O
+

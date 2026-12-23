@@ -1,0 +1,12 @@
+T1	Com 10 26	GPS tracking app
+T2	Con 47 82	disable a vehicle's engine remotely
+T3	AM 84 103	Reverse engineering
+T4	Com 104 132	GPS tracking device software
+T5	Con 238 265	User accounts were acquired
+T6	Con 267 290	Extraction of user data
+T7	Con 396 431	Deactivation of the vehicle engines
+T8	Com 446 449	app
+R1	suffer Arg1:T1 Arg2:T3
+R2	lead_to Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T3 Arg2:T7
+R4	suffer Arg1:T4 Arg2:T3

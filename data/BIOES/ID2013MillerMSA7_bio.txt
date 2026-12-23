@@ -1,0 +1,132 @@
+Downloading O
+and O
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+Firmware S_Com_suffer_1
+. O
+
+Downloading O
+a O
+new O
+calibration B_Com_suffer_1
+update I_Com_suffer_1
+for I_Com_suffer_1
+ECU E_Com_suffer_1
+from O
+manufacturer O
+. O
+
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+of O
+the O
+Toyota S_Ide_related_to_1
+Update B_Com_M_1
+Calibration I_Com_M_1
+Wizard E_Com_M_1
+( O
+CUW). O
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+on O
+various O
+Functionalities O
+of O
+the O
+vehicle O
+. O
+
+Monitoring O
+Firmware S_Com
+Update O
+. O
+
+Monitoring O
+the O
+update O
+process O
+. O
+
+Information B_Con
+Gain E_Con
+of O
+update O
+process O
+for O
+calibration B_Com
+updates E_Com
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+Update B_Com_suffer_1
+Algorithm E_Com_suffer_1
+. O
+
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+update B_Com_M_1
+algorithm E_Com_M_1
+for O
+calibration B_Com_consists_of_1
+updates E_Com_consists_of_1
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Update B_Com_consists_of_1
+Algorithm E_Com_consists_of_1
+for O
+calibration B_Com_consists_of_1
+updates E_Com_consists_of_1
+. O
+
+Modification O
+of O
+Calibration B_Com
+Update E_Com
+. O
+
+Malicious O
+Calibration O
+Update O
+that O
+can O
+be O
+flashed O
+on O
+ECU S_Com
+. O
+
+Unauthorized O
+flashing O
+of O
+malicious O
+code O
+on O
+the O
+engine B_Com
+ECU E_Com
+by O
+using O
+the O
+diagnostic O
+reprogramming O
+routine O
+. O
+
+Reflashing O
+of O
+malicious O
+firmware O
+. O
+
+Flashing B_Con
+of I_Con
+malicious I_Con
+code E_Con
+on O
+ECU S_Com
+. O
+

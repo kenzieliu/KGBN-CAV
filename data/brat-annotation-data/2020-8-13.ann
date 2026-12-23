@@ -1,0 +1,5 @@
+T1	Com 147 160	keyless entry
+T2	Veh 161 172	Land Rovers
+T3	Veh 177 189	Range Rovers
+R1	consists_of Arg1:T1 Arg2:T2
+R2	consists_of Arg1:T1 Arg2:T3

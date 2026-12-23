@@ -1,0 +1,1 @@
+A third-party app that tracked driving habits and charging behavior for US electric vehicle owners stored passwords in plain text. In May 2024, a researcher also found inadequate checks on account credentials. The weaknesses put the vehicle usage information associated with those accounts at risk.

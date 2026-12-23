@@ -1,0 +1,24 @@
+Relay B_AM_suffer_1
+attack E_AM_suffer_1
+on O
+keyless B_Com_suffer_1
+entry I_Com_suffer_1
+system E_Com_suffer_1
+of O
+several O
+Ford O
+vehicles O
+. O
+
+Relay B_AM_M_m
+attack E_AM_M_m
+on O
+keyless B_Com_suffer_1
+go I_Com_suffer_1
+system E_Com_suffer_1
+. O
+
+Car B_Con_lead_to_1
+theft E_Con_lead_to_1
+. O
+

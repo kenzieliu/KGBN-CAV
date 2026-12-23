@@ -1,0 +1,10 @@
+T1	Ide 35 40	Skoda
+T2	Com 41 55	mobile app API
+T3	Ide 169 179	Volkswagen
+T4	Com 180 194	backend server
+T5	Com 245 249	HTTP
+T6	Vul 288 321	lack of mechanism limiting number
+T7	Con 433 463	request vehicle health reports
+R1	related_to Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T2 Arg2:T6
+R3	related_to Arg1:T4 Arg2:T3

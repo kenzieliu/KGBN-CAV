@@ -1,0 +1,45 @@
+Adversarial O
+Examples O
+with O
+Dense O
+Adversary O
+Generation O
+( O
+DAG O
+) O
+Algorithm O
+to O
+attack O
+semantic O
+segmentation O
+and O
+object O
+detection O
+. O
+
+Combination O
+of O
+heterogeneous O
+pertubations: O
+Combination O
+of O
+pertubations O
+to O
+increase O
+adversarial O
+performance O
+. O
+
+Combination O
+of O
+heterogeneous O
+pertubations: O
+Different O
+but O
+statistically O
+significant O
+loss O
+of O
+performance O
+. O
+

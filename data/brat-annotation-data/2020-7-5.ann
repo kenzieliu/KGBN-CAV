@@ -1,0 +1,11 @@
+T1	Con 49 60	car thieves
+T2	AM 303 308	relay
+T3	Com 323 330	key fob
+T4	Con 334 349	unlock vehicles
+T5	Con 476 482	unlock
+T6	Com 521 528	key fob
+T7	Veh 593 603	modern Kia
+T8	Ide 605 612	Hyundai
+T9	Veh 618 635	Mitsubishi models
+R1	lead_to Arg1:T2 Arg2:T4
+R2	suffer Arg1:T3 Arg2:T2

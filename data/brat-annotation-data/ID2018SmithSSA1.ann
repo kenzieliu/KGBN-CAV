@@ -1,0 +1,7 @@
+T1	AM 0 12	Relay attack
+T2	Com 16 36	keyless entry system
+T3	Ide 44 52	Mercedes
+T4	Con 54 63	Car theft
+R1	lead_to Arg1:T1 Arg2:T4
+R2	suffer Arg1:T2 Arg2:T1
+R3	related_to Arg1:T2 Arg2:T3

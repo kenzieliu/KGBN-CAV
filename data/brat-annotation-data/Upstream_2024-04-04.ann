@@ -1,0 +1,8 @@
+T1	AM 40 60	unauthorized traffic
+T2	AV 68 80	CAN networks
+T3	Veh 99 122	electric scooter models
+T4	Con 129 163	bring a scooter to a stop remotely
+T5	Con 240 269	unexpected loss of propulsion
+R1	based_on Arg1:T1 Arg2:T2
+R2	lead_to Arg1:T1 Arg2:T4
+R3	lead_to Arg1:T1 Arg2:T5

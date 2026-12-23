@@ -1,0 +1,9 @@
+T1	Ide 23 30	Tracker
+T2	Con 34 47	vehicle theft
+T3	Con 116 134	keyless car thefts
+T4	AM 172 185	relay attacks
+T5	Ide 314 321	Tracker
+T6	Con 510 529	unlocking the doors
+T7	Con 534 553	starting the engine
+R1	lead_to Arg1:T4 Arg2:T2
+R2	lead_to Arg1:T4 Arg2:T3

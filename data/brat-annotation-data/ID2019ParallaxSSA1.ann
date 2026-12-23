@@ -1,0 +1,15 @@
+T1	AM 0 8	Spoofing
+T2	Com 16 23	key fob
+T3	Com 29 33	Ford
+T4	AM 35 41	Replay
+T5	Com 42 49	key fob
+T6	Com 66 86	rolling code counter
+T7	Com 90 106	body control uni
+T8	Con 109 132	Reset rolling key table
+T9	Con 149 159	unlock car
+R1	suffer Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T2 Arg2:T3
+R3	lead_to Arg1:T4 Arg2:T8
+R4	lead_to Arg1:T4 Arg2:T9
+R5	suffer Arg1:T5 Arg2:T4
+R6	consists_of Arg1:T6 Arg2:T7

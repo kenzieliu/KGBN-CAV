@@ -1,0 +1,11 @@
+T1	Ide 31 42	US supplier
+T2	Com 45 69	home EV charging station
+T3	Vul 76 86	weaknesses
+T4	AV 94 119	remote support connection
+T5	Vul 127 146	outdated web server
+T6	Com 136 146	web server
+T7	Con 170 242	expose charger controls to a remote party without the owner's permission
+R1	related_to Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T2 Arg2:T3
+R3	hasInterface Arg1:T2 Arg2:T4
+R4	hasVulnerability Arg1:T6 Arg2:T5

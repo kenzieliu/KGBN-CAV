@@ -1,0 +1,13 @@
+T1	Ide 0 7	Hyundai
+T2	Ide 12 15	Kia
+T3	CoA 40 55	software update
+T4	Con 159 168	car theft
+T5	Con 233 247	steal vehicles
+T6	Ide 304 307	Kia
+T7	Ide 312 319	Hyundai
+T8	Vul 335 364	without an engine immobilizer
+T9	CoA 370 394	emergency patch software
+T10	CoA 747 762	software update
+R1	related_to Arg1:T8 Arg2:T1
+R2	related_to Arg1:T8 Arg2:T2
+R3	mitigates Arg1:T9 Arg2:T8

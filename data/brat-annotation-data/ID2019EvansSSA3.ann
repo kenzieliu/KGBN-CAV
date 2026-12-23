@@ -1,0 +1,15 @@
+T1	AM 0 12	Relay attack
+T2	Com 16 36	keyless entry system
+T3	Veh 74 87	DS3 Crossback
+T4	Veh 89 115	Land Rover Discovery Sport
+T5	Con 122 128	opened
+T6	Con 142 148	stolen
+T7	Veh 150 170	Land Rover Discovery
+T8	Con 197 203	opened
+R1	lead_to Arg1:T1 Arg2:T5
+R2	lead_to Arg1:T1 Arg2:T6
+R3	lead_to Arg1:T1 Arg2:T8
+R4	suffer Arg1:T2 Arg2:T1
+R5	consists_of Arg1:T2 Arg2:T3
+R6	consists_of Arg1:T2 Arg2:T4
+R7	consists_of Arg1:T2 Arg2:T7

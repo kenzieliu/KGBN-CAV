@@ -1,0 +1,6 @@
+T1	Con 0 25	Vehicle location tracking
+T2	Com 46 59	communication
+T3	Com 81 95	roadside units
+T4	Con 97 122	Tracking vehicle location
+T5	AV 132 150	location broadcast
+T6	Con 182 205	location can be tracked

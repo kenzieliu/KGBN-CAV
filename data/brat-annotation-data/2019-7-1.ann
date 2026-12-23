@@ -1,0 +1,6 @@
+T1	Ide 4 14	Boyd group
+T2	AM 178 195	ransomware attack
+T3	Con 376 410	temporary interruption of business
+T4	Con 417 435	loss of some sales
+R1	lead_to Arg1:T2 Arg2:T3
+R2	lead_to Arg1:T2 Arg2:T4

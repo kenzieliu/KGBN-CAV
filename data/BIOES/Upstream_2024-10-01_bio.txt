@@ -1,0 +1,47 @@
+In O
+October O
+2024 O
+, O
+a O
+cyberattack O
+on O
+a O
+UK B_Ide
+fleet I_Ide
+services I_Ide
+provider E_Ide
+led O
+to O
+the O
+shutdown B_Con
+of I_Con
+tracking I_Con
+and I_Con
+emergency B_Com_M_m
+alarms E_Com_M_m
+in O
+prison B_Veh_consists_of_1
+vans E_Veh_consists_of_1
+and O
+courier B_Veh_consists_of_1
+vehicles E_Veh_consists_of_1
+. O
+
+The O
+incident O
+affected B_Con
+some I_Con
+employee I_Con
+information E_Con
+. O
+
+The O
+report O
+indicated O
+that O
+customer O
+data O
+remained O
+protected O
+. O
+

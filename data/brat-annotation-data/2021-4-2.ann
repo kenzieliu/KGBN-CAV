@@ -1,0 +1,7 @@
+T1	Con 45 65	stole three vehicles
+T2	Con 146 164	stole the vehicles
+T3	Com 193 211	keyless entry fobs
+T4	Veh 321 334	Black Audi Q7
+T5	Veh 342 355	Infiniti Fx35
+R1	consists_of Arg1:T3 Arg2:T4
+R2	consists_of Arg1:T3 Arg2:T5

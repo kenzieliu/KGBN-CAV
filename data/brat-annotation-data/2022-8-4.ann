@@ -1,0 +1,10 @@
+T1	Vul 25 39	CVE-2022-37418
+T2	Ide 59 65	Nissan
+T3	Ide 67 72	Honda
+T4	Ide 77 80	Kia
+T5	Com 180 207	remote keyless entry system
+T6	Con 282 300	permanently unlock
+R1	hasVulnerability Arg1:T5 Arg2:T1
+R2	related_to Arg1:T5 Arg2:T2
+R3	related_to Arg1:T5 Arg2:T3
+R4	related_to Arg1:T5 Arg2:T4

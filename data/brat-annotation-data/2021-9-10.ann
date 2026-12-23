@@ -1,0 +1,14 @@
+T1	Veh 19 47	Dodge Challenger SRT Hellcat
+T2	Con 63 85	break into the vehicle
+T3	AM 120 133	relay attacks
+T4	Com 158 179	keyless entry systems
+T5	AM 183 196	relay attacks
+T6	Com 293 300	keyless
+R1	lead_to Arg1:T3 Arg2:T2
+R2	consists_of Arg1:T4 Arg2:T1
+R3	suffer Arg1:T4 Arg2:T3
+R4	suffer Arg1:T4 Arg2:T5
+R5	lead_to Arg1:T5 Arg2:T2
+R6	consists_of Arg1:T6 Arg2:T1
+R7	suffer Arg1:T6 Arg2:T3
+R8	suffer Arg1:T6 Arg2:T5

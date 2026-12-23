@@ -1,0 +1,8 @@
+T1	Con 0 32	Influencing the driving behavior
+T2	AM 90 98	Spoofing
+T3	Com 99 110	GNSS signal
+T4	Con 115 142	deceleration of the vehicle
+T5	AM 195 203	spoofing
+T6	Con 260 284	vehicle becomes unstable
+R1	lead_to Arg1:T2 Arg2:T4
+R2	suffer Arg1:T3 Arg2:T2

@@ -1,0 +1,7 @@
+T1	Ide 25 43	Japanese automaker
+T2	Com 46 70	insurance brokerage site
+T3	Vul 93 118	exposed cloud credentials
+T4	Com 135 142	mailbox
+T5	Con 225 295	The exposure extended beyond information visible on the public website
+R1	related_to Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T2 Arg2:T3

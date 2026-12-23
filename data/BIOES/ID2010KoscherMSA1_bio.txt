@@ -1,0 +1,142 @@
+Reading B_Con
+memory I_Con
+contents E_Con
+from O
+the O
+telematics B_Com_hasInterface_1
+ECU E_Com_hasInterface_1
+without O
+sufficient O
+authentication O
+. O
+
+Sending O
+the O
+standard O
+command O
+for O
+reading B_Con
+sensitive I_Con
+memory E_Con
+areas O
+of O
+the O
+ECU S_Com
+via O
+OBD S_AV_hasInterface_1
+. O
+
+Authentication O
+not O
+neccessary O
+. O
+
+Firmware S_Com_hasVulnerability_1
+with O
+hardcoded B_Vul_hasVulnerability_1
+keys E_Vul_hasVulnerability_1
+could O
+be O
+extracted O
+without O
+any O
+authentication O
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+of O
+the O
+firmware S_Com_M_1
+from O
+the O
+telematics B_Com_consists_of_1
+ECU E_Com_consists_of_1
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+of O
+the O
+telematics B_Com_suffer_1
+firmware E_Com_suffer_1
+. O
+
+Firmware S_Com
+could O
+be O
+reverse O
+engineered O
+. O
+
+Firmware S_Com
+functions O
+could O
+be O
+identified O
+. O
+
+Firmware O
+Modification O
+. O
+
+Modifying O
+firmware S_Com
+. O
+
+Maclicious O
+firmware O
+image O
+created O
+. O
+
+Bridging O
+of O
+two O
+CAN S_Com
+networks O
+by O
+flashing O
+modified O
+firmware O
+on O
+the O
+telematics B_Com
+ECU E_Com
+. O
+
+Uploading O
+modified O
+firmware O
+on O
+the O
+ECU S_Com
+by O
+sending O
+the O
+standard O
+command O
+for O
+reflashing O
+the O
+ECU S_Com
+via O
+OBD S_AV
+. O
+
+Bridging O
+of O
+both O
+CAN S_Com
+networks O
+through O
+injection O
+of O
+malicious O
+code O
+into O
+the O
+telematic B_Com
+module E_Com
+. O
+

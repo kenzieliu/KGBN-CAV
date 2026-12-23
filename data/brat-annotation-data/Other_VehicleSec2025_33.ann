@@ -1,0 +1,10 @@
+T1	AM 0 62	Small changes to recorded lane widths in a high-definition map
+T2	Com 43 62	high-definition map
+T3	Com 86 113	autonomous driving software
+T4	Com 145 153	Autoware
+T5	Con 177 226	affected both route planning and steering control
+T6	Con 250 287	deviated from its intended trajectory
+R1	suffer Arg1:T2 Arg2:T1
+R2	suffer Arg1:T3 Arg2:T1
+R3	lead_to Arg1:T1 Arg2:T5
+R4	lead_to Arg1:T1 Arg2:T6

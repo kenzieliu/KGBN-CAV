@@ -1,0 +1,36 @@
+T1	Con 0 38	Extraction of the security access keys
+T2	Com 48 73	Parking Assistance Module
+T3	Com 81 121	Ford Integrated Diagnostic Software tool
+T4	AM 125 144	Reverse Engineering
+T5	Com 152 160	firmware
+T6	AM 162 181	Reverse Engineering
+T7	Com 189 229	Ford Integrated Diagnostic Software tool
+T8	Con 239 253	407 Keys found
+T9	Com 261 264	PAM
+T10	Con 266 303	identification of diagnostic messages
+T11	Con 305 332	Prevent vehicle from moving
+T12	Com 349 355	brakes
+T13	Com 366 388	diagnostic CAN message
+T14	AM 390 398	Spoofing
+T15	Com 402 414	CAN messages
+T16	Con 416 432	Brake activation
+T17	Con 456 475	Bleeding the brakes
+T18	AM 479 487	spoofing
+T19	Com 490 511	diagnotic CAN message
+T20	AM 547 555	Spoofing
+T21	Com 559 571	CAN messages
+T22	Con 573 587	Brake bleeding
+R1	lead_to Arg1:T4 Arg2:T1
+R2	consists_of Arg1:T5 Arg2:T3
+R3	suffer Arg1:T5 Arg2:T4
+R4	lead_to Arg1:T6 Arg2:T8
+R5	lead_to Arg1:T6 Arg2:T10
+R6	suffer Arg1:T7 Arg2:T6
+R7	suffer Arg1:T13 Arg2:T14
+R8	lead_to Arg1:T14 Arg2:T11
+R9	lead_to Arg1:T14 Arg2:T16
+R10	suffer Arg1:T15 Arg2:T14
+R11	lead_to Arg1:T18 Arg2:T17
+R12	suffer Arg1:T19 Arg2:T18
+R13	lead_to Arg1:T20 Arg2:T22
+R14	suffer Arg1:T21 Arg2:T20

@@ -1,0 +1,8 @@
+T1	Con 0 39	Misleading image classification network
+T2	Com 81 109	image classification network
+T3	Com 110 122	Clarifai.com
+T4	Com 305 313	Clarifai
+T5	Con 421 460	Misleading image classification network
+T6	AM 466 481	targeted attack
+T7	Com 642 650	Clarifai
+R1	lead_to Arg1:T6 Arg2:T5

@@ -1,0 +1,47 @@
+A O
+Chinese B_Ide_M_m
+supplier I_Ide_M_m
+of I_Ide_M_m
+vehicle I_Ide_M_m
+thermostats I_Ide_M_m
+and I_Ide_M_m
+temperature I_Ide_M_m
+sensors E_Ide_M_m
+suffered O
+a O
+ransomware B_AM_M_m
+incident E_AM_M_m
+in O
+June O
+2024 O
+. O
+
+More B_Con_lead_to_1
+than I_Con_lead_to_1
+300 I_Con_lead_to_1
+GB I_Con_lead_to_1
+of I_Con_lead_to_1
+sensitive I_Con_lead_to_1
+information I_Con_lead_to_1
+reportedly I_Con_lead_to_1
+left I_Con_lead_to_1
+the I_Con_lead_to_1
+company E_Con_lead_to_1
+. O
+
+Its O
+online B_Con_lead_to_1
+services I_Con_lead_to_1
+were I_Con_lead_to_1
+also I_Con_lead_to_1
+disrupted E_Con_lead_to_1
+, O
+affecting B_Con_lead_to_1
+the I_Con_lead_to_1
+supplier's I_Con_lead_to_1
+ability I_Con_lead_to_1
+to I_Con_lead_to_1
+conduct I_Con_lead_to_1
+business E_Con_lead_to_1
+. O
+

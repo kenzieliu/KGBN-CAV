@@ -1,0 +1,15 @@
+T1	Veh 28 44	robotic vehicles
+T2	Com 63 80	control algorithm
+T3	Veh 84 99	robotic vehicle
+T4	Com 158 184	intrusion detection system
+T5	Com 251 254	IDS
+T6	Com 376 394	sensor measurement
+T7	Com 399 415	actuator signals
+T8	Com 468 486	sensor measurement
+T9	Com 491 507	actuator signals
+T10	Con 564 591	Service/Business disruption
+T11	Con 593 615	Manipulate car systems
+T12	Con 702 729	deviate the robotic vehicle
+R1	consists_of Arg1:T2 Arg2:T3
+R2	consists_of Arg1:T4 Arg2:T3
+R3	consists_of Arg1:T5 Arg2:T3

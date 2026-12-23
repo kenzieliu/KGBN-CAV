@@ -1,0 +1,13 @@
+T1	Con 0 13	Vehicle theft
+T2	AM 17 24	jamming
+T3	Com 31 35	GPRS
+T4	Con 48 62	getting access
+T5	Com 79 91	magnetic key
+T6	AM 93 100	Jamming
+T7	Com 101 105	GPRS
+T8	Con 114 152	Vehicle's security system was disabled
+R1	lead_to Arg1:T2 Arg2:T1
+R2	lead_to Arg1:T2 Arg2:T4
+R3	suffer Arg1:T3 Arg2:T2
+R4	lead_to Arg1:T6 Arg2:T8
+R5	suffer Arg1:T7 Arg2:T6

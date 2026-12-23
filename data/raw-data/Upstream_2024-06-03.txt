@@ -1,0 +1,1 @@
+In June 2024, ransomware interrupted a US software provider whose dealership management platform served about 15,000 dealers. The loss of shared software disrupted dealership operations across the country for nearly three weeks. The outage affected many businesses through their dependence on one provider.

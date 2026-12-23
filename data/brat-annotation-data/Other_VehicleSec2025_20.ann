@@ -1,0 +1,8 @@
+T1	AV 2 5	CAN
+T2	Vul 22 76	valid in one driving mode may be unexpected in another
+T3	CoA 145 210	used electronic control unit fingerprints to check message origin
+T4	Com 150 173	electronic control unit
+T5	Veh 244 256	Toyota Prius
+T6	Ide 244 250	Toyota
+R1	mitigates Arg1:T3 Arg2:T2
+R2	related_to Arg1:T5 Arg2:T6

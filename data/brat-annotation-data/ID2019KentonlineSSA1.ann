@@ -1,0 +1,8 @@
+T1	AM 0 12	Relay attack
+T2	Com 16 36	keyless entry system
+T3	AM 50 62	Relay attack
+T4	Com 66 83	keyless go system
+T5	Con 85 94	Car theft
+R1	suffer Arg1:T2 Arg2:T1
+R2	lead_to Arg1:T3 Arg2:T5
+R3	suffer Arg1:T4 Arg2:T3

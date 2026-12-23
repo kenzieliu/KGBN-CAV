@@ -1,0 +1,19 @@
+T1	AM 0 8	Sniffing
+T2	Com 52 66	cruise control
+T3	AM 68 76	Sniffing
+T4	Com 113 127	Cruise Control
+T5	AM 178 186	Spoofing
+T6	Con 238 248	accelerate
+T7	Con 253 263	decelerate
+T8	AM 277 285	Spoofing
+T9	Con 332 351	Vehicle accelerates
+T10	Com 397 411	cruise control
+T11	AM 419 427	Spoofing
+T12	Con 463 482	Vehicle decelerates
+T13	Com 516 530	cruise control
+R1	suffer Arg1:T2 Arg2:T1
+R2	suffer Arg1:T4 Arg2:T3
+R3	lead_to Arg1:T5 Arg2:T6
+R4	lead_to Arg1:T5 Arg2:T7
+R5	lead_to Arg1:T8 Arg2:T9
+R6	lead_to Arg1:T11 Arg2:T12

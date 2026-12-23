@@ -1,0 +1,30 @@
+T1	Com 11 24	Flash Process
+T2	Com 37 53	flashing process
+T3	Com 59 74	diagnostic tool
+T4	Con 76 105	Flashing information avilable
+T5	Con 211 228	Authorized access
+T6	Com 275 283	firmware
+T7	Com 337 345	firmware
+T8	Com 349 352	ECU
+T9	Com 363 371	firmware
+T10	Con 379 400	Control over steering
+T11	Com 425 433	firmware
+T12	Com 437 440	ECU
+T13	Com 494 502	firmware
+T14	Com 506 509	ECU
+T15	Com 520 528	firmware
+T16	Com 532 535	ECU
+T17	Com 551 568	Firmware Checksum
+T18	Con 584 612	Breaking checksum validation
+T19	Com 628 645	firmware checksum
+T20	AM 650 661	brute force
+T21	Con 756 786	Malicious firmware is accepted
+T22	Com 790 793	ECU
+R1	consists_of Arg1:T2 Arg2:T3
+R2	consists_of Arg1:T7 Arg2:T8
+R3	consists_of Arg1:T11 Arg2:T12
+R4	consists_of Arg1:T13 Arg2:T14
+R5	consists_of Arg1:T15 Arg2:T16
+R6	suffer Arg1:T19 Arg2:T20
+R7	lead_to Arg1:T20 Arg2:T18
+R8	lead_to Arg1:T20 Arg2:T21

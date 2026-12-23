@@ -1,0 +1,102 @@
+Firmware O
+Extraction O
+. O
+
+Firmware O
+extraction O
+of O
+the O
+telematics B_Com_M_m
+ECU E_Com_M_m
+by O
+CAN O
+diagnostic O
+function O
+via O
+OBD S_AV_hasInterface_1
+. O
+
+Obtainment B_Con
+of I_Con
+Telematic I_Con
+Firmware E_Con
+. O
+
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+Firmware S_Com_M_m
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Firmware B_Com_consists_of_1
+Functionality E_Com_consists_of_1
+. O
+
+Development O
+of O
+malicious O
+smartphone O
+application O
+for O
+authorized O
+user O
+smartphone O
+that O
+checks O
+for O
+new O
+Bluetooth S_Com
+connections O
+. O
+
+If O
+a O
+telematic O
+device O
+is O
+in O
+range O
+the O
+app O
+connects O
+to O
+it O
+. O
+
+Authorized B_Con
+communication I_Con
+with I_Con
+telematic I_Con
+device E_Con
+possible O
+. O
+
+Sending O
+malicious O
+Payload O
+. O
+
+App O
+sends O
+malicious O
+payload O
+for O
+buffer B_Con
+overflow E_Con
+via O
+Bluetooth S_AV
+. O
+
+Buffer B_Con
+overflow E_Con
+with O
+paired O
+Android O
+phone O
+and O
+Trojan B_Con
+app E_Con
+. O
+

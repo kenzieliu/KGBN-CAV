@@ -1,0 +1,40 @@
+T1	Com 11 29	WLAN communication
+T2	Com 90 103	MAC addresses
+T3	Vul 146 179	Denial-of-Service-Vulnerabilities
+T4	Com 187 202	802.11 Protocol
+T5	AM 310 318	spoofing
+T6	Com 322 344	authentication message
+T7	Com 448 461	MAC addresses
+T8	AM 582 590	Spoofing
+T9	Com 610 628	MAC layer services
+T10	AM 639 647	Spoofing
+T11	Com 655 679	Deauthentication message
+T12	AM 692 702	DoS attack
+T13	AM 723 731	Spoofing
+T14	Com 739 758	Association Message
+T15	AM 760 768	Spoofing
+T16	Com 772 788	Polling messages
+T17	AM 790 798	Spoofing
+T18	Com 802 815	TIM Embassies
+T19	Con 817 852	Clients can be erroneously awakened
+T20	Con 1113 1143	Blocking communication channel
+T21	AM 1365 1373	Spoofing
+T22	Com 1393 1411	MAC layer services
+T23	AM 1422 1430	Spoofing
+T24	Com 1438 1462	Deauthentication message
+T25	AM 1475 1485	DoS attack
+T26	AM 1506 1514	Spoofing
+T27	Com 1522 1541	Association Message
+T28	AM 1543 1551	Spoofing
+T29	Com 1555 1571	Polling messages
+T30	AM 1573 1581	Spoofing
+T31	Com 1585 1598	TIM Embassies
+T32	Con 1600 1635	Clients can be erroneously awakened
+T33	Con 1752 1782	Valid clients can be prevented
+R1	hasVulnerability Arg1:T4 Arg2:T3
+R2	suffer Arg1:T6 Arg2:T5
+R3	suffer Arg1:T9 Arg2:T8
+R4	lead_to Arg1:T17 Arg2:T19
+R5	suffer Arg1:T22 Arg2:T21
+R6	lead_to Arg1:T30 Arg2:T32
+R7	lead_to Arg1:T30 Arg2:T33

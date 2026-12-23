@@ -1,0 +1,47 @@
+Denial B_AM_M_m
+of I_AM_M_m
+service I_AM_M_m
+attack E_AM_M_m
+to O
+prevent B_Con_lead_to_1
+the I_Con_lead_to_1
+start I_Con_lead_to_1
+of I_Con_lead_to_1
+the I_Con_lead_to_1
+vehicle I_Con_lead_to_1
+engine E_Con_lead_to_1
+by O
+continous O
+sending O
+of O
+CAN S_Com_suffer_1
+messages O
+with O
+ID O
+0 O
+( O
+violation O
+of O
+CAN S_Com
+standard). O
+Access O
+to O
+CAN O
+via O
+OBD O
+. O
+
+Continuously O
+sending O
+CAN O
+messages O
+with O
+high O
+priority O
+. O
+
+Engine O
+doesn't O
+start O
+. O
+

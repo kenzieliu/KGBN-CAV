@@ -1,0 +1,45 @@
+Monitoring O
+CAN O
+traffic O
+of O
+a O
+Cadillac B_Veh_M_m
+ELR E_Veh_M_m
+via O
+its O
+OBD B_AV
+port E_AV
+. O
+
+Accessing O
+the O
+CAN-Bus S_Com_M_m
+via O
+OBD B_AV_hasInterface_1
+port E_AV_hasInterface_1
+, O
+then O
+decoding O
+the O
+data O
+. O
+
+Driving O
+data O
+like O
+speed O
+, O
+state-of-charge, O
+consumption O
+, O
+GPS S_Com_consists_of_1
+position O
+, O
+and O
+milage O
+was O
+decoded O
+and O
+exported O
+. O
+

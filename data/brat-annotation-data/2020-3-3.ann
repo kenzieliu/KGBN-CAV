@@ -1,0 +1,11 @@
+T1	Com 23 40	autonomous pilots
+T2	Ide 45 53	comma.ai
+T3	Com 114 129	Flexray network
+T4	Veh 298 307	Audi Q8’s
+T5	Com 308 324	flexray protocol
+T6	Com 341 344	CAN
+T7	Com 478 489	FlexRay bus
+T8	Com 505 537	Electric power assisted steering
+T9	Com 551 554	CAN
+T10	Com 560 567	FlexRay
+R1	related_to Arg1:T1 Arg2:T2

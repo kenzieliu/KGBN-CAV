@@ -1,0 +1,24 @@
+T1	Com 46 72	EV charging infrastructure
+T2	Com 131 157	Open Charge Point Protocol
+T3	Com 160 164	OCPP
+T4	AM 220 257	distributed denial-of-service attacks
+T5	Vul 303 326	outdated Linux versions
+T6	Vul 328 348	unnecessary services
+T7	Vul 354 373	inadequate controls
+T8	Com 492 515	charging infrastructure
+T9	Com 547 558	EV chargers
+T10	CoA 598 622	encrypted communications
+T11	CoA 843 884	EV owner authentication and authorization
+T12	Com 914 929	cloud component
+T13	Com 937 960	charging infrastructure
+T14	CoA 966 1001	hardening the actual charging units
+T15	AM 1010 1028	physical tampering
+R1	suffer Arg1:T1 Arg2:T4
+R2	hasVulnerability Arg1:T1 Arg2:T5
+R3	hasVulnerability Arg1:T1 Arg2:T6
+R4	hasVulnerability Arg1:T1 Arg2:T7
+R5	consists_of Arg1:T2 Arg2:T1
+R6	consists_of Arg1:T3 Arg2:T1
+R7	mitigates Arg1:T11 Arg2:T4
+R8	consists_of Arg1:T12 Arg2:T13
+R9	mitigates Arg1:T14 Arg2:T15

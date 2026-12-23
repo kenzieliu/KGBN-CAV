@@ -1,0 +1,12 @@
+T1	Com 0 9	Telematic
+T2	Com 14 31	Infotainment unit
+T3	Veh 35 46	Nissan Leaf
+T4	Com 91 105	backend server
+T5	Com 143 146	GPS
+T6	Com 169 173	SRAM
+T7	Com 178 188	Flash data
+T8	Con 388 440	Car locations and GPS coordinates could be monitored
+R1	consists_of Arg1:T1 Arg2:T3
+R2	consists_of Arg1:T2 Arg2:T3
+R3	consists_of Arg1:T4 Arg2:T3
+R4	consists_of Arg1:T5 Arg2:T3

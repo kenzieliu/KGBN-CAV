@@ -1,0 +1,10 @@
+T1	Com 34 48	telematics ECU
+T2	Con 58 71	remote access
+T3	Com 88 91	CAN
+T4	Con 101 142	Safety-critical systems can be controlled
+T5	Con 188 203	control the car
+T6	AM 224 232	Spoofing
+T7	Com 276 283	CAN bus
+T8	Con 285 320	Engine and brakes could be disabled
+R1	lead_to Arg1:T6 Arg2:T8
+R2	suffer Arg1:T7 Arg2:T6

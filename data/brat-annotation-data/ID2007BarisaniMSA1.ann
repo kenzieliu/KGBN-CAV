@@ -1,0 +1,13 @@
+T1	Com 11 28	Radio Data System
+T2	AM 30 43	Eavesdropping
+T3	Com 44 47	RDS
+T4	Con 49 65	Information Gain
+T5	Com 69 91	RDS Data Transmissions
+T6	AM 93 102	Hijacking
+T7	Com 110 132	communication channels
+T8	Con 134 165	Access to Communication Channel
+T9	Con 385 409	Diversion of the vehicle
+R1	lead_to Arg1:T2 Arg2:T4
+R2	suffer Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T6 Arg2:T8
+R4	suffer Arg1:T7 Arg2:T6

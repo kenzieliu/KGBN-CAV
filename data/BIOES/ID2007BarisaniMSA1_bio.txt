@@ -1,0 +1,79 @@
+Monitoring O
+Radio B_Com
+Data I_Com
+System E_Com
+. O
+
+Eavesdropping S_AM_M_m
+RDS S_Com_suffer_1
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+on O
+RDS B_Com
+Data I_Com
+Transmissions E_Com
+. O
+
+Hijacking S_AM_M_m
+of O
+the O
+communication B_Com_suffer_1
+channels E_Com_suffer_1
+. O
+
+Access B_Con_lead_to_1
+to I_Con_lead_to_1
+Communication I_Con_lead_to_1
+Channel E_Con_lead_to_1
+. O
+
+Sending O
+malicious O
+RDS-TMC O
+messages O
+. O
+
+Injecting O
+RDS-TMC O
+messages O
+. O
+
+Incorrect O
+information O
+is O
+being O
+channelled O
+into O
+the O
+vehicle: O
+traffic O
+jam O
+, O
+bad O
+weather O
+, O
+full O
+parking O
+garages O
+, O
+overcrowded O
+workshop O
+, O
+casualties O
+, O
+road O
+works O
+. O
+
+Diversion B_Con
+of I_Con
+the I_Con
+vehicle E_Con
+due O
+to O
+incorrect O
+information O
+. O
+

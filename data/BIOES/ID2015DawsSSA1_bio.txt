@@ -1,0 +1,33 @@
+Vehicle B_Con
+location I_Con
+tracking E_Con
+by O
+intercepting O
+the O
+communication S_Com
+between O
+vehicles O
+and O
+roadside B_Com
+units E_Com
+. O
+
+Tracking B_Con
+vehicle I_Con
+location E_Con
+based O
+on O
+location B_AV
+broadcast E_AV
+of O
+connected O
+vehicles O
+. O
+
+Vehicle O
+location B_Con
+can I_Con
+be I_Con
+tracked E_Con
+. O
+

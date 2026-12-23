@@ -1,0 +1,10 @@
+T1	Ide 9 14	Mazda
+T2	Ide 221 226	Mazda
+T3	Com 333 354	infotainment software
+T4	Com 437 458	infotainment software
+T5	Vul 459 475	could not decode
+T6	CoA 537 554	replacing the CMU
+T7	Com 595 614	infotainment system
+R1	related_to Arg1:T3 Arg2:T2
+R2	hasVulnerability Arg1:T4 Arg2:T5
+R3	mitigates Arg1:T6 Arg2:T5

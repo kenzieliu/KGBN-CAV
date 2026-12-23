@@ -1,0 +1,42 @@
+Adversarial O
+Examples O
+with O
+Dense O
+Adversary O
+Generation O
+( O
+DAG O
+) O
+Algorithm O
+to O
+attack O
+semantic O
+segmentation O
+and O
+object O
+detection O
+. O
+
+Cross-Network O
+Transfer: O
+like O
+Cross-Training O
+Transfer O
+only O
+with O
+different O
+network O
+structures O
+. O
+
+Cross-Network O
+Transfer: O
+Performance O
+drops O
+in O
+the O
+2 O
+% O
+range O
+. O
+

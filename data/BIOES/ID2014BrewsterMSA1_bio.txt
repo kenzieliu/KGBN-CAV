@@ -1,0 +1,78 @@
+Security O
+investigation O
+of O
+OBD B_Com_consists_of_1
+Dongle E_Com_consists_of_1
+uncovered O
+missing B_Vul_hasVulnerability_1
+encryption E_Vul_hasVulnerability_1
+of O
+http B_Com_M_m
+connection E_Com_M_m
+with O
+backend B_Com
+server E_Com
+. O
+
+Injecting O
+malware O
+on O
+OBD B_Com
+device E_Com
+. O
+
+Malware O
+was O
+installed O
+on O
+the O
+remote B_Com
+OBD I_Com
+device E_Com
+. O
+
+Spoofing S_AM_M_m
+commands O
+to O
+trigger B_Con_lead_to_1
+vehicle I_Con_lead_to_1
+functions E_Con_lead_to_1
+via O
+the O
+attached O
+infected O
+OBD O
+Dongle O
+. O
+
+Doors O
+were O
+unlocked S_Con_lead_to_1
+, O
+manipulation B_Con_lead_to_1
+of I_Con_lead_to_1
+displayed I_Con_lead_to_1
+information E_Con_lead_to_1
+on O
+the O
+dash B_Com
+board E_Com
+. O
+
+Tracking O
+vehicle O
+location O
+and O
+driving O
+behavior O
+. O
+
+Vehicle B_Con
+location I_Con
+and I_Con
+driving I_Con
+behavior I_Con
+was I_Con
+tracked E_Con
+. O
+

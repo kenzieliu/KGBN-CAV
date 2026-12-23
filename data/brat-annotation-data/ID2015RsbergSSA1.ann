@@ -1,0 +1,8 @@
+T1	AM 0 12	Relay attack
+T2	Com 16 36	keyless entry system
+T3	AM 61 66	relay
+T4	Con 232 238	unlock
+T5	Con 251 260	Unlocking
+R1	suffer Arg1:T2 Arg2:T1
+R2	lead_to Arg1:T3 Arg2:T4
+R3	lead_to Arg1:T3 Arg2:T5

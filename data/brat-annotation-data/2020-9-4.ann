@@ -1,0 +1,7 @@
+T1	Com 42 54	Android Auto
+T2	Con 78 95	permission bypass
+T3	Vul 106 136	unsafe Android reference token
+T4	Vul 167 209	local information disclosure vulnerability
+T5	Con 224 252	command execution privileges
+R1	hasVulnerability Arg1:T1 Arg2:T3
+R2	hasVulnerability Arg1:T1 Arg2:T4

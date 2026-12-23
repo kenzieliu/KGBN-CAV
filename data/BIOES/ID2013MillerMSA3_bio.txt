@@ -1,0 +1,61 @@
+Monitoring O
+CAN B_Com
+messages E_Com
+. O
+
+CAN B_Com
+messages E_Com
+was O
+captured O
+via O
+connection O
+to O
+OBD S_AV
+. O
+
+Identification O
+of O
+accurate O
+packet O
+. O
+
+Obtainment O
+of O
+CAN B_Com
+messages E_Com
+. O
+
+Deactivating B_Con_lead_to_1
+the I_Con_lead_to_1
+lighting E_Con_lead_to_1
+of O
+the O
+vehicle O
+by O
+spoofing S_AM_M_m
+a O
+diagnostic B_Com_suffer_1
+message E_Com_suffer_1
+after O
+overcoming O
+the O
+security B_Com
+access E_Com
+. O
+
+Sending O
+modified O
+CAN B_Com_suffer_1
+message E_Com_suffer_1
+on O
+the O
+bus S_Com_suffer_1
+. O
+
+Failure B_Con_lead_to_1
+of I_Con_lead_to_1
+the I_Con_lead_to_1
+vehicle I_Con_lead_to_1
+lightning E_Con_lead_to_1
+. O
+

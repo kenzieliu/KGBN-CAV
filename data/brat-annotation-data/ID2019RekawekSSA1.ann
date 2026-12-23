@@ -1,0 +1,6 @@
+T1	Ide 35 40	Skoda
+T2	Com 41 55	mobile app API
+T3	Con 144 168	access unauthorized data
+T4	Con 170 207	Obtain any car's vehicleHealthReports
+T5	Con 214 255	get access to vehicleHealthReport details
+R1	related_to Arg1:T2 Arg2:T1

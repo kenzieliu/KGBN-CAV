@@ -1,0 +1,12 @@
+T1	Con 29 35	stolen
+T2	AM 130 135	relay
+T3	Con 203 209	stolen
+T4	Con 338 355	electronic thefts
+T5	Con 407 412	stole
+T6	Con 458 463	stole
+T7	Veh 557 571	Lexus vehicles
+T8	Veh 573 586	Toyota models
+T9	Veh 588 599	Land Rovers
+T10	Veh 601 613	Range Rovers
+T11	Veh 619 637	Ford pickup trucks
+R1	lead_to Arg1:T2 Arg2:T1

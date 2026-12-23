@@ -1,0 +1,39 @@
+Investigation O
+of O
+security O
+issues O
+on O
+several O
+third B_Com
+party I_Com
+devices E_Com
+uncovers O
+several O
+vulnerabilities O
+. O
+
+Firmware S_Com_consists_of_1
+extraction O
+from O
+OBD-Dongle B_Com_M_m
+device E_Com_M_m
+( O
+external O
+flash O
+) O
+. O
+Decrypted O
+firmware S_Com_consists_of_1
+was O
+extracted O
+. O
+
+Thus O
+, O
+arbitrary O
+code O
+could O
+be O
+injected O
+. O
+

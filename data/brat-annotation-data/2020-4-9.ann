@@ -1,0 +1,4 @@
+T1	Ide 29 45	trucking company
+T2	AM 64 81	ransomware attack
+T3	Con 117 139	system was locked down
+R1	lead_to Arg1:T2 Arg2:T3

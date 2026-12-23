@@ -1,0 +1,17 @@
+T1	Com 24 33	Head Unit
+T2	AV 97 119	USB-Ethernet-Interface
+T3	Vul 127 159	non existing security mechanisms
+T4	Com 189 203	update service
+T5	Com 208 217	Head Unit
+T6	Com 263 266	USB
+T7	Vul 271 283	no signature
+T8	Con 285 307	Getting root privilege
+T9	Con 377 397	gain root privileges
+T10	Com 405 414	head unit
+T11	Con 416 440	Acquired Root privileges
+T12	Com 448 457	Head Unit
+T13	Con 483 507	Acquired Root privileges
+T14	Com 515 524	Head Unit
+R1	hasVulnerability Arg1:T1 Arg2:T3
+R2	consists_of Arg1:T4 Arg2:T5
+R3	hasVulnerability Arg1:T6 Arg2:T7

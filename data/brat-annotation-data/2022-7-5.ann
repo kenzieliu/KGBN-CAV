@@ -1,0 +1,13 @@
+T1	Veh 36 49	Hyundai loniq
+T2	Com 81 90	head unit
+T3	Com 91 99	firmware
+T4	Con 243 261	granted him access
+T5	Com 269 279	root shell
+T6	Com 287 296	head unit
+T7	Com 332 345	app framework
+T8	Com 398 414	dashboard's APIs
+T9	Con 431 453	monitor the car status
+T10	Con 458 487	control the locking mechanism
+R1	consists_of Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T3 Arg2:T2
+R3	consists_of Arg1:T5 Arg2:T6

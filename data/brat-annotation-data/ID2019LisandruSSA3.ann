@@ -1,0 +1,5 @@
+T1	Com 33 49	seatbelt warning
+T2	Veh 55 67	Dacia Duster
+T3	Con 111 127	Enable functions
+T4	Con 186 203	Adjust media skin
+R1	consists_of Arg1:T1 Arg2:T2

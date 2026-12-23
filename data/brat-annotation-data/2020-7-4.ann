@@ -1,0 +1,11 @@
+T1	Ide 48 53	Tesla
+T2	Com 56 63	dashcam
+T3	Com 64 74	hard drive
+T4	Vul 90 138	none of the dashcam recording outputs was signed
+T5	Com 280 289	MP4 video
+T6	Com 305 312	dashcam
+T7	Con 432 454	cost a lot to insurers
+T8	Com 520 527	dashcam
+R1	related_to Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T3 Arg2:T2
+R3	hasVulnerability Arg1:T3 Arg2:T4

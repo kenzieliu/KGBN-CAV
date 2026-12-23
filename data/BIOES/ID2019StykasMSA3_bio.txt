@@ -1,0 +1,85 @@
+Security O
+investigation O
+of O
+three O
+vehicle O
+tracking B_Com
+app I_Com
+APIs E_Com
+uncovered O
+several O
+vulnerabilities O
+. O
+
+Thus O
+, O
+vehicles O
+can O
+be O
+tracked S_Con
+and O
+immobilized S_Con
+by O
+an O
+attacker O
+. O
+
+Deleting O
+theft O
+alert O
+subscription O
+( O
+geofence O
+) O
+from O
+app O
+. O
+
+Vehicle O
+can O
+be O
+stolen S_Con
+without O
+any O
+alert O
+to O
+police O
+. O
+
+Sending O
+immobilizing O
+command O
+. O
+
+Vehicle B_Con
+could I_Con
+not I_Con
+be I_Con
+started E_Con
+. O
+
+Potential O
+saftey O
+issues O
+if O
+that O
+command O
+is O
+triggered O
+while O
+driving O
+. O
+
+This O
+could O
+be O
+triggered O
+for O
+all O
+vehicles O
+connected O
+to O
+the O
+server O
+. O
+

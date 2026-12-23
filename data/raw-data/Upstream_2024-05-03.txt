@@ -1,0 +1,1 @@
+A breach at a European supplier of fleet management devices surfaced on an underground forum in May 2024. The exposed material included tracking device identifiers, live vehicle location data and billing details. The records could link a particular tracking unit to a vehicle's movements.

@@ -1,0 +1,81 @@
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+the O
+Security B_Com_M_1
+Access E_Com_M_1
+of O
+the O
+Park B_Com_consists_of_1
+Assistence I_Com_consists_of_1
+Module E_Com_consists_of_1
+( O
+PAM). O
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+the O
+Security B_Com_M_1
+Access E_Com_M_1
+of O
+PAM S_Com_consists_of_1
+with O
+diagnostic O
+tool O
+software O
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Security B_Com
+Access E_Com
+. O
+
+Firmware S_Com
+Extraction O
+. O
+
+Download O
+of O
+PAM B_Com
+firmware E_Com
+via O
+diagnostic O
+tool O
+. O
+
+Obtainment B_Con
+of I_Con
+Firmware E_Con
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+Firmware S_Com_suffer_1
+. O
+
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+of O
+the O
+PAM B_Com_consists_of_1
+Chip E_Com_consists_of_1
+( O
+Renesas B_Com_consists_of_1
+V850 E_Com_consists_of_1
+) O
+firmware S_Com_M_1
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Firmware S_Com
+. O
+
+Sending O
+of O
+CAN O
+messages O
+possible O
+. O
+

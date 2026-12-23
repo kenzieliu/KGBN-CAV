@@ -1,0 +1,6 @@
+T1	AM 10 49	light reflected from altered road signs
+T2	Con 54 112	interfere with a vehicle camera's ability to classify them
+T3	Com 71 85	vehicle camera
+T4	AM 136 159	retroreflective patches
+R1	suffer Arg1:T3 Arg2:T1
+R2	lead_to Arg1:T1 Arg2:T2

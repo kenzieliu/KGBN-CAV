@@ -1,0 +1,130 @@
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+GSM B_Com_suffer_1
+connection E_Com_suffer_1
+. O
+
+Setting O
+up O
+a O
+GSM B_Com_consists_of_1
+network E_Com_consists_of_1
+and O
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+of O
+the O
+data B_Com_M_m
+transmissions E_Com_M_m
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Data B_Com_consists_of_1
+Transmissions E_Com_consists_of_1
+of O
+the O
+GSM B_Com_consists_of_1
+network E_Com_consists_of_1
+. O
+
+Sending O
+malicious O
+messages O
+to O
+communicate O
+with O
+board B_Com
+computer E_Com
+. O
+
+Spoofing S_AM_suffer_1
+of O
+Server O
+identity O
+in O
+order O
+to O
+communicate O
+directly O
+with O
+the O
+on O
+board B_Com_suffer_1
+computer E_Com_suffer_1
+. O
+
+Communication O
+with O
+Board B_Com
+Computer E_Com
+. O
+
+Unlocking B_Con
+and I_Con
+starting I_Con
+of I_Con
+vehicles E_Con
+by O
+using O
+a O
+malicious O
+SMS O
+. O
+
+Sending O
+commands O
+to O
+unlock O
+the O
+doors O
+and O
+deactivate O
+the O
+alarm S_Com
+. O
+
+Unlocking B_Con
+the I_Con
+door E_Con
+. O
+
+Deactivation B_Con
+of I_Con
+the I_Con
+alarm E_Con
+. O
+
+Capturing O
+GPS B_Com
+coordinates E_Com
+by O
+setting O
+um O
+an O
+ad-hoc O
+GSM O
+network O
+and O
+catching O
+SMS S_Com
+that O
+is O
+sent O
+from O
+car O
+to O
+server O
+. O
+
+Capturing O
+GPS B_Com
+coordinates E_Com
+. O
+
+Locating B_Con
+the I_Con
+vehicle E_Con
+. O
+

@@ -1,0 +1,17 @@
+Relay B_AM_M_m
+attack E_AM_M_m
+on O
+keyless B_Com_M_1
+entry I_Com_M_1
+system E_Com_M_1
+of O
+a O
+Volvo B_Veh_consists_of_1
+XC90 E_Veh_consists_of_1
+. O
+
+Car O
+was O
+stolen S_Con_lead_to_1
+. O
+

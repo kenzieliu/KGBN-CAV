@@ -1,0 +1,4 @@
+T1	Con 2 16	stolen vehicle
+T2	Vul 21 109	continue to accept a driver's controls even when the person behind the wheel has changed
+T3	CoA 111 120	AutoWatch
+R1	mitigates Arg1:T3 Arg2:T2

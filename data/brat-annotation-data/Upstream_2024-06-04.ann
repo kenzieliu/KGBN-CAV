@@ -1,0 +1,11 @@
+T1	Vul 21 42	authorization failure
+T2	Ide 48 64	Korean automaker
+T3	Com 67 81	dealer service
+T4	Con 114 143	unauthorized vehicle tracking
+T5	AM 148 163	remote commands
+T6	Con 176 219	access to owners' names and contact details
+T7	CoA 238 259	corrected the problem
+R1	hasVulnerability Arg1:T3 Arg2:T1
+R2	related_to Arg1:T3 Arg2:T2
+R3	mitigates Arg1:T7 Arg2:T1
+R4	lead_to Arg1:T1 Arg2:T5

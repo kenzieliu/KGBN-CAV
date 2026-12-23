@@ -1,0 +1,32 @@
+Modification B_Con_lead_to_1
+of I_Con_lead_to_1
+functions E_Con_lead_to_1
+such O
+as O
+hill-start B_Com_M_m
+assistance E_Com_M_m
+in O
+Dacia S_Veh_consists_of_1
+vehciles O
+by O
+misusing O
+the O
+CAN O
+programming O
+tool O
+ddt4all O
+. O
+
+CAN B_AM_M_1
+message I_AM_M_1
+injection E_AM_M_1
+. O
+
+Activate/Deactivate B_Con_lead_to_1
+car I_Con_lead_to_1
+functions E_Con_lead_to_1
+or O
+display O
+elements O
+. O
+

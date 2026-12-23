@@ -1,0 +1,1 @@
+Under controlled driving conditions, three vision models misread traffic lights exposed to laser illumination. The researchers tested incandescent signals at distances of up to 25 meters. In the dynamic trial, the models misclassified green signals in every attack trial and red signals in 86 percent of trials.

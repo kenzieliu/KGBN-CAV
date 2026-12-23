@@ -1,0 +1,25 @@
+T1	Ide 21 26	Tesla
+T2	Com 27 36	Autopilot
+T3	Com 53 60	3G/Wifi
+T4	Com 81 88	Gateway
+T5	Com 102 116	WebKit browser
+T6	Com 268 274	Kernel
+T7	Com 286 294	AppArmor
+T8	Com 305 313	Firmware
+T9	Con 315 329	Get Root Shell
+T10	Com 333 336	CID
+T11	Con 380 395	Controll of CID
+T12	Com 419 422	CID
+T13	Com 440 443	APE
+T14	Con 569 583	Get root shell
+T15	Com 591 604	Autopilot ECU
+T16	Com 607 610	APE
+T17	Com 702 710	firmware
+T18	Com 816 829	Autopliot ECU
+T19	Com 832 835	APE
+T20	Con 852 868	root priviledges
+T21	Com 905 908	APE
+R1	related_to Arg1:T2 Arg2:T1
+R2	related_to Arg1:T3 Arg2:T1
+R3	related_to Arg1:T4 Arg2:T1
+R4	related_to Arg1:T10 Arg2:T1

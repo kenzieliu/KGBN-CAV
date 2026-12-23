@@ -1,0 +1,1 @@
+An adaptive traffic signal controller accepted false observations attributed to a connected vehicle that did not exist. The fabricated reports distorted the controller's estimate of approaching traffic. In the experimental evaluation, vehicles experienced an average delay 62.5 percent higher than under the comparison condition.

@@ -1,0 +1,29 @@
+Vehicle B_Con_lead_to_1
+theft E_Con_lead_to_1
+by O
+jamming S_AM_M_m
+valid O
+GPRS S_Com_suffer_1
+signals O
+and O
+getting B_Con_lead_to_1
+access E_Con_lead_to_1
+to O
+vehicle O
+with O
+magnetic B_Com
+key E_Com
+. O
+
+Jamming S_AM_M_m
+GPRS S_Com_suffer_1
+signal O
+. O
+
+Vehicle's B_Con_lead_to_1
+security I_Con_lead_to_1
+system I_Con_lead_to_1
+was I_Con_lead_to_1
+disabled E_Con_lead_to_1
+. O
+

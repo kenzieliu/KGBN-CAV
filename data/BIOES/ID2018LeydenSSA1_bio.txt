@@ -1,0 +1,47 @@
+Improper B_Vul
+account I_Vul
+management E_Vul
+leads O
+to O
+manipulations S_Con
+and O
+information B_Con
+gain E_Con
+by O
+previous O
+vehicle O
+owners O
+. O
+
+Previous O
+owner O
+retains O
+access O
+to O
+vehicle O
+and O
+is O
+able O
+to O
+flash B_Con
+lights E_Con
+, O
+start B_Con
+ventialation E_Con
+and O
+sees B_Con
+park I_Con
+position E_Con
+. O
+
+Control B_Con
+car I_Con
+systems E_Con
+, O
+Data/Privacy B_Con
+breach E_Con
+, O
+Location B_Con
+tracking E_Con
+. O
+

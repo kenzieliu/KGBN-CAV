@@ -1,0 +1,1 @@
+An October 2024 disclosure identified default credentials in a Japanese vehicle manufacturer's Linux-based infotainment system. The issue, CVE-2024-6245, could allow unauthorized access to the unit and put its configuration and continued operation at risk.

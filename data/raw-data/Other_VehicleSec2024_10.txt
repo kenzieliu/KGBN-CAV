@@ -1,0 +1,1 @@
+A remote sender can claim to occupy a position in traffic even when the receiving vehicle cannot verify that claim from messages alone. Cyclops compares moving objects visible to both vehicles' cameras to check whether the sender followed the claimed path. Researchers tested the method in CARLA and on urban roads.

@@ -1,0 +1,5 @@
+T1	Ide 14 59	European supplier of fleet management devices
+T2	Com 35 59	fleet management devices
+T3	Con 106 211	The exposed material included tracking device identifiers, live vehicle location data and billing details
+T4	Con 231 287	link a particular tracking unit to a vehicle's movements
+R1	related_to Arg1:T2 Arg2:T1

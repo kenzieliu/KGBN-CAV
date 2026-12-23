@@ -1,0 +1,32 @@
+Installing O
+a O
+hidden O
+dongle O
+leads O
+to O
+manipulation S_AM_suffer_1
+of O
+the O
+displayed O
+odometer B_Com_suffer_1
+values E_Com_suffer_1
+. O
+
+Spoof O
+odometer B_Com
+values E_Com
+with O
+hardware O
+dongle O
+. O
+
+Hidden O
+dongle O
+reduces B_Con
+odometer I_Con
+mileage E_Con
+through O
+CAN S_Com
+connection O
+. O
+

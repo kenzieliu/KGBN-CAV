@@ -1,0 +1,21 @@
+T1	Com 10 30	keyless entry system
+T2	AM 34 41	jamming
+T3	AM 46 55	replaying
+T4	Com 56 63	key fob
+T5	AM 73 80	Jamming
+T6	Com 140 147	key fob
+T7	Con 154 163	car theft
+T8	Con 167 176	break-ins
+T9	AM 178 184	Replay
+T10	Con 233 242	Car theft
+T11	Con 246 255	break-ins
+R1	suffer Arg1:T1 Arg2:T2
+R2	suffer Arg1:T1 Arg2:T3
+R3	suffer Arg1:T4 Arg2:T2
+R4	suffer Arg1:T4 Arg2:T3
+R5	lead_to Arg1:T5 Arg2:T7
+R6	lead_to Arg1:T5 Arg2:T8
+R7	suffer Arg1:T6 Arg2:T5
+R8	suffer Arg1:T6 Arg2:T9
+R9	lead_to Arg1:T9 Arg2:T10
+R10	lead_to Arg1:T9 Arg2:T11

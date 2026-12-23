@@ -1,0 +1,6 @@
+T1	Vul 25 53	LDAP injection vulnerability
+T2	Com 57 68	Traccar GPS
+T3	Com 134 152	LDAP search filter
+T4	Con 208 224	modify the logic
+T5	Con 247 267	get admin privileges
+R1	hasVulnerability Arg1:T2 Arg2:T1

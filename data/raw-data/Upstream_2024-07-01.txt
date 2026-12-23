@@ -1,0 +1,1 @@
+A researcher found that the web console of a Norwegian supplier's traffic controller lacked adequate authorization checks. The July 2024 disclosure, CVE-2024-38944, described unauthorized changes to intersection settings. These changes could put the lights into a flashing state and interrupt normal traffic control.

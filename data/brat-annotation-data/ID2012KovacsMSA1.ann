@@ -1,0 +1,13 @@
+T1	Con 62 80	track the vehicles
+T2	Con 111 125	steal the cars
+T3	AM 127 134	Jamming
+T4	Com 135 151	door lock signal
+T5	Con 153 175	Car doors did not lock
+T6	Con 199 224	Key information available
+T7	Con 277 299	Vehicle can be tracked
+T8	Con 328 355	Vehicle location is tracked
+T9	Com 357 360	Key
+T10	Con 407 415	unlocked
+T11	Con 429 435	stolen
+R1	lead_to Arg1:T3 Arg2:T5
+R2	suffer Arg1:T4 Arg2:T3

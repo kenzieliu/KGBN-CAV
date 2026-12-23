@@ -1,0 +1,47 @@
+Researchers O
+examined O
+modem S_Com
+configurations O
+from O
+69 O
+Combined B_Com_M_1
+Charging I_Com_M_1
+System I_Com_M_1
+stations E_Com_M_1
+and O
+found O
+41 O
+susceptible B_Vul_M_1
+to I_Vul_M_1
+unauthorized B_AM_M_m
+changes I_AM_M_m
+in I_AM_M_m
+their I_AM_M_m
+communication I_AM_M_m
+settings E_AM_M_m
+. O
+
+In O
+test-bed O
+experiments O
+, O
+one O
+failure O
+left B_Con_lead_to_1
+the I_Con_lead_to_1
+charger I_Con_lead_to_1
+unable I_Con_lead_to_1
+to I_Con_lead_to_1
+communicate E_Con_lead_to_1
+. O
+
+Restoring O
+service O
+in O
+that O
+case O
+required O
+hardware B_CoA
+replacement E_CoA
+. O
+

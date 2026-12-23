@@ -1,0 +1,12 @@
+T1	Ide 18 26	Mercedes
+T2	Com 28 32	MBUX
+T3	Com 33 52	infotainment system
+T4	Veh 68 81	Mercedes W203
+T5	AV 115 122	CAN bus
+T6	Com 137 140	CAN
+T7	Com 169 183	Android tablet
+T8	Com 191 194	USB
+R1	related_to Arg1:T2 Arg2:T1
+R2	hasInterface Arg1:T2 Arg2:T5
+R3	related_to Arg1:T3 Arg2:T1
+R4	hasInterface Arg1:T3 Arg2:T5

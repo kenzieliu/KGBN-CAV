@@ -1,0 +1,53 @@
+Relay B_AM_M_m
+attack E_AM_M_m
+on O
+keyless B_Com_suffer_1
+entry I_Com_suffer_1
+system E_Com_suffer_1
+of O
+several O
+vehicles O
+. O
+
+Thief O
+1 O
+pulls O
+door O
+handle O
+. O
+
+Signal O
+chain O
+between O
+vehicle O
+, O
+thief1 O
+, O
+thief O
+2 O
+and O
+driver O
+( O
+key O
+) O
+is O
+created O
+. O
+
+Thief O
+1 O
+receives O
+forwarded O
+signal O
+from O
+key O
+. O
+
+Unlocking B_Con_lead_to_1
+vehicles E_Con_lead_to_1
+and O
+starting B_Con_lead_to_1
+the I_Con_lead_to_1
+engine E_Con_lead_to_1
+. O
+

@@ -1,0 +1,9 @@
+T1	Con 29 45	unlock a vehicle
+T2	Con 50 61	steal stuff
+T3	AM 79 87	Spoofing
+T4	Com 88 95	key fob
+T5	Con 109 125	Car was unlocked
+R1	lead_to Arg1:T3 Arg2:T1
+R2	lead_to Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T3 Arg2:T5
+R4	suffer Arg1:T4 Arg2:T3

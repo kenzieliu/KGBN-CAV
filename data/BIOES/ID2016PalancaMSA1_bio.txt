@@ -1,0 +1,59 @@
+Monitoring O
+CAN S_Com
+messages O
+. O
+
+Eavesdropping S_AM_M_m
+the O
+bus S_Com_suffer_1
+for O
+target O
+frame O
+of O
+the O
+Parking B_Com_suffer_1
+Sensors I_Com_suffer_1
+Module E_Com_suffer_1
+. O
+
+Obtainment B_Con_lead_to_1
+of I_Con_lead_to_1
+CAN I_Con_lead_to_1
+messages E_Con_lead_to_1
+. O
+
+Denial-of-Service B_AM
+Attack E_AM
+between O
+physical O
+and O
+data O
+link O
+layer O
+of O
+the O
+CAN O
+protocol O
+. O
+
+Spoofing S_AM_M_m
+messages O
+to O
+overwrite O
+ECU S_Com_suffer_1
+frame O
+to O
+get O
+Node O
+into O
+bus-off O
+state O
+. O
+
+Deactivation B_Con_lead_to_1
+of I_Con_lead_to_1
+the I_Con_lead_to_1
+parking I_Con_lead_to_1
+assistance E_Con_lead_to_1
+. O
+

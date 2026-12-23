@@ -1,0 +1,11 @@
+T1	Con 50 64	thefts of cars
+T2	Veh 155 166	Range Rover
+T3	Con 391 397	stolen
+T4	Com 421 434	physical key,
+T5	Con 459 473	keyless thefts
+T6	AM 477 482	relay
+T7	Con 566 577	gain access
+T8	Con 597 615	start the ignition
+R1	lead_to Arg1:T6 Arg2:T5
+R2	lead_to Arg1:T6 Arg2:T7
+R3	lead_to Arg1:T6 Arg2:T8

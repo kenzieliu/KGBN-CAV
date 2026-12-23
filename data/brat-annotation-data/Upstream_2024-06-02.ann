@@ -1,0 +1,12 @@
+T1	Ide 2 65	Chinese supplier of vehicle thermostats and temperature sensors
+T2	Com 22 41	vehicle thermostats
+T3	Com 46 65	temperature sensors
+T4	AM 77 96	ransomware incident
+T5	Con 111 180	More than 300 GB of sensitive information reportedly left the company
+T6	Con 186 221	online services were also disrupted
+T7	Con 223 275	affecting the supplier's ability to conduct business
+R1	related_to Arg1:T2 Arg2:T1
+R2	related_to Arg1:T3 Arg2:T1
+R3	lead_to Arg1:T4 Arg2:T5
+R4	lead_to Arg1:T4 Arg2:T6
+R5	lead_to Arg1:T4 Arg2:T7

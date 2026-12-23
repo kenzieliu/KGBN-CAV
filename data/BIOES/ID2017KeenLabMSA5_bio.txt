@@ -1,0 +1,94 @@
+Firmware O
+Extraction O
+of O
+the O
+Infotainment B_Com_M_m
+ECU E_Com_M_m
+. O
+
+Telematic-Firmware S_Com_consists_of_1
+dump O
+. O
+
+Obtainment O
+of O
+Firmware S_Com_consists_of_1
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+Firmware S_Com_suffer_1
+. O
+
+Reverse B_AM_suffer_m
+Engineering E_AM_suffer_m
+of O
+the O
+telematics B_Com_suffer_1
+firmware E_Com_suffer_1
+( O
+NGTP S_Com_suffer_1
+, O
+Next B_Com_suffer_1
+Generation I_Com_suffer_1
+Telematic I_Com_suffer_1
+Pattern). O
+NGTP S_Com
+could O
+be O
+completely O
+reverse O
+engineered O
+. O
+
+Forcing O
+GSM S_Com
+communication O
+with O
+Vehicle O
+. O
+
+Surpessing O
+the O
+TSP O
+signal O
+to O
+make O
+the O
+vehicle O
+serviced O
+by O
+attackers O
+base O
+station O
+. O
+
+TSP S_Com
+signal O
+could O
+be O
+suppressed O
+. O
+
+Sending O
+malicious O
+messages O
+via O
+GSM S_Com
+. O
+
+Sending O
+arbitrary O
+NGTP S_Com
+messages O
+to O
+the O
+vehicle O
+directly O
+to O
+trigger O
+BMW S_Ide_related_to_1
+Remote B_Com_related_to_1
+Services E_Com_related_to_1
+. O
+

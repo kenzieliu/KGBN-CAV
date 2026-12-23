@@ -1,0 +1,9 @@
+T1	Com 38 42	keys
+T2	Ide 101 104	BMW
+T3	Con 109 115	stolen
+T4	Com 138 141	key
+T5	Com 261 268	key fob
+T6	CoA 445 459	blocking pouch
+T7	CoA 474 487	Faraday pouch
+T8	Com 572 579	key fob
+R1	related_to Arg1:T5 Arg2:T2

@@ -1,0 +1,16 @@
+T1	AM 6 25	reverse engineering
+T2	Ide 26 31	Tesla
+T3	Com 87 112	battery management system
+T4	Com 114 117	BMS
+T5	Com 177 180	CAN
+T6	Com 191 194	UDS
+T7	Com 205 213	firmware
+T8	Com 354 357	BMS
+T9	Veh 423 427	P85D
+T10	Com 452 460	firmware
+T11	Com 468 471	BMS
+T12	Com 502 518	security gateway
+T13	Com 586 594	firmware
+R1	suffer Arg1:T3 Arg2:T1
+R2	suffer Arg1:T4 Arg2:T1
+R3	consists_of Arg1:T10 Arg2:T11

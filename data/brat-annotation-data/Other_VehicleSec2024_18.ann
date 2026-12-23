@@ -1,0 +1,8 @@
+T1	Veh 0 18	Connected vehicles
+T2	Con 60 81	make unsafe decisions
+T3	AM 107 138	provides misleading information
+T4	CoA 157 174	trust assessments
+T5	CoA 182 246	controller that adjusts vehicle motion when a threat is detected
+R1	lead_to Arg1:T3 Arg2:T2
+R2	mitigates Arg1:T4 Arg2:T3
+R3	mitigates Arg1:T5 Arg2:T3

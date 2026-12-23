@@ -1,0 +1,38 @@
+Tire B_Com
+Pressure I_Com
+Monitoring I_Com
+System E_Com
+( O
+TPMS S_Com
+) O
+signals O
+can O
+be O
+intercepted O
+and O
+spoofed O
+. O
+
+Reverse O
+engineer O
+TPMS S_Com
+signal O
+. O
+
+Replay S_AM_M_m
+TPMS B_Com_suffer_1
+signal E_Com_suffer_1
+with O
+critical O
+values O
+. O
+
+Driver B_Con_lead_to_1
+distraction E_Con_lead_to_1
+due O
+to O
+tire O
+pressure O
+warning O
+. O
+

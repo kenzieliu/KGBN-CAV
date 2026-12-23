@@ -1,0 +1,18 @@
+Spoofing S_AM_M_m
+position O
+signal O
+via O
+GPS S_Com_suffer_1
+leads O
+to O
+display B_Con_lead_to_1
+of I_Con_lead_to_1
+false I_Con_lead_to_1
+positions E_Con_lead_to_1
+. O
+
+Spoofing S_AM_suffer_1
+GPS S_Com_suffer_1
+signal O
+. O
+

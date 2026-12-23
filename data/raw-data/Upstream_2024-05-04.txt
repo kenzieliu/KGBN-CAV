@@ -1,0 +1,1 @@
+In May 2024, researchers in Singapore showed that changes in illumination could repeatedly distort how a vehicle camera recorded a road sign. Under the tested conditions, the vision system ignored signs that remained present on the road. The study concerned automated interpretation of the camera feed.

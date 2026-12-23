@@ -1,0 +1,4 @@
+T1	Com 82 100	autonomous systems
+T2	Veh 104 116	Li Xiang One
+T3	Veh 309 321	Li Xiang One
+R1	consists_of Arg1:T1 Arg2:T2

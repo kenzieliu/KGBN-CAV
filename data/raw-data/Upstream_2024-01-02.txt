@@ -1,0 +1,1 @@
+A January 2024 assessment of a US supplier's home EV charging station found weaknesses in the remote support connection and an outdated web server. The combination could expose charger controls to a remote party without the owner's permission.

@@ -1,0 +1,12 @@
+T1	Ide 0 5	Honda
+T2	Com 8 16	networks
+T3	AM 91 101	Ransomware
+T4	AM 135 145	ransomware
+T5	Com 175 201	industrial control systems
+T6	Ide 267 272	Honda
+T7	Con 273 291	stopped production
+T8	AM 340 350	ransomware
+R1	related_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T2 Arg2:T3
+R3	lead_to Arg1:T4 Arg2:T7
+R4	suffer Arg1:T5 Arg2:T4

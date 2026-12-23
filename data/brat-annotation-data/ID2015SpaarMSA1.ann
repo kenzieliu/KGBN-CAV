@@ -1,0 +1,24 @@
+T1	Com 11 18	Backend
+T2	Com 48 55	backend
+T3	Com 71 102	Unlocking Communicating Routine
+T4	Con 122 146	Unlocking the door locks
+T5	AM 150 159	replaying
+T6	Com 164 181	unlocking routine
+T7	Com 194 208	smartphone app
+T8	Com 217 230	backend serve
+T9	AM 274 287	replay attack
+T10	Ide 312 315	BMW
+T11	Com 316 326	Remote App
+T12	Com 356 363	backend
+T13	Com 376 381	Modem
+T14	Com 385 401	ECU boots system
+T15	Vul 403 438	Unencrypted data connection request
+T16	Com 455 462	backend
+T17	Com 464 471	Backend
+T18	Con 512 520	unlocked
+T19	Con 522 531	Unlocking
+R1	lead_to Arg1:T5 Arg2:T4
+R2	suffer Arg1:T6 Arg2:T5
+R3	suffer Arg1:T11 Arg2:T9
+R4	related_to Arg1:T11 Arg2:T10
+R5	consists_of Arg1:T13 Arg2:T14

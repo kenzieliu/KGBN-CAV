@@ -1,0 +1,37 @@
+Unsafe B_Con
+activation I_Con
+of I_Con
+different I_Con
+vehicle I_Con
+functions E_Con
+by O
+sending O
+DeviceControl O
+messages O
+to O
+different O
+ECUs S_Com
+via O
+CAN S_Com
+. O
+
+Sending O
+DeviceControl O
+messages O
+via O
+OBD S_AV
+to O
+the O
+CAN B_Com
+bus E_Com
+in O
+order O
+to O
+activate B_Con
+the I_Con
+functions E_Con
+of O
+different O
+ECUs S_Com
+. O
+

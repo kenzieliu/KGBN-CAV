@@ -1,0 +1,6 @@
+T1	Com 37 61	lane detection mechanism
+T2	Veh 67 72	Telsa
+T3	Com 112 136	lane detection algorithm
+T4	Com 147 170	lane detection function
+T5	Con 232 253	into the reverse lane
+R1	consists_of Arg1:T1 Arg2:T2

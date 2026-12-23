@@ -1,0 +1,12 @@
+T1	Con 53 63	car thefts
+T2	Ide 154 162	Mercedes
+T3	Ide 164 167	BMW
+T4	Ide 169 179	Volkswagen
+T5	Ide 185 189	Audi
+T6	Con 228 234	thefts
+T7	Com 349 368	electronic car keys
+T8	CoA 407 421	security pouch
+R1	related_to Arg1:T7 Arg2:T2
+R2	related_to Arg1:T7 Arg2:T3
+R3	related_to Arg1:T7 Arg2:T4
+R4	related_to Arg1:T7 Arg2:T5

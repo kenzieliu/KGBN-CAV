@@ -1,0 +1,17 @@
+T1	Com 11 14	CAN
+T2	Com 39 55	CAN data traffic
+T3	AM 85 104	Reverse Engineering
+T4	Com 105 125	Diagnostic Functions
+T5	Con 127 143	Information Gain
+T6	Com 147 167	Diagnostic Functions
+T7	Com 172 181	Protocols
+T8	Con 183 193	Activation
+T9	Com 201 234	chassis rodeo diagnostic function
+T10	AM 238 247	replaying
+T11	AM 281 287	Replay
+T12	Con 319 345	Execution of rodeo routine
+R1	lead_to Arg1:T3 Arg2:T5
+R2	suffer Arg1:T4 Arg2:T3
+R3	suffer Arg1:T9 Arg2:T10
+R4	lead_to Arg1:T10 Arg2:T8
+R5	lead_to Arg1:T11 Arg2:T12

@@ -1,0 +1,46 @@
+Denial B_Con
+of I_Con
+Service E_Con
+on O
+the O
+WiFi B_Com_consists_of_1
+communication E_Com_consists_of_1
+of O
+Ford B_Veh_M_m
+Edge I_Veh_M_m
+vehicles E_Veh_M_m
+due O
+to O
+a O
+vulnerability O
+in O
+Broadcom's B_Com_consists_of_1
+BCM4325 I_Com_consists_of_1
+and I_Com_consists_of_1
+BCM4329 I_Com_consists_of_1
+combo I_Com_consists_of_1
+solutions I_Com_consists_of_1
+firmware E_Com_consists_of_1
+. O
+
+Sending O
+RSN O
+information O
+element O
+to O
+cause O
+a O
+denial B_Con
+of I_Con
+service E_Con
+in O
+WiFi B_Com
+communication E_Com
+. O
+
+WiFi B_Con
+NIC I_Con
+stops I_Con
+responding E_Con
+. O
+

@@ -1,0 +1,45 @@
+Custom O
+Android O
+app O
+and O
+an O
+Arduino O
+is O
+used O
+to O
+send O
+malicious O
+messages O
+over O
+the O
+CAN B_AV
+bus E_AV
+to O
+control B_Con
+vehicle I_Con
+features E_Con
+like O
+ESP S_Com
+or O
+hazard B_Com
+lights E_Com
+. O
+
+Spoof O
+reverse O
+engineered O
+CAN B_Com
+Bus E_Com
+signals O
+. O
+
+Control B_Con
+lights I_Con
+of I_Con
+car I_Con
+system E_Con
+via O
+Android O
+app O
+. O
+

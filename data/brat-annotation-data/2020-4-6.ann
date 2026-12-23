@@ -1,0 +1,11 @@
+T1	Com 33 36	TCU
+T2	Com 100 110	telematics
+T3	Con 125 157	infiltrate the corporate network
+T4	Con 162 194	gain full control of the network
+T5	Com 239 247	SIM card
+T6	Com 257 260	TCU
+T7	Com 370 373	APN
+T8	Com 429 432	VPN
+T9	Com 444 447	VPN
+T10	Con 548 576	access the corporate network
+T11	Com 601 604	TCU

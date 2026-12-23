@@ -1,0 +1,8 @@
+T1	AM 0 12	Relay attack
+T2	Com 16 36	keyless entry system
+T3	Veh 42 50	Lexus RX
+T4	AM 63 75	Relay Attack
+T5	Con 90 96	stolen
+R1	suffer Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T2 Arg2:T3
+R3	lead_to Arg1:T4 Arg2:T5

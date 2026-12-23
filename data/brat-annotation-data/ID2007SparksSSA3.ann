@@ -1,0 +1,12 @@
+T1	Con 0 19	Getting the RSA key
+T2	AM 23 43	side channel attacks
+T3	Com 47 50	TPM
+T4	AM 52 65	Timing Attack
+T5	Con 84 98	RSA decryption
+T6	Com 114 117	TPM
+T7	Con 227 241	deduce the key
+T8	Com 267 274	RSA key
+R1	lead_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T4 Arg2:T5
+R4	lead_to Arg1:T4 Arg2:T7

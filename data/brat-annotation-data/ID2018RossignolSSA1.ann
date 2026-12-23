@@ -1,0 +1,8 @@
+T1	Veh 28 40	Cadillac ELR
+T2	AV 49 57	OBD port
+T3	Com 73 80	CAN-Bus
+T4	AV 85 93	OBD port
+T5	Com 174 177	GPS
+R1	consists_of Arg1:T3 Arg2:T1
+R2	hasInterface Arg1:T3 Arg2:T4
+R3	consists_of Arg1:T5 Arg2:T1

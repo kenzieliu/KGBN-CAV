@@ -1,0 +1,11 @@
+T1	Com 15 36	keyless entry systems
+T2	Com 227 234	key fob
+T3	Com 264 273	Bluetooth
+T4	Vul 286 311	don’t verify certificates
+T5	Ide 374 379	Tesla
+T6	Ide 424 429	Tesla
+T7	Com 442 454	over-the-air
+T8	Com 457 460	OTA
+T9	CoA 462 467	patch
+R1	related_to Arg1:T4 Arg2:T5
+R2	mitigates Arg1:T9 Arg2:T4

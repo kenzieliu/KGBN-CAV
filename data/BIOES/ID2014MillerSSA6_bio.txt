@@ -1,0 +1,46 @@
+Voice B_Con
+recording E_Con
+and O
+remote B_Con
+code I_Con
+execution E_Con
+by O
+injecting O
+commands O
+via O
+WLAN B_AV
+connection E_AV
+. O
+
+Spoofing S_AM_M_m
+Messages O
+to O
+internal B_Com_suffer_1
+network E_Com_suffer_1
+for O
+remote B_Con_lead_to_1
+code I_Con_lead_to_1
+exploitation E_Con_lead_to_1
+and O
+to O
+record B_Con_lead_to_1
+voices E_Con_lead_to_1
+via O
+microphone S_Com
+. O
+
+Voices B_Con_lead_to_1
+can I_Con_lead_to_1
+be I_Con_lead_to_1
+recorded E_Con_lead_to_1
+via O
+microphone S_Com
+. O
+
+Remote B_Con_lead_to_1
+Exploit E_Con_lead_to_1
+without O
+user O
+interaction O
+. O
+

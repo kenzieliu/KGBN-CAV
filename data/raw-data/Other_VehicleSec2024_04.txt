@@ -1,0 +1,1 @@
+Testing of two open-source implementations of the Open Charge Point Protocol revealed errors in the way charging software handled messages. The OCPPStorm study reported five confirmed CVE assignments and seven additional cases still under review. The findings concerned software used to manage communications with EV charging stations.

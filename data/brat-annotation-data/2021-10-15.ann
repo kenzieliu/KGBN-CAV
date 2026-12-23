@@ -1,0 +1,21 @@
+T1	Con 18 24	stolen
+T2	AM 31 36	relay
+T3	Con 116 122	stolen
+T4	Veh 141 151	Lexus RX5s
+T5	Veh 159 174	Toyota 4Runners
+T6	Veh 182 199	Toyota Highlander
+T7	Con 230 245	stolen vehicles
+T8	Com 280 293	keyless entry
+T9	Com 298 319	push start technology
+T10	Com 388 395	key fob
+T11	Com 468 475	key fob
+T12	Con 486 492	unlock
+T13	Con 504 522	steal the vehicles
+T14	Com 694 701	key fob
+R1	lead_to Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T8 Arg2:T4
+R3	consists_of Arg1:T8 Arg2:T5
+R4	consists_of Arg1:T8 Arg2:T6
+R5	consists_of Arg1:T9 Arg2:T4
+R6	consists_of Arg1:T9 Arg2:T5
+R7	consists_of Arg1:T9 Arg2:T6

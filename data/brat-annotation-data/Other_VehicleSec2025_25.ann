@@ -1,0 +1,7 @@
+T1	Com 2 21	third-party adapter
+T2	AM 85 121	connect to a vehicle through CarPlay
+T3	AV 114 121	CarPlay
+T4	Com 235 254	infotainment system
+R1	based_on Arg1:T2 Arg2:T3
+R2	hasInterface Arg1:T4 Arg2:T3
+R3	suffer Arg1:T4 Arg2:T2

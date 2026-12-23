@@ -1,0 +1,52 @@
+Man-in-the-Middle B_AM_M_m
+attack E_AM_M_m
+is O
+used O
+for O
+replaying S_AM_M_m
+valid O
+key S_Com_M_m
+commands O
+to O
+unlock S_Con_M_m
+and O
+start S_Con_M_m
+a O
+Tesla B_Veh_M_m
+Model I_Veh_M_m
+S E_Veh_M_m
+. O
+
+Man-in-the-Middle B_AM_suffer_1
+Attack E_AM_suffer_1
+to O
+intercept O
+radio O
+frequency O
+key B_Com_M_m
+fob E_Com_M_m
+traffic O
+. O
+
+Authentication O
+secret O
+was O
+acquired O
+. O
+
+Replay S_AM_M_m
+key B_Com_suffer_1
+fob E_Com_suffer_1
+commands O
+with O
+key O
+duplication O
+. O
+
+Vehicle O
+was O
+unlocked S_Con_lead_to_1
+and O
+started S_Con_lead_to_1
+. O
+

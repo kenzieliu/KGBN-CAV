@@ -1,0 +1,36 @@
+Manipulating B_Con
+a I_Con
+car O
+by O
+setting O
+component O
+to O
+service O
+mode O
+. O
+
+General O
+attack O
+, O
+to O
+manipulate O
+an O
+On-Board-Unit B_Com
+input E_Com
+. O
+
+Setting O
+component O
+to O
+service O
+mode O
+. O
+
+Implemented O
+test B_Con
+functions I_Con
+can I_Con
+be I_Con
+executed E_Con
+. O
+

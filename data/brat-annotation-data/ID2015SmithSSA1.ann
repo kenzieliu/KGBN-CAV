@@ -1,0 +1,8 @@
+T1	Com 18 33	diagnostic tool
+T2	Con 48 75	distribution of the malware
+T3	AM 98 105	Fuzzing
+T4	Com 129 145	diagnostics tool
+T5	Com 155 171	diagnostics tool
+T6	Con 217 241	infect multiple vehicles
+R1	lead_to Arg1:T3 Arg2:T6
+R2	suffer Arg1:T4 Arg2:T3

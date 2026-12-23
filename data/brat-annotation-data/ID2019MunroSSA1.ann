@@ -1,0 +1,5 @@
+T1	Ide 68 73	Tesla
+T2	AV 76 96	diagnostic interface
+T3	Con 100 125	trigger vehicle functions
+T4	Com 212 219	CAN-Bus
+R1	related_to Arg1:T4 Arg2:T1

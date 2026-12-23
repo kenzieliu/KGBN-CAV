@@ -1,0 +1,22 @@
+T1	Com 26 44	Web/telnet Console
+T2	AM 59 78	Reverse Engineering
+T3	Com 79 83	Chip
+T4	Com 91 106	NAND flash chip
+T5	Com 133 148	NAND flash chip
+T6	Com 180 188	SMS chip
+T7	Com 190 199	log files
+T8	Com 228 249	telematics components
+T9	Com 403 421	Web/telnet console
+T10	Com 463 491	SMS Administration Interface
+T11	Com 548 576	SMS Administration Interface
+T12	Con 578 595	Root Shell Access
+T13	Com 599 619	Web/telnet Interface
+T14	Com 632 644	IP addresses
+T15	Com 786 792	brakes
+T16	Com 797 814	windscreen wipers
+T17	Com 850 853	TCU
+T18	Com 858 867	SocketCAN
+T19	Com 899 906	CAN bus
+R1	suffer Arg1:T3 Arg2:T2
+R2	suffer Arg1:T4 Arg2:T2
+R3	consists_of Arg1:T18 Arg2:T17

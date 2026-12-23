@@ -1,0 +1,168 @@
+Monitoring O
+RFID S_Com
+communication O
+. O
+
+Eavesdropping S_AM_M_m
+of O
+the O
+communication O
+between O
+the O
+transponder S_Com_suffer_1
+and O
+the O
+antenna S_Com_suffer_1
+/ O
+immobilizer S_Com_suffer_1
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Communication O
+between O
+Transponder S_Com
+and O
+Immobilizer S_Com
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+Cipher S_Com_suffer_1
+. O
+
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+of O
+the O
+Cipher S_Com_suffer_1
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+the O
+Cipher S_Com
+. O
+
+Cryptoanalysis O
+of O
+Cipher S_Com
+. O
+
+Cryptoanalysis O
+of O
+the O
+cipher S_Com
+in O
+order O
+to O
+recover B_Con
+of I_Con
+the I_Con
+secret I_Con
+key E_Con
+. O
+
+Cipher B_Con
+Vulnerabilities I_Con
+identified E_Con
+. O
+
+Exploiting O
+Megamos B_Vul
+Crypto I_Vul
+Cipher I_Vul
+weakness E_Vul
+. O
+
+Exploitation O
+of O
+weaknesses B_Vul
+in I_Vul
+cipher I_Vul
+design I_Vul
+and I_Vul
+authentication I_Vul
+protocol E_Vul
+. O
+
+Secret B_Con
+key I_Con
+obtained E_Con
+after O
+3x216 O
+attempts O
+to O
+authenticate O
+( O
+30 O
+minutes). O
+DoS S_Con
+possible O
+. O
+
+Exploiting O
+immobilzer's B_Vul
+Key I_Vul
+Update I_Vul
+weakness E_Vul
+. O
+
+Exploiting O
+weaknesses B_Vul
+in I_Vul
+the I_Vul
+key I_Vul
+update I_Vul
+mechanism E_Vul
+. O
+
+Secret B_Con
+key I_Con
+obtained E_Con
+after O
+3x216 O
+attempts O
+to O
+authenticate O
+( O
+30 O
+minutes). O
+DoS S_Con
+possible O
+. O
+
+Exploitation O
+of O
+weak B_Vul
+secret I_Vul
+keys E_Vul
+by O
+cryptoanalysis O
+of O
+the O
+Megamos B_Com
+cipher E_Com
+. O
+
+Exploitation O
+of O
+weak B_Vul
+crypto-keys. O
+Secret B_Con
+key I_Con
+obtained E_Con
+after O
+3x216 O
+attempts O
+to O
+authenticate O
+( O
+30 O
+minutes). O
+DoS S_Con
+possible O
+. O
+

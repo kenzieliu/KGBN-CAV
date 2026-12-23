@@ -1,0 +1,18 @@
+Relay B_AM_M_m
+attack E_AM_M_m
+on O
+keyless B_Com_suffer_1
+entry I_Com_suffer_1
+system E_Com_suffer_1
+of O
+a O
+vehicle O
+. O
+
+Vehicle B_Con_lead_to_1
+was I_Con_lead_to_1
+opened E_Con_lead_to_1
+and O
+searched O
+. O
+

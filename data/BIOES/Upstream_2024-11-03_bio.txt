@@ -1,0 +1,44 @@
+An O
+Italian B_Ide
+charging I_Ide
+equipment I_Ide
+company E_Ide
+distributed O
+a O
+remote B_CoA_mitigates_1
+firmware I_CoA_mitigates_1
+update E_CoA_mitigates_1
+in O
+November O
+2024 O
+. O
+
+Vulnerabilities S_Vul_mitigates_1
+in O
+the O
+web B_AV
+management I_AV
+console E_AV
+had O
+exposed B_Con
+charger I_Con
+logs E_Con
+and O
+could O
+grant B_Con
+administrative I_Con
+privileges E_Con
+or O
+allow B_Con
+unauthorized I_Con
+commands E_Con
+. O
+
+The O
+update O
+addressed O
+those O
+access O
+risks O
+. O
+

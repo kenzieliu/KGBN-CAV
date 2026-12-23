@@ -1,0 +1,37 @@
+Overcome B_Con
+immobilizer E_Con
+by O
+cryptoanalysis O
+of O
+the O
+Keeloq B_Com
+cipher E_Com
+. O
+
+Slide-Algebraic O
+Attack O
+with O
+guessing O
+of O
+the O
+last O
+16 O
+bits O
+. O
+
+Second O
+Slide O
+Algebraic O
+Attack O
+can O
+break O
+KeeLoq S_Com
+within O
+2^64 O
+CPU-Clocks O
+with O
+2^16 O
+known O
+plaintexts O
+. O
+

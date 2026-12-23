@@ -1,0 +1,13 @@
+T1	Vul 22 31	two flaws
+T2	Ide 38 68	Indian motorcycle manufacturer
+T3	Com 71 84	companion app
+T4	Com 133 158	emergency contact feature
+T5	Con 170 199	exposed sensitive information
+T6	AV 210 221	web service
+T7	Vul 253 267	CVE-2024-33308
+T8	Vul 272 286	CVE-2024-33309
+R1	related_to Arg1:T3 Arg2:T2
+R2	hasVulnerability Arg1:T3 Arg2:T1
+R3	hasInterface Arg1:T3 Arg2:T6
+R4	hasVulnerability Arg1:T3 Arg2:T7
+R5	hasVulnerability Arg1:T3 Arg2:T8

@@ -1,0 +1,6 @@
+T1	AM 47 59	relay attack
+T2	Ide 84 89	Tesla
+T3	Com 135 148	keyless entry
+T4	Ide 233 238	Tesla
+R1	suffer Arg1:T3 Arg2:T1
+R2	related_to Arg1:T3 Arg2:T2

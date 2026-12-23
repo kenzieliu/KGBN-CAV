@@ -1,0 +1,14 @@
+T1	Con 77 91	hack the doors
+T2	Veh 97 110	Tesla Model X
+T3	Con 220 252	control the infotainment systems
+T4	AV 258 263	Wi-Fi
+T5	Com 325 332	ConnMan
+T6	Com 408 427	infotainment system
+T7	Ide 435 440	Tesla
+T8	Con 516 532	unlock the doors
+T9	Con 544 565	change seat positions
+T10	Con 582 590	steering
+T11	Con 595 607	acceleration
+T12	Con 621 645	manipulate drive control
+R1	hasInterface Arg1:T6 Arg2:T4
+R2	related_to Arg1:T6 Arg2:T7

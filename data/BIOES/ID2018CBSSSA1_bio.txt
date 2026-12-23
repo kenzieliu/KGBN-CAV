@@ -1,0 +1,22 @@
+Relay B_AM_suffer_1
+attack E_AM_suffer_1
+on O
+keyless B_Com_suffer_1
+entry I_Com_suffer_1
+system E_Com_suffer_1
+of O
+a O
+vehicle O
+. O
+
+Performing O
+relay B_AM_lead_to_1
+attack E_AM_lead_to_1
+. O
+
+Car O
+has O
+been O
+stolen S_Con_lead_to_1
+. O
+

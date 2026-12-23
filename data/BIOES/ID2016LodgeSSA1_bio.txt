@@ -1,0 +1,65 @@
+Tracking B_Con
+of I_Con
+vehicle I_Con
+locations E_Con
+on O
+the O
+website O
+www.wigle.net. O
+Due O
+to O
+the O
+unique B_Vul
+SSID E_Vul
+the O
+attacker O
+could O
+locate B_Con
+other I_Con
+Outlander I_Con
+PHEVs E_Con
+. O
+
+Sensing O
+of O
+messages O
+via O
+mobile B_Com
+phone I_Com
+app E_Com
+. O
+
+Switching B_Con
+the I_Con
+light E_Con
+on O
+and O
+off O
+. O
+
+Changing B_Con
+of I_Con
+the I_Con
+charging I_Con
+rate E_Con
+. O
+
+Activation B_Con
+of I_Con
+the I_Con
+vntilation E_Con
+and O
+heating O
+. O
+
+Draining B_Con
+the I_Con
+battery E_Con
+. O
+
+Deactivation B_Con
+of I_Con
+the I_Con
+alarm E_Con
+. O
+

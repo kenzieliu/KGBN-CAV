@@ -1,0 +1,10 @@
+T1	Veh 35 57	Skoda Octavia vRS 2017
+T2	Com 91 99	Firmware
+T3	Com 114 124	Engine ECU
+T4	Com 126 134	Firmware
+T5	Com 179 189	Engine ECU
+T6	Com 190 198	firmware
+T7	Com 230 240	Engine ECU
+R1	consists_of Arg1:T2 Arg2:T3
+R2	consists_of Arg1:T3 Arg2:T1
+R3	consists_of Arg1:T6 Arg2:T5

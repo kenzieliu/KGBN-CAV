@@ -1,0 +1,3 @@
+T1	AM 28 111	report a vehicle's movements over a cellular network without the driver's knowledge
+T2	CoA 125 205	analyzed LTE uplink activity to distinguish hidden trackers from other equipment
+R1	mitigates Arg1:T2 Arg2:T1

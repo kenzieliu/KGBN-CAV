@@ -1,0 +1,17 @@
+T1	Vul 25 39	CVE-2022-37709
+T2	Veh 50 63	Tesla model 3
+T3	Veh 102 117	Tesla Model 3's
+T4	Com 118 128	mobile app
+T5	AM 184 192	spoofing
+T6	AM 194 219	Man-in-the-middle attacks
+T7	Veh 244 259	Tesla Model 3's
+T8	Com 260 284	Phone Key authentication
+T9	AV 289 309	Bluetooth Low Energy
+T10	Con 354 372	unlock the vehicle
+T11	Con 377 389	gain control
+R1	hasVulnerability Arg1:T4 Arg2:T1
+R2	consists_of Arg1:T4 Arg2:T3
+R3	suffer Arg1:T4 Arg2:T5
+R4	based_on Arg1:T6 Arg2:T9
+R5	suffer Arg1:T8 Arg2:T6
+R6	consists_of Arg1:T8 Arg2:T7

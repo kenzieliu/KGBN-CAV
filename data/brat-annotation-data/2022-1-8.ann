@@ -1,0 +1,10 @@
+T1	Com 36 57	EVlink City EVC1S22P4
+T2	Com 60 68	EVC1S7P4
+T3	Com 70 89	EVlink Parking EVW2
+T4	Com 92 96	EVF2
+T5	Com 99 105	EVP2PE
+T6	Com 111 137	EVlink Smart Wallbox EVB1A
+T7	Com 262 278	charging station
+T8	Com 371 398	charging station web server
+T9	Com 515 528	POST requests
+T10	Com 541 568	charging station web server

@@ -1,0 +1,5 @@
+T1	Com 75 94	data storage system
+T2	Com 335 344	Autopilot
+T3	Veh 478 492	Tesla vehicles
+T4	Com 522 531	Autopilot
+R1	consists_of Arg1:T4 Arg2:T3

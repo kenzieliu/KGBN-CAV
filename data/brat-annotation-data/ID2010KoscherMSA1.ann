@@ -1,0 +1,27 @@
+T1	Con 0 23	Reading memory contents
+T2	Com 33 47	telematics ECU
+T3	Con 116 140	reading sensitive memory
+T4	Com 154 157	ECU
+T5	AV 162 165	OBD
+T6	Com 198 206	Firmware
+T7	Vul 212 226	hardcoded keys
+T8	AM 274 293	Reverse Engineering
+T9	Com 301 309	firmware
+T10	Com 319 333	telematics ECU
+T11	AM 335 354	Reverse Engineering
+T12	Com 362 381	telematics firmware
+T13	Com 383 391	Firmware
+T14	Com 421 429	Firmware
+T15	Com 494 502	firmware
+T16	Com 555 558	CAN
+T17	Com 605 619	telematics ECU
+T18	Com 656 659	ECU
+T19	Com 711 714	ECU
+T20	AV 719 722	OBD
+T21	Com 741 744	CAN
+T22	Com 799 815	telematic module
+R1	hasInterface Arg1:T2 Arg2:T5
+R2	hasVulnerability Arg1:T6 Arg2:T7
+R3	suffer Arg1:T9 Arg2:T8
+R4	consists_of Arg1:T9 Arg2:T10
+R5	suffer Arg1:T12 Arg2:T11

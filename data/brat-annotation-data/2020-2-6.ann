@@ -1,0 +1,12 @@
+T1	Ide 17 23	McAfee
+T2	Com 45 86	autonomous vehicle’s driver assist system
+T3	Con 298 345	cruise control system automatically accelerated
+T4	Veh 373 380	Model S
+T5	Veh 385 392	Model X
+T6	Com 403 417	camera systems
+T7	Ide 430 442	Mobileye Inc
+R1	consists_of Arg1:T2 Arg2:T4
+R2	consists_of Arg1:T2 Arg2:T5
+R3	consists_of Arg1:T6 Arg2:T4
+R4	consists_of Arg1:T6 Arg2:T5
+R5	related_to Arg1:T6 Arg2:T7

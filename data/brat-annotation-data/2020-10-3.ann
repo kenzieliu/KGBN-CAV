@@ -1,0 +1,15 @@
+T1	Com 31 38	signals
+T2	Com 43 51	circuits
+T3	Veh 58 60	EV
+T4	Com 67 80	J1772 charger
+T5	Veh 121 123	EV
+T6	Con 169 195	disrupted vehicle charging
+T7	AM 338 355	man in the middle
+T8	AM 358 362	MITM
+T9	Con 443 479	limit the vehicle's rate of charging
+T10	Con 481 507	block the battery charging
+T11	Con 513 536	overcharged the vehicle
+R1	consists_of Arg1:T1 Arg2:T3
+R2	consists_of Arg1:T1 Arg2:T4
+R3	consists_of Arg1:T2 Arg2:T3
+R4	consists_of Arg1:T2 Arg2:T4

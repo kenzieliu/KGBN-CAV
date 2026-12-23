@@ -1,0 +1,17 @@
+T1	Veh 29 42	Tesla Model 3
+T2	Veh 47 54	Model Y
+T3	Com 91 105	center console
+T4	Ide 281 286	Tesla
+T5	Com 289 296	CAN bus
+T6	Ide 544 549	Tesla
+T7	Com 550 566	Autopilot system
+T8	Com 604 613	CANserver
+T9	Com 618 636	ESP32-based device
+T10	Com 678 685	CAN bus
+T11	Ide 689 694	Tesla
+T12	Com 781 794	Android phone
+R1	consists_of Arg1:T3 Arg2:T1
+R2	consists_of Arg1:T3 Arg2:T2
+R3	related_to Arg1:T5 Arg2:T4
+R4	related_to Arg1:T7 Arg2:T6
+R5	related_to Arg1:T10 Arg2:T11

@@ -1,0 +1,86 @@
+Reverse B_AM_suffer_1
+engineering E_AM_suffer_1
+of O
+the O
+cryptographic B_Com_M_1
+cipher E_Com_M_1
+of O
+a O
+RFID B_Com_consists_of_1
+device E_Com_consists_of_1
+. O
+
+Reverse B_AM_M_m
+engineering E_AM_M_m
+of O
+the O
+cipher S_Com_suffer_1
+. O
+
+Cipher S_Com
+is O
+secret O
+and O
+available O
+in O
+detail O
+. O
+
+Key S_Com
+could O
+be O
+calculated O
+. O
+
+Through O
+simulation O
+, O
+a O
+vehicle B_Con_lead_to_1
+could I_Con_lead_to_1
+be I_Con_lead_to_1
+started E_Con_lead_to_1
+at O
+a O
+filling O
+station O
+. O
+
+Cracking O
+secret O
+key O
+. O
+
+Key O
+Cracking: O
+Key S_Com
+with O
+length O
+of O
+40 O
+bit O
+can O
+be O
+calculated O
+with O
+16 O
+FPGAs O
+Simulation O
+of O
+RF O
+output O
+( O
+Brute B_AM_M_m
+Force E_AM_M_m
+). O
+Key B_Con_lead_to_1
+could I_Con_lead_to_1
+be I_Con_lead_to_1
+cracked E_Con_lead_to_1
+. O
+
+Vehicle B_Con_lead_to_1
+theft E_Con_lead_to_1
+possible O
+. O
+

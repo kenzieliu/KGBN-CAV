@@ -1,0 +1,5 @@
+T1	Com 25 35	Bubble Dan
+T2	Vul 36 60	misconfigured the server
+T3	Con 104 121	exposing receipts
+T4	Con 292 320	scrape the receipt PDF files
+R1	hasVulnerability Arg1:T1 Arg2:T2

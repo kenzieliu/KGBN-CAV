@@ -1,0 +1,10 @@
+T1	AV 11 29	SAE J1939 networks
+T2	Com 124 141	truck controllers
+T3	AM 156 169	impersonation
+T4	Con 174 191	address conflicts
+T5	Veh 239 245	trucks
+T6	Com 285 302	engine controller
+R1	hasInterface Arg1:T2 Arg2:T1
+R2	suffer Arg1:T2 Arg2:T3
+R3	based_on Arg1:T3 Arg2:T1
+R4	consists_of Arg1:T2 Arg2:T5

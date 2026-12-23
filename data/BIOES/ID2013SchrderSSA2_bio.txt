@@ -1,0 +1,121 @@
+Position O
+Forging O
+in O
+order O
+to O
+pretend O
+false O
+multiple O
+vehicle O
+positions O
+. O
+
+Position O
+Forging O
+Attack: O
+Forge O
+multiple O
+positions O
+with O
+different O
+Node O
+Ids O
+. O
+
+Jamming B_Con
+of I_Con
+signals E_Con
+. O
+
+DoS B_Con
+of I_Con
+V2X I_Con
+Communication E_Con
+. O
+
+DoS B_Con
+of I_Con
+ECUs I_Con
+and I_Con
+bus I_Con
+systems E_Con
+. O
+
+Infection B_Con
+of I_Con
+the I_Con
+system I_Con
+with I_Con
+malware E_Con
+. O
+
+Manipulation B_Con
+of I_Con
+Routing I_Con
+Tables E_Con
+. O
+
+Manipulation B_Con
+of I_Con
+forwarded I_Con
+data E_Con
+. O
+
+Sensor B_Con
+manipulation E_Con
+. O
+
+Malware B_Con
+Integration E_Con
+. O
+
+Access B_Con
+to I_Con
+cryptographic I_Con
+secret I_Con
+keys E_Con
+and O
+certificates O
+. O
+
+Manipulation B_Con
+of I_Con
+communication I_Con
+logging E_Con
+. O
+
+Manipulation B_Con
+of I_Con
+backend I_Con
+databases E_Con
+. O
+
+Eavesdropping B_Con
+private I_Con
+data E_Con
+. O
+
+Eavesdropping B_Con
+of I_Con
+confidential I_Con
+SW E_Con
+. O
+
+Collecting B_Con
+private I_Con
+data E_Con
+. O
+
+Dissolution B_Con
+of I_Con
+pseudonyms E_Con
+. O
+
+Rejection B_Con
+of I_Con
+message I_Con
+transmissions I_Con
+and I_Con
+reception E_Con
+. O
+

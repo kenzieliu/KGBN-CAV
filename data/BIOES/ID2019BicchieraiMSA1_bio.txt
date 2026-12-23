@@ -1,0 +1,86 @@
+Access O
+to O
+GPS B_Com_suffer_1
+tracking I_Com_suffer_1
+app E_Com_suffer_1
+enables O
+attacker O
+to O
+disable B_Con_lead_to_1
+a I_Con_lead_to_1
+vehicle's I_Con_lead_to_1
+engine I_Con_lead_to_1
+remotely E_Con_lead_to_1
+. O
+
+Reverse B_AM_M_m
+engineering E_AM_M_m
+GPS B_Com_suffer_1
+tracking I_Com_suffer_1
+device I_Com_suffer_1
+software E_Com_suffer_1
+. O
+
+Default O
+password O
+123456 O
+was O
+found O
+which O
+is O
+assigned O
+for O
+all O
+users O
+. O
+
+Brute O
+forcing O
+app O
+account O
+usernames O
+. O
+
+User B_Con
+accounts I_Con
+were I_Con
+acquired E_Con
+. O
+
+Extraction B_Con
+of I_Con
+user I_Con
+data E_Con
+from O
+app O
+account O
+. O
+
+User O
+information O
+, O
+such O
+as O
+names O
+, O
+phone O
+numbers O
+, O
+email O
+addresses O
+, O
+etc., O
+were O
+extracted O
+. O
+
+Deactivation B_Con_lead_to_1
+of I_Con_lead_to_1
+the I_Con_lead_to_1
+vehicle I_Con_lead_to_1
+engines E_Con_lead_to_1
+possible O
+from O
+app S_Com
+. O
+

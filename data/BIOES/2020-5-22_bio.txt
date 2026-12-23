@@ -1,0 +1,19 @@
+The O
+West O
+Midlands O
+police O
+reported O
+that O
+they O
+recovered O
+a O
+Ford B_Veh
+Fiesta E_Veh
+stolen S_Con
+using O
+a O
+keyless O
+theft O
+device O
+. O
+

@@ -1,0 +1,42 @@
+Tracking B_Con
+and I_Con
+access E_Con
+over O
+vehicle O
+of O
+rental O
+Ford B_Veh_consists_of_1
+cars E_Veh_consists_of_1
+even O
+after O
+five O
+months O
+due O
+to O
+improper B_Vul_hasVulnerability_1
+account I_Vul_hasVulnerability_1
+management E_Vul_hasVulnerability_1
+in O
+the O
+FordPass B_Com_M_m
+mobile I_Com_M_m
+app E_Com_M_m
+. O
+
+Using O
+authenticated O
+mobile B_Com
+app E_Com
+to O
+read/write O
+info O
+. O
+
+Location B_Con
+tracking E_Con
+, O
+start/stop B_Con
+of I_Con
+engine E_Con
+. O
+

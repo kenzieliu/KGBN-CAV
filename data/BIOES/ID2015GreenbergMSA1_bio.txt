@@ -1,0 +1,93 @@
+Man-in-the-Middle B_AM_M_m
+attack E_AM_M_m
+on O
+GM B_Veh_M_m
+OnStar E_Veh_M_m
+RemoteLink B_Com_M_1
+App E_Com_M_1
+results O
+in O
+remote B_Con_lead_to_1
+conttrol E_Con_lead_to_1
+over O
+vehicle O
+functions O
+like O
+door B_Com_consists_of_1
+locks E_Com_consists_of_1
+and O
+ignition S_Com_consists_of_1
+. O
+
+Attaching O
+malicious O
+device O
+to O
+target O
+vehicle O
+( O
+under O
+chassis O
+or O
+bumper). O
+Remote O
+Wi-Fi S_Com
+connection O
+can O
+be O
+interferred S_Con
+. O
+
+Intercepting O
+Wi-Fi B_Com
+communication E_Com
+between O
+user O
+and O
+vehicle O
+. O
+
+User B_Con
+credentials I_Con
+can I_Con
+be I_Con
+acquired E_Con
+. O
+
+Tracking O
+vehicle O
+location O
+. O
+
+Vehicle O
+location B_Con
+is I_Con
+tracked E_Con
+, O
+additionally O
+personal B_Con
+information I_Con
+can I_Con
+be I_Con
+retrieved E_Con
+. O
+
+Command O
+spoofing S_AM_M_m
+to O
+trigger O
+vehicle O
+functions O
+. O
+
+Unlocking B_Con_lead_to_1
+doors E_Con_lead_to_1
+, O
+activating B_Con_lead_to_1
+horn E_Con_lead_to_1
+, O
+starting B_Con_lead_to_1
+the I_Con_lead_to_1
+engine E_Con_lead_to_1
+. O
+

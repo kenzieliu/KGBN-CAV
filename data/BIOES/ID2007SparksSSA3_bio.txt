@@ -1,0 +1,55 @@
+Getting B_Con_lead_to_1
+the I_Con_lead_to_1
+RSA I_Con_lead_to_1
+key E_Con_lead_to_1
+by O
+side B_AM_M_m
+channel I_AM_M_m
+attacks E_AM_M_m
+on O
+TPM S_Com_suffer_1
+. O
+
+Timing B_AM_M_m
+Attack: O
+Based O
+on O
+CRT O
+for O
+RSA B_Con_lead_to_1
+decryption E_Con_lead_to_1
+. O
+
+Execution O
+of O
+TPM O
+Seal O
+operations O
+for O
+different O
+input O
+strings O
+to O
+capture O
+time O
+differences O
+between O
+the O
+operations O
+to O
+be O
+able O
+to O
+deduce O
+the O
+key O
+used O
+. O
+
+Conclusions O
+on O
+the O
+RSA O
+key O
+. O
+

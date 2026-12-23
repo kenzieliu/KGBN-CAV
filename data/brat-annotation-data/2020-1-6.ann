@@ -1,0 +1,4 @@
+T1	Ide 19 41	Gedia Automotive Group
+T2	Con 62 86	shut down its IT systems
+T3	Com 283 293	IT systems
+R1	related_to Arg1:T3 Arg2:T1

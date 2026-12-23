@@ -1,0 +1,7 @@
+T1	Veh 35 57	Skoda Octavia vRS 2017
+T2	Com 111 130	Infotainment system
+T3	AM 249 257	Scanning
+T4	AM 318 326	Scanning
+T5	Com 358 368	Web-Server
+R1	consists_of Arg1:T2 Arg2:T1
+R2	suffer Arg1:T2 Arg2:T3

@@ -1,0 +1,17 @@
+T1	Com 11 14	CAN
+T2	Com 25 28	CAN
+T3	AV 69 72	OBD
+T4	Com 123 126	CAN
+T5	AM 137 143	Replay
+T6	Com 155 158	CAN
+T7	Con 170 206	activate the open door control light
+T8	Com 214 232	instrument cluster
+T9	AM 234 240	Replay
+T10	Com 241 244	CAN
+T11	Com 260 263	bus
+T12	Con 265 295	Display shows open driver door
+R1	hasInterface Arg1:T2 Arg2:T3
+R2	lead_to Arg1:T5 Arg2:T7
+R3	suffer Arg1:T6 Arg2:T5
+R4	lead_to Arg1:T9 Arg2:T12
+R5	suffer Arg1:T11 Arg2:T9

@@ -1,0 +1,21 @@
+Relay B_AM_suffer_1
+attack E_AM_suffer_1
+on O
+keyless B_Com_M_1
+entry I_Com_M_1
+system E_Com_M_1
+of O
+a O
+Mercedes-Benz B_Veh_consists_of_1
+C-Class. O
+Performing O
+relay B_AM_lead_to_1
+attack E_AM_lead_to_1
+. O
+
+Car O
+has O
+been O
+stolen S_Con_lead_to_1
+. O
+

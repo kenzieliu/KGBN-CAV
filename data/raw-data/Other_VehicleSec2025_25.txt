@@ -1,0 +1,1 @@
+A third-party adapter allowed a device running an operating system other than iOS to connect to a vehicle through CarPlay. Researchers compared the connection with a genuine iPhone session. Their analysis raised concerns about how the infotainment system distinguishes an authorized phone from an intermediary claiming compatibility.

@@ -1,0 +1,9 @@
+T1	Com 0 21	Lane detection models
+T2	Con 22 33	made errors
+T3	AM 50 83	misleading luminous road markings
+T4	Com 257 266	Openpilot
+T5	Con 303 321	disrupt perception
+R1	suffer Arg1:T1 Arg2:T3
+R2	suffer Arg1:T4 Arg2:T3
+R3	lead_to Arg1:T3 Arg2:T2
+R4	lead_to Arg1:T3 Arg2:T5

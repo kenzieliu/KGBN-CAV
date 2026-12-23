@@ -1,0 +1,9 @@
+T1	AV 49 69	wireless connections
+T2	Com 73 99	electronic logging devices
+T3	Veh 113 119	trucks
+T4	Con 123 143	unauthorized control
+T5	Com 192 198	logger
+T6	Con 205 224	alter recorded data
+T7	Con 241 280	carry malicious software between trucks
+R1	hasInterface Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T2 Arg2:T3

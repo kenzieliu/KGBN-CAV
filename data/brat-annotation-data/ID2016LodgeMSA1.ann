@@ -1,0 +1,49 @@
+T1	Com 20 33	mobile device
+T2	Com 56 69	mobile device
+T3	Com 84 96	Wi-Fi router
+T4	Com 138 143	Wi-Fi
+T5	Com 221 238	Handshake Process
+T6	Com 247 258	WLAN router
+T7	Com 263 276	mobile device
+T8	Com 293 307	Pre-Shared-Key
+T9	Com 315 320	Wi-Fi
+T10	AM 335 353	brute force attack
+T11	Com 373 383	Shared Key
+T12	Com 385 395	Shared Key
+T13	Con 405 412	cracked
+T14	Com 461 465	WLAN
+T15	AM 478 486	Sniffing
+T16	Com 491 496	Wi-Fi
+T17	Con 509 536	Obtainment of WLAN messages
+T18	AM 538 557	Reverse Engineering
+T19	Com 558 567	Protocol.
+T20	AM 568 587	Reverse Engineering
+T21	Com 595 609	data protocols
+T22	Con 611 627	Information Gain
+T23	Com 631 650	WLAN data protocols
+T24	Con 652 682	Manipulating vehicle functions
+T25	Com 685 701	battery charging
+T26	Com 703 708	alarm
+T27	Com 710 718	lighting
+T28	AM 723 731	spoofing
+T29	Com 751 755	WLAN
+T30	Com 776 791	smart phone app
+T31	Con 861 889	activate different functions
+T32	Com 905 921	Air Conditioning
+T33	Com 923 930	Heating
+T34	Com 932 948	Battery Draining
+T35	Con 950 965	Disabling alarm
+T36	Con 967 984	unlocking the car
+R1	consists_of Arg1:T8 Arg2:T9
+R2	suffer Arg1:T8 Arg2:T10
+R3	lead_to Arg1:T15 Arg2:T17
+R4	suffer Arg1:T16 Arg2:T15
+R5	suffer Arg1:T19 Arg2:T18
+R6	lead_to Arg1:T20 Arg2:T22
+R7	suffer Arg1:T21 Arg2:T20
+R8	lead_to Arg1:T28 Arg2:T24
+R9	lead_to Arg1:T28 Arg2:T31
+R10	lead_to Arg1:T28 Arg2:T35
+R11	lead_to Arg1:T28 Arg2:T36
+R12	suffer Arg1:T29 Arg2:T28
+R13	suffer Arg1:T30 Arg2:T28

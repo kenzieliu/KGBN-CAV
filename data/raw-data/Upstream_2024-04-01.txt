@@ -1,0 +1,1 @@
+An April 2024 assessment of 16 live EV charging management systems identified six previously undisclosed flaws involving OCPP 1.6J. The findings concerned communications between chargers and their management servers. Potential consequences included interruptions to service and unauthorized access to firmware.

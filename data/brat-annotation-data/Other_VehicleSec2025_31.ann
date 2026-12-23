@@ -1,0 +1,10 @@
+T1	Com 21 26	modem
+T2	Com 50 83	Combined Charging System stations
+T3	Vul 97 164	susceptible to unauthorized changes in their communication settings
+T4	AM 112 164	unauthorized changes in their communication settings
+T5	Con 203 241	left the charger unable to communicate
+T6	CoA 283 303	hardware replacement
+R1	hasVulnerability Arg1:T2 Arg2:T3
+R2	suffer Arg1:T2 Arg2:T4
+R3	lead_to Arg1:T3 Arg2:T4
+R4	lead_to Arg1:T4 Arg2:T5

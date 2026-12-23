@@ -1,0 +1,36 @@
+T1	Con 71 81	car thefts
+T2	Veh 137 146	Honda CRV
+T3	Veh 167 177	Honda CRVs
+T4	Con 178 184	stolen
+T5	Con 252 266	vehicle thefts
+T6	Veh 293 296	CRV
+T7	Con 451 457	stolen
+T8	Com 694 715	engine control module
+T9	Com 718 721	ECM
+T10	Com 747 750	key
+T11	Con 785 798	vehicle theft
+T12	CoA 834 856	radio frequency shield
+T13	CoA 870 881	faraday bag
+T14	AM 916 928	relay attack
+T15	Com 1127 1134	key fob
+T16	Con 1205 1224	unlocks the vehicle
+T17	CoA 1302 1324	radio frequency shield
+T18	CoA 1331 1342	faraday bag
+T19	Veh 1365 1374	Honda CRV
+T20	Con 1445 1451	stolen
+T21	Com 1499 1512	proximity key
+T22	Com 1526 1529	key
+T23	Veh 1617 1630	Dodge Durango
+T24	Veh 1632 1651	Jeep Grand Cherokee
+T25	Veh 1653 1670	Toyota Highlander
+T26	Veh 1672 1680	Lexus RX
+T27	Veh 1697 1717	Ford F-Series trucks
+R1	consists_of Arg1:T8 Arg2:T3
+R2	consists_of Arg1:T9 Arg2:T3
+R3	consists_of Arg1:T10 Arg2:T3
+R4	suffer Arg1:T15 Arg2:T14
+R5	consists_of Arg1:T15 Arg2:T23
+R6	consists_of Arg1:T15 Arg2:T24
+R7	consists_of Arg1:T15 Arg2:T25
+R8	consists_of Arg1:T15 Arg2:T26
+R9	consists_of Arg1:T15 Arg2:T27

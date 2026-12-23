@@ -1,0 +1,1 @@
+A researcher examining a Japanese automaker's insurance brokerage site in January 2024 found exposed cloud credentials. The associated mailbox held about 657,000 messages, including policy documents and customer information. The exposure extended beyond information visible on the public website.

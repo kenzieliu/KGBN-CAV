@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- This network was created in GeNIe Academic, which can be used for educational and research purposes only -->
+<smile version="1.0" id="Network1" numsamples="1000" discsamples="10000">
+	<nodes>
+		<cpt id="V1">
+			<state id="high_risk" />
+			<state id="low_risk" />
+			<probabilities>0.48 0.52</probabilities>
+		</cpt>
+		<cpt id="V2">
+			<state id="high_risk" />
+			<state id="low_risk" />
+			<probabilities>0.48 0.52</probabilities>
+		</cpt>
+		<cpt id="V3">
+			<state id="high_risk" />
+			<state id="low_risk" />
+			<probabilities>0.48 0.52</probabilities>
+		</cpt>
+		<cpt id="V4">
+			<state id="high_risk" />
+			<state id="low_risk" />
+			<probabilities>0.48 0.52</probabilities>
+		</cpt>
+		<cpt id="V5">
+			<state id="high_risk" />
+			<state id="low_risk" />
+			<probabilities>0.78 0.22</probabilities>
+		</cpt>
+		<cpt id="V6">
+			<state id="high_risk" />
+			<state id="low_risk" />
+			<probabilities>0.78 0.22</probabilities>
+		</cpt>
+		<cpt id="AM1">
+			<state id="success" />
+			<state id="failure" />
+			<parents>V1</parents>
+			<probabilities>0.42 0.58 0.52 0.48</probabilities>
+		</cpt>
+		<cpt id="AM2">
+			<state id="success" />
+			<state id="failure" />
+			<parents>V3 V2 V4</parents>
+			<probabilities>0.36 0.64 0.36 0.64 0.36 0.64 0.36 0.64 0.34 0.66 0.44 0.5600000000000001 0.44 0.5600000000000001 0.44 0.5600000000000001</probabilities>
+		</cpt>
+		<cpt id="AM3">
+			<state id="success" />
+			<state id="failure" />
+			<parents>V5</parents>
+			<probabilities>0.5600000000000001 0.44 0.57 0.43</probabilities>
+		</cpt>
+		<cpt id="C1">
+			<state id="yes" />
+			<state id="no" />
+			<parents>AM1</parents>
+			<probabilities>0.32 0.68 0.47 0.53</probabilities>
+		</cpt>
+		<cpt id="C2">
+			<state id="yes" />
+			<state id="no" />
+			<parents>AM2</parents>
+			<probabilities>0.38 0.62 0.49 0.51</probabilities>
+		</cpt>
+		<cpt id="C3">
+			<state id="yes" />
+			<state id="no" />
+			<parents>AM3</parents>
+			<probabilities>0.38 0.62 0.44 0.5600000000000001</probabilities>
+		</cpt>
+		<cpt id="AM4">
+			<state id="success" />
+			<state id="failure" />
+			<parents>V6</parents>
+			<probabilities>0.47 0.53 0.78 0.22</probabilities>
+		</cpt>
+		<cpt id="C4">
+			<state id="yes" />
+			<state id="no" />
+			<parents>AM4</parents>
+			<probabilities>0.68 0.32 0.38 0.62</probabilities>
+		</cpt>
+		<cpt id="L1">
+			<state id="yes" />
+			<state id="no" />
+			<parents>C1 C2 C3 C4</parents>
+			<probabilities>0.41 0.59 0.41 0.59 0.31 0.6899999999999999 0.31 0.6899999999999999 0.36 0.64 0.36 0.64 0.34 0.66 0.34 0.66 0.22 0.78 0.22 0.78 0.34 0.66 0.34 0.66 0.46 0.54 0.46 0.54 0.33 0.67 0.33 0.67</probabilities>
+		</cpt>
+		<cpt id="L2">
+			<state id="yes" />
+			<state id="no" />
+			<parents>C1 C2 C3 C4</parents>
+			<probabilities>0.75 0.25 0.75 0.25 0.65 0.35 0.65 0.35 0.65 0.35 0.65 0.35 0.57 0.43 0.57 0.43 0.33 0.67 0.33 0.67 0.22 0.78 0.22 0.78 0.23 0.77 0.23 0.77 0.34 0.66 0.34 0.66</probabilities>
+		</cpt>
+		<cpt id="L3">
+			<state id="yes" />
+			<state id="no" />
+			<parents>C2 C1 C3 C4</parents>
+			<probabilities>0.25 0.75 0.25 0.75 0.15 0.85 0.15 0.85 0.05 0.95 0.05 0.95 0.47 0.53 0.47 0.53 0.28 0.72 0.28 0.72 0.49 0.51 0.49 0.51 0.36 0.64 0.36 0.64 0.35 0.65 0.35 0.65</probabilities>
+		</cpt>
+		<cpt id="L4">
+			<state id="yes" />
+			<state id="no" />
+			<parents>C1 C3 C2 C4</parents>
+			<probabilities>0.24 0.76 0.24 0.76 0.24 0.76 0.24 0.76 0.37 0.63 0.37 0.63 0.37 0.63 0.37 0.63 0.38 0.62 0.38 0.62 0.38 0.62 0.38 0.62 0.35 0.65 0.35 0.65 0.35 0.65 0.35 0.65</probabilities>
+		</cpt>
+		<cpt id="RL">
+			<state id="high" />
+			<state id="medium" />
+			<state id="low" />
+			<parents>L1 L2 L3 L4</parents>
+			<probabilities>0.2 0.16 0.64 0.1 0.15 0.75 0.3 0.25 0.45 0.1 0.25 0.65 0.26 0.12 0.62 0.19 0.25 0.5600000000000001 0.2 0.25 0.55 0.3 0.15 0.55 0.23 0.27 0.5 0.38 0.22 0.4 0.18 0.44 0.38 0.32 0.36 0.32 0.38 0.16 0.46 0.24 0.26 0.5 0.34 0.26 0.4 0.32 0.28 0.4</probabilities>
+		</cpt>
+	</nodes>
+	<extensions>
+		<genie version="1.0" app="GeNIe 2.1.1104.0 ACADEMIC" name="Network1" faultnameformat="nodestate">
+			<node id="V1">
+				<name>V1</name>
+				<interior color="ffcc99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>444 261 550 327</position>
+				<barchart active="true" width="323" height="118" />
+			</node>
+			<node id="V2">
+				<name>V2</name>
+				<interior color="ffcc99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>801 261 907 327</position>
+				<barchart active="true" width="323" height="118" />
+			</node>
+			<node id="V3">
+				<name>V3</name>
+				<interior color="ffcc99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1162 261 1268 327</position>
+				<barchart active="true" width="323" height="118" />
+			</node>
+			<node id="V4">
+				<name>V4</name>
+				<interior color="ffcc99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1525 261 1631 327</position>
+				<barchart active="true" width="323" height="118" />
+			</node>
+			<node id="V5">
+				<name>V5</name>
+				<interior color="ffcc99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1880 261 1986 327</position>
+				<barchart active="true" width="323" height="118" />
+			</node>
+			<node id="V6">
+				<name>V6</name>
+				<interior color="ffcc99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>2242 261 2348 327</position>
+				<barchart active="true" width="324" height="118" />
+			</node>
+			<node id="AM1">
+				<name>AM1</name>
+				<interior color="ccffcc" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>577 507 683 573</position>
+				<barchart active="true" width="273" height="108" />
+			</node>
+			<node id="AM2">
+				<name>AM2</name>
+				<interior color="ccffcc" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1092 507 1198 573</position>
+				<barchart active="true" width="271" height="108" />
+			</node>
+			<node id="AM3">
+				<name>AM3</name>
+				<interior color="ccffcc" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1586 507 1692 573</position>
+				<barchart active="true" width="272" height="108" />
+			</node>
+			<node id="C1">
+				<name>C1</name>
+				<interior color="ffff99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>717 752 823 818</position>
+				<barchart active="true" width="268" height="108" />
+			</node>
+			<node id="C2">
+				<name>C2</name>
+				<interior color="ffff99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1147 752 1253 818</position>
+				<barchart active="true" width="268" height="108" />
+			</node>
+			<node id="C3">
+				<name>C3</name>
+				<interior color="ffff99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1524 752 1630 818</position>
+				<barchart active="true" width="268" height="108" />
+			</node>
+			<node id="L1">
+				<name>L1</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>933 1007 1039 1073</position>
+				<barchart active="true" width="208" height="108" />
+			</node>
+			<node id="L2">
+				<name>L2</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1209 1056 1315 1122</position>
+				<barchart active="true" width="208" height="108" />
+			</node>
+			<node id="L3">
+				<name>L3</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1482 1056 1588 1122</position>
+				<barchart active="true" width="208" height="108" />
+			</node>
+			<node id="L4">
+				<name>L4</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1760 1007 1866 1073</position>
+				<barchart active="true" width="208" height="108" />
+			</node>
+			<node id="RL">
+				<name>RL</name>
+				<interior color="ff6600" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1335 1277 1441 1343</position>
+				<barchart active="true" width="233" height="144" />
+			</node>
+			<node id="AM4">
+				<name>AM4</name>
+				<interior color="ccffcc" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>2177 507 2283 573</position>
+				<barchart active="true" width="272" height="108" />
+			</node>
+			<node id="C4">
+				<name>C4</name>
+				<interior color="ffff99" />
+				<outline color="000080" />
+				<font color="000000" name="Times New Roman" size="18" />
+				<position>1940 752 2046 818</position>
+				<barchart active="true" width="268" height="108" />
+			</node>
+		</genie>
+	</extensions>
+</smile>

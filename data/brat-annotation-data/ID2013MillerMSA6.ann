@@ -1,0 +1,29 @@
+T1	Com 18 52	Parking Assistance Module firmware
+T2	AV 72 103	Background Debug Mode interface
+T3	Com 105 113	Firmware
+T4	Com 137 140	ECU
+T5	Con 156 178	Obtainment of Firmware
+T6	AM 180 199	Reverse Engineering
+T7	Com 200 208	Firmware
+T8	AM 210 229	Reverse Engineering
+T9	Com 237 245	firmware
+T10	Con 247 263	Information Gain
+T11	Com 267 275	Firmware
+T12	Com 291 299	Firmware
+T13	Com 320 342	Park Assistance Module
+T14	Com 354 362	firmware
+T15	Com 381 384	ECU
+T16	Con 392 418	sending of any CAN message
+T17	Com 469 491	Park Assistance Module
+T18	Con 504 520	execute any code
+T19	Com 528 531	ECU
+T20	Com 596 600	code
+T21	Com 616 624	firmware
+T22	Com 633 636	ECU
+T23	Com 655 658	ECU
+T24	Con 666 692	sending of any CAN message
+R1	consists_of Arg1:T3 Arg2:T4
+R2	suffer Arg1:T7 Arg2:T6
+R3	lead_to Arg1:T8 Arg2:T10
+R4	suffer Arg1:T9 Arg2:T8
+R5	consists_of Arg1:T12 Arg2:T13

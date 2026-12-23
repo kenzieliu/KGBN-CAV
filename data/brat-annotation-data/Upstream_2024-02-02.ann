@@ -1,0 +1,13 @@
+T1	AM 34 68	access to the administration panel
+T2	AV 48 68	administration panel
+T3	Com 74 104	Lithuanian EV charging service
+T4	Con 151 192	data on more than 20,000 customers leaked
+T5	Con 235 257	lost access to the app
+T6	Com 254 257	app
+T7	Con 262 301	could no longer start charging sessions
+R1	hasInterface Arg1:T3 Arg2:T2
+R2	suffer Arg1:T3 Arg2:T1
+R3	based_on Arg1:T1 Arg2:T2
+R4	lead_to Arg1:T1 Arg2:T4
+R5	lead_to Arg1:T1 Arg2:T5
+R6	lead_to Arg1:T1 Arg2:T7

@@ -1,0 +1,8 @@
+T1	Veh 52 64	modern Honda
+T2	Veh 69 83	Acura vehicles
+T3	AM 114 127	replay attack
+T4	Ide 222 227	Acura
+T5	Com 228 234	keyfob
+T6	Vul 285 307	no rolling code system
+R1	suffer Arg1:T5 Arg2:T3
+R2	related_to Arg1:T5 Arg2:T4

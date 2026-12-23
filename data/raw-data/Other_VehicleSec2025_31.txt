@@ -1,0 +1,1 @@
+Researchers examined modem configurations from 69 Combined Charging System stations and found 41 susceptible to unauthorized changes in their communication settings. In test-bed experiments, one failure left the charger unable to communicate. Restoring service in that case required hardware replacement.

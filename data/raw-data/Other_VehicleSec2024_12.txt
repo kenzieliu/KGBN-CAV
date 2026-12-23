@@ -1,0 +1,1 @@
+An automotive update service may deliver software whose supply chain history has never been checked by the vehicle. Scudo links the verification of that history to over-the-air delivery. In a deployment trial, the vehicle needed an additional 0.21 seconds to verify the update, and the metadata accounted for about half a percent of transmitted data.

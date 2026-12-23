@@ -1,0 +1,28 @@
+T1	AM 0 24	Man-in-the-Middle Attack
+T2	Com 28 34	AutoPi
+T3	Com 35 40	Wi-Fi
+T4	Com 50 63	Communication
+T5	Com 72 78	AutoPi
+T6	Com 79 89	OBD Dongle
+T7	Com 106 118	Cloud server
+T8	AM 215 232	Man-in-the-Middle
+T9	Com 236 252	remote interface
+T10	Com 272 282	OBD-Dongle
+T11	Com 309 317	firmware
+T12	Com 330 334	WiFi
+T13	Com 358 374	internal network
+T14	Com 382 392	OBD-Dongle
+T15	Com 395 403	Firewall
+T16	AM 406 430	Man-in-the-Middle attack
+T17	Com 434 458	AutoPi remote connection
+T18	Con 460 474	Access to data
+T19	Com 499 512	AutoPi cloud.
+T20	Com 528 536	firmware
+T21	Con 538 555	Denial-of Service
+R1	suffer Arg1:T3 Arg2:T1
+R2	consists_of Arg1:T3 Arg2:T2
+R3	consists_of Arg1:T6 Arg2:T5
+R4	suffer Arg1:T9 Arg2:T8
+R5	consists_of Arg1:T13 Arg2:T14
+R6	lead_to Arg1:T16 Arg2:T18
+R7	suffer Arg1:T17 Arg2:T16

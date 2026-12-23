@@ -1,0 +1,1 @@
+A CAN message that is valid in one driving mode may be unexpected in another. Researchers modeled the behavior of a vehicle in several modes and used electronic control unit fingerprints to check message origin. They evaluated the monitor on a Toyota Prius and in the BeamNG.tech simulator.

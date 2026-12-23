@@ -1,0 +1,9 @@
+T1	Con 23 29	stolen
+T2	Con 147 157	steal cars
+T3	AM 170 182	relay attack
+T4	Com 226 233	key fob
+T5	Veh 352 361	Ford F150
+T6	Com 582 590	key fobs
+R1	lead_to Arg1:T3 Arg2:T1
+R2	lead_to Arg1:T3 Arg2:T2
+R3	suffer Arg1:T4 Arg2:T3

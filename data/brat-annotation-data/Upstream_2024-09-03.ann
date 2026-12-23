@@ -1,0 +1,9 @@
+T1	Vul 33 48	BrakTooth flaws
+T2	Com 52 70	Bluetooth chipsets
+T3	AV 52 61	Bluetooth
+T4	Com 79 108	vehicle entertainment systems
+T5	Con 158 188	run out of Bluetooth resources
+T6	Con 221 292	interrupt communication with devices already connected to the head unit
+T7	Com 283 292	head unit
+R1	hasVulnerability Arg1:T2 Arg2:T1
+R2	hasInterface Arg1:T4 Arg2:T3

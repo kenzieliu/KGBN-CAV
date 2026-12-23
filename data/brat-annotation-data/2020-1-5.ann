@@ -1,0 +1,7 @@
+T1	Com 2 23	backup MSSQL database
+T2	Ide 57 67	Buchbinder
+T3	Com 109 117	database
+T4	Con 281 313	exposed the personal information
+T5	Con 463 502	170,000 of the records that got exposed
+T6	Vul 574 606	stored unencrypted in plain text
+R1	related_to Arg1:T1 Arg2:T2

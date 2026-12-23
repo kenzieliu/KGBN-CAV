@@ -1,0 +1,9 @@
+T1	Con 19 34	sell VPN access
+T2	Ide 148 153	FXMSP
+T3	Con 169 190	gained network access
+T4	Vul 207 230	Pulse VPN vulnerability
+T5	Vul 232 246	CVE-2019-11510
+T6	Ide 355 362	Hyundai
+T7	Ide 422 429	Hyundai
+R1	related_to Arg1:T4 Arg2:T6
+R2	related_to Arg1:T5 Arg2:T6

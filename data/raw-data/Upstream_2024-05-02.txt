@@ -1,0 +1,1 @@
+Researchers reported in May 2024 that interference with the radio access network disrupted telematics on a Chinese manufacturer's electric vehicle. The test affected GPS functionality and vehicle connectivity. The associated fleet management service also lost functionality during the disruption.

@@ -1,0 +1,10 @@
+T1	Com 35 59	Android head unit system
+T2	Veh 63 72	KIA Cee'd
+T3	Con 155 190	installed an app containing malware
+T4	Vul 231 270	root privilege escalation vulnerability
+T5	Con 340 378	modify some of the IVI functionalities
+T6	Con 388 417	manipulating the radio volume
+T7	Con 419 453	switch the infotainment on and off
+T8	Con 455 482	activate the reverse camera
+T9	Con 488 512	set a navigation address
+R1	consists_of Arg1:T1 Arg2:T2

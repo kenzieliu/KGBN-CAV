@@ -1,0 +1,27 @@
+T1	Com 11 14	CAN
+T2	Com 35 38	CAN
+T3	Com 91 114	security access routine
+T4	Com 131 134	ECU
+T5	Com 150 153	CAN
+T6	Com 175 190	Security Access
+T7	Com 274 278	keys
+T8	Con 280 312	Obtainment of Seed and Key Pairs
+T9	Con 314 342	Breaking the security access
+T10	AM 346 365	reverse engineering
+T11	Com 370 382	data traffic
+T12	AM 387 406	reverse engineering
+T13	Com 411 436	security access algorithm
+T14	Com 452 470	seed and key pairs
+T15	AM 479 498	reverse engineering
+T16	Com 506 531	security access algorithm
+T17	Con 533 561	Seeds and keys could be read
+T18	Com 563 588	Security access algorithm
+T19	Com 625 635	airbag ECU
+R1	consists_of Arg1:T3 Arg2:T4
+R2	lead_to Arg1:T10 Arg2:T9
+R3	suffer Arg1:T11 Arg2:T10
+R4	lead_to Arg1:T12 Arg2:T9
+R5	suffer Arg1:T13 Arg2:T12
+R6	lead_to Arg1:T15 Arg2:T17
+R7	suffer Arg1:T16 Arg2:T15
+R8	consists_of Arg1:T18 Arg2:T19

@@ -1,0 +1,86 @@
+Monitoring B_Con
+GSM I_Con
+traffic E_Con
+. O
+
+Implementing O
+a O
+stable O
+GSM S_Com
+network O
+. O
+
+Traffic O
+capturing O
+from O
+ConnectedDrive B_Com
+service E_Com
+. O
+
+Identified O
+browser S_Com
+vulnerability O
+. O
+
+Exploting O
+Browser S_Com
+Vulnerability O
+. O
+
+Identified O
+browser S_Com_hasVulnerability_1
+vulnerability O
+was O
+exploited O
+by O
+a O
+memory B_Vul_hasVulnerability_1
+corruption I_Vul_hasVulnerability_1
+bug E_Vul_hasVulnerability_1
+. O
+
+Browser S_Com
+privileges O
+. O
+
+Remote B_Con
+Code I_Con
+Execution E_Con
+in O
+the O
+browser S_Com_M_m
+of O
+the O
+head B_Com_consists_of_1
+unit E_Com_consists_of_1
+by O
+exploiting O
+memory B_Vul_hasVulnerability_1
+bug E_Vul_hasVulnerability_1
+. O
+
+Remote B_Con
+code I_Con
+execution E_Con
+with O
+browser S_Com_consists_of_1
+privilege O
+that O
+lead O
+to O
+root B_Con
+privileges E_Con
+in O
+the O
+head B_Com_consists_of_1
+unit E_Com_consists_of_1
+. O
+
+Remote B_Con
+Code I_Con
+Execution E_Con
+with O
+root O
+privileges O
+. O
+

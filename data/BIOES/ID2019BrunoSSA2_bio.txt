@@ -1,0 +1,21 @@
+Analysing O
+CAN O
+traffic O
+to O
+add B_Con_lead_to_1
+functionalities E_Con_lead_to_1
+to O
+the O
+vehicle O
+. O
+
+Replay S_AM_M_m
+CAN O
+signals O
+. O
+
+Adding B_Con_lead_to_1
+new I_Con_lead_to_1
+features E_Con_lead_to_1
+. O
+

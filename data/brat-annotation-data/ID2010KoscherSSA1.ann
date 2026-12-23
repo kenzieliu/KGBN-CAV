@@ -1,0 +1,16 @@
+T1	AM 0 18	Brute force attack
+T2	Com 22 37	security access
+T3	Con 46 67	extraction of the key
+T4	Com 100 103	ECU
+T5	Com 131 134	ECU
+T6	Com 187 190	ECU
+T7	Com 210 215	seeds
+T8	Com 225 240	security access
+T9	AM 307 318	brute force
+T10	Com 340 343	ECU
+T11	AM 358 369	brute force
+T12	Con 405 423	Key could be found
+R1	lead_to Arg1:T1 Arg2:T3
+R2	suffer Arg1:T2 Arg2:T1
+R3	consists_of Arg1:T7 Arg2:T8
+R4	lead_to Arg1:T9 Arg2:T12

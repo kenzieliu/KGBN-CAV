@@ -1,0 +1,167 @@
+Monitoring O
+Bluetooth S_Com
+traffic O
+. O
+
+Proxying O
+smartphone S_Com
+with O
+debugging O
+proxy O
+. O
+
+Connection O
+between O
+smartphone B_Com
+app E_Com
+and O
+telematics B_Com
+ECU E_Com
+. O
+
+Monitoring O
+of O
+data O
+traffic O
+. O
+
+Personal B_Com
+Information E_Com
+and O
+vehicle B_Com
+information E_Com
+could O
+be O
+read O
+. O
+
+Activation B_Con_lead_to_1
+of I_Con_lead_to_1
+different I_Con_lead_to_1
+services E_Con_lead_to_1
+( O
+Start/Stop B_Con_lead_to_1
+of I_Con_lead_to_1
+charging E_Con_lead_to_1
+, O
+air B_Com
+conditioning E_Com
+, O
+...) O
+by O
+spoofing S_AM_M_m
+of O
+messages O
+. O
+
+Spoofing S_AM_M_m
+of O
+messages O
+to O
+activate B_Con_lead_to_1
+different I_Con_lead_to_1
+components E_Con_lead_to_1
+. O
+
+Activation B_Con_lead_to_1
+of I_Con_lead_to_1
+the I_Con_lead_to_1
+air I_Con_lead_to_1
+conditioner E_Con_lead_to_1
+. O
+
+Starting B_Con_lead_to_1
+and I_Con_lead_to_1
+stopping I_Con_lead_to_1
+of I_Con_lead_to_1
+charging E_Con_lead_to_1
+. O
+
+Connection O
+to O
+random O
+Nissan S_Ide
+Vehicle O
+. O
+
+Proxying O
+Chrome S_Com
+with O
+Burp O
+Suite O
+. O
+
+Communication O
+with O
+vehicle O
+possible O
+. O
+
+Connection O
+to O
+random O
+vehicles O
+by O
+brute O
+forcing O
+the O
+Vehicle B_Com
+Identification I_Com
+Number E_Com
+in O
+order O
+to O
+connect O
+the O
+smartphone B_Com
+app E_Com
+with O
+the O
+vehicle O
+. O
+
+Brute O
+Forcing O
+Vehicle B_Com
+Identification I_Com
+Numbers E_Com
+in O
+order O
+to O
+communicate O
+with O
+these O
+vehicles O
+. O
+
+Personal B_Com
+Information E_Com
+and O
+vehicle B_Com
+information E_Com
+could O
+be O
+read O
+. O
+
+Activation B_Con
+of I_Con
+the I_Con
+air I_Con
+conditioner E_Con
+. O
+
+Starting B_Con
+and I_Con
+stopping I_Con
+of I_Con
+charging E_Con
+. O
+
+Connection O
+to O
+random O
+Nissan S_Ide
+Vehicle O
+. O
+

@@ -1,0 +1,1 @@
+Colorado State University researchers found that wireless connections on electronic logging devices could expose trucks to unauthorized control. The March 2024 study showed that a compromised logger could alter recorded data and potentially carry malicious software between trucks.

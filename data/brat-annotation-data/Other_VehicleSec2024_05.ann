@@ -1,0 +1,17 @@
+T1	Com 3 28	unshielded charging cable
+T2	Vul 3 13	unshielded
+T3	AM 41 53	interference
+T4	Con 59 137	disrupts power-line communications between an electric vehicle and its charger
+T5	AV 68 93	power-line communications
+T6	Veh 105 121	electric vehicle
+T7	Com 130 137	charger
+T8	Con 158 192	end a charging session prematurely
+T9	CoA 215 289	receiver that checks incoming signals against predicted channel conditions
+R1	hasVulnerability Arg1:T1 Arg2:T2
+R2	hasInterface Arg1:T1 Arg2:T5
+R3	hasInterface Arg1:T7 Arg2:T5
+R4	suffer Arg1:T1 Arg2:T3
+R5	based_on Arg1:T3 Arg2:T5
+R6	lead_to Arg1:T3 Arg2:T4
+R7	lead_to Arg1:T3 Arg2:T8
+R8	mitigates Arg1:T9 Arg2:T3

@@ -1,0 +1,8 @@
+T1	AM 0 8	Sniffing
+T2	Com 52 66	cruise control
+T3	AM 68 76	Spoofing
+T4	Con 127 152	Disabling park assistance
+R1	lead_to Arg1:T1 Arg2:T4
+R2	suffer Arg1:T2 Arg2:T1
+R3	suffer Arg1:T2 Arg2:T3
+R4	lead_to Arg1:T3 Arg2:T4

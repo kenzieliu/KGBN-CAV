@@ -1,0 +1,61 @@
+Monitoring O
+CAN S_Com
+messages O
+. O
+
+CAN S_Com_hasInterface_1
+messages O
+was O
+captured O
+via O
+connection O
+to O
+OBD S_AV_hasInterface_1
+. O
+
+Identification O
+of O
+accurate O
+packet O
+. O
+
+Obtainment O
+of O
+CAN S_Com
+messages O
+. O
+
+Replay S_AM_M_m
+of O
+a O
+valid O
+CAN S_Com_suffer_1
+message O
+to O
+activate B_Con_lead_to_1
+the I_Con_lead_to_1
+open I_Con_lead_to_1
+door I_Con_lead_to_1
+control I_Con_lead_to_1
+light E_Con_lead_to_1
+in O
+the O
+instrument B_Com
+cluster E_Com
+. O
+
+Replay S_AM_M_m
+CAN S_Com
+message O
+on O
+the O
+bus S_Com_suffer_1
+. O
+
+Display B_Con_lead_to_1
+shows I_Con_lead_to_1
+open I_Con_lead_to_1
+driver I_Con_lead_to_1
+door E_Con_lead_to_1
+. O
+

@@ -1,0 +1,30 @@
+Sniffing S_AM_M_m
+CAN O
+messages O
+with O
+information O
+( O
+speed O
+) O
+for O
+cruise B_Com_suffer_m
+control E_Com_suffer_m
+. O
+
+Spoofing S_AM_M_1
+CAN O
+messages O
+with O
+false O
+speed O
+, O
+gear O
+and O
+steering O
+. O
+
+Disabling B_Con_M_m
+park I_Con_M_m
+assistance E_Con_M_m
+. O
+

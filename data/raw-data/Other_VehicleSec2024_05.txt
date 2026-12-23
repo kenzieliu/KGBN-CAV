@@ -1,0 +1,1 @@
+An unshielded charging cable can pick up interference that disrupts power-line communications between an electric vehicle and its charger. The disruption can end a charging session prematurely. Researchers tested a receiver that checks incoming signals against predicted channel conditions and found that its ability to preserve communication depended on interference power.

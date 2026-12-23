@@ -1,0 +1,10 @@
+T1	AV 39 46	CAN bus
+T2	AM 51 81	impersonate another controller
+T3	Com 71 81	controller
+T4	AM 85 103	replaying messages
+T5	CoA 227 248	experimental detector
+R1	based_on Arg1:T2 Arg2:T1
+R2	based_on Arg1:T4 Arg2:T1
+R3	suffer Arg1:T3 Arg2:T2
+R4	suffer Arg1:T3 Arg2:T4
+R5	mitigates Arg1:T5 Arg2:T2

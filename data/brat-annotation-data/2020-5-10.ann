@@ -1,0 +1,9 @@
+T1	Ide 10 38	Department of Transportation
+T2	Com 41 48	network
+T3	AM 66 76	ransomware
+T4	CoA 161 188	isolated the affected parts
+T5	Con 235 264	some features are unavailable
+R1	related_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T2 Arg2:T3
+R3	lead_to Arg1:T3 Arg2:T5
+R4	mitigates Arg1:T4 Arg2:T3

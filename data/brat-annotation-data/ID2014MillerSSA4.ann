@@ -1,0 +1,16 @@
+T1	AM 0 8	Spoofing
+T2	Com 9 12	CAN
+T3	AM 46 54	spoofing
+T4	AV 68 88	Bluetooth connection
+T5	AM 90 98	Spoofing
+T6	Com 111 114	CAN
+T7	Con 124 150	Wireless access of vehicle
+T8	Com 163 167	ECUs
+T9	Com 191 201	bus system
+T10	Com 226 229	CAN
+R1	suffer Arg1:T2 Arg2:T1
+R2	based_on Arg1:T3 Arg2:T4
+R3	lead_to Arg1:T5 Arg2:T7
+R4	suffer Arg1:T6 Arg2:T5
+R5	suffer Arg1:T8 Arg2:T5
+R6	suffer Arg1:T9 Arg2:T5

@@ -1,0 +1,5 @@
+T1	AM 0 19	Side Channel Attack
+T2	AM 73 93	Side Channel Attacks
+T3	Con 260 286	Secret Keys were extracted
+R1	lead_to Arg1:T1 Arg2:T3
+R2	lead_to Arg1:T2 Arg2:T3

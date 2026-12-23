@@ -1,0 +1,61 @@
+Monitoring O
+CAN S_Com
+messages O
+. O
+
+Capturing O
+the O
+CAN B_Com
+data I_Com
+traffic E_Com
+. O
+
+Obtainment O
+of O
+CAN O
+messages O
+. O
+
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+Diagnostic B_Com_suffer_1
+Functions E_Com_suffer_1
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Diagnostic B_Com
+Functions E_Com
+and O
+Protocols S_Com
+. O
+
+Deactivating B_Con_lead_to_1
+single I_Con_lead_to_1
+engine I_Con_lead_to_1
+cylinders E_Con_lead_to_1
+by O
+spoofing S_AM_lead_to_1
+diagnostic O
+CAN O
+messages O
+. O
+
+Spoofing S_AM_M_m
+of O
+diagnostic O
+CAN O
+messages O
+to O
+activate B_Con_lead_to_1
+actuators E_Con_lead_to_1
+. O
+
+Engine B_Con_lead_to_1
+shutdown E_Con_lead_to_1
+by O
+any O
+speed O
+. O
+

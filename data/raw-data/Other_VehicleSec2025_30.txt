@@ -1,0 +1,1 @@
+The DrainDead study investigated whether a parked electric vehicle could lose battery charge through unauthorized discharge. Researchers built a prototype and tested vehicles from several manufacturers. The tests showed how an unattended vehicle could lose stored energy and leave its driver with less range than expected.

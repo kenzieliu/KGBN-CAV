@@ -1,0 +1,7 @@
+T1	AM 20 57	claim to occupy a position in traffic
+T2	Veh 72 89	receiving vehicle
+T3	Vul 90 134	cannot verify that claim from messages alone
+T4	CoA 136 143	Cyclops
+T5	Com 194 201	cameras
+R1	mitigates Arg1:T4 Arg2:T1
+R2	mitigates Arg1:T4 Arg2:T3

@@ -1,0 +1,11 @@
+T1	Con 85 99	vehicle thefts
+T2	Com 118 125	keyless
+T3	Veh 331 342	Range Rover
+T4	Ide 347 357	Land Rover
+T5	Con 428 434	stolen
+T6	Com 492 499	keyless
+T7	Com 723 730	key fob
+R1	consists_of Arg1:T2 Arg2:T3
+R2	related_to Arg1:T2 Arg2:T4
+R3	consists_of Arg1:T6 Arg2:T3
+R4	related_to Arg1:T6 Arg2:T4

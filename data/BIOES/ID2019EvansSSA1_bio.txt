@@ -1,0 +1,24 @@
+Relay B_AM_M_m
+attack E_AM_M_m
+on O
+keyless B_Com_suffer_m
+entry I_Com_suffer_m
+system E_Com_suffer_m
+of O
+seven O
+vehicle O
+models O
+. O
+
+Vehicles O
+could O
+be O
+stolen S_Con_M_m
+due O
+to O
+vulnerabilities O
+against O
+relay B_AM_M_1
+attacks E_AM_M_1
+. O
+

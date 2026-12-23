@@ -1,0 +1,66 @@
+Eavesdropping B_AM_suffer_1
+attack E_AM_suffer_1
+on O
+the O
+TPM B_Com_suffer_1
+communication E_Com_suffer_1
+. O
+
+Building O
+a O
+custom O
+LPC O
+Bus O
+Analyzer O
+that O
+is O
+used O
+to O
+monitor O
+and O
+process O
+the O
+data B_Com
+traffic E_Com
+between O
+the O
+Host B_Com
+PC E_Com
+and O
+the O
+TPM S_Com
+. O
+
+Setting O
+up O
+the O
+LPC O
+Bus O
+Analyzer O
+Between O
+the O
+PC S_Com
+and O
+the O
+TPM S_Com
+. O
+
+Eavesdropping S_AM_suffer_1
+of O
+the O
+data B_Com_suffer_1
+traffic E_Com_suffer_1
+. O
+
+Eavesdropping S_AM_suffer_1
+and O
+monitoring O
+the O
+traffic O
+of O
+the O
+platforms B_Com_suffer_1
+LPC I_Com_suffer_1
+bus E_Com_suffer_1
+. O
+

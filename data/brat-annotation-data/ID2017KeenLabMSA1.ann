@@ -1,0 +1,24 @@
+T1	Com 39 44	E-NET
+T2	Com 47 72	internal Ethernet network
+T3	Com 92 95	OBD
+T4	Con 98 119	Information Gathering
+T5	Con 145 161	Information Gain
+T6	Com 182 207	internal Ethernet network
+T7	AM 209 228	Reverse Engineering
+T8	Com 229 249	Diagnostic Protocols
+T9	AM 251 270	Reverse Engineering
+T10	Com 278 298	diagnostic protocols
+T11	Com 311 318	gateway
+T12	Com 323 332	head unit
+T13	Com 334 350	Information Gain
+T14	Com 359 379	Diganostic Protocols
+T15	Con 381 404	Getting root privileges
+T16	Con 409 427	execution of shell
+T17	Com 459 478	diagnostic protocol
+T18	Con 517 534	host a root shell
+T19	Com 542 550	hu-intel
+T20	Con 552 575	Execution of Root Shell
+T21	Com 583 591	hu-intel
+R1	suffer Arg1:T8 Arg2:T7
+R2	suffer Arg1:T10 Arg2:T9
+R3	suffer Arg1:T13 Arg2:T9

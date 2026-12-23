@@ -1,0 +1,42 @@
+A O
+cyberattack O
+in O
+February O
+2024 O
+stopped B_Con
+production I_Con
+for I_Con
+weeks E_Con
+at O
+a O
+German B_Ide
+battery I_Ide
+supplier E_Ide
+serving O
+vehicle O
+manufacturers O
+. O
+
+The O
+disruption B_Con
+spread I_Con
+to I_Con
+administrative O
+, O
+sales I_Con
+and I_Con
+financial I_Con
+operations E_Con
+. O
+
+The O
+reported O
+damage B_Con
+amounted I_Con
+to I_Con
+roughly I_Con
+40 I_Con
+million I_Con
+euros E_Con
+. O
+

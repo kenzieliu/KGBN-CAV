@@ -1,0 +1,1 @@
+Duke University researchers demonstrated in February 2024 that a vehicle radar could report objects that were absent from the road. Their MadRadar tests also concealed real objects from the sensor. These perception errors occurred without advance knowledge of the particular radar being tested.

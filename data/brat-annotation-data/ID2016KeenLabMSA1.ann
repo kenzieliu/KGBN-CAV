@@ -1,0 +1,33 @@
+T1	Con 0 21	Activation of sunroof
+T2	Com 23 38	truning signals
+T3	Com 43 58	seat adjustment
+T4	Con 60 77	Unlocking the car
+T5	Com 95 99	WLAN
+T6	AM 104 112	spoofing
+T7	AM 137 145	Spoofing
+T8	Con 158 189	control the different functions
+T9	Con 191 212	Activation of sunroof
+T10	Com 214 229	truning signals
+T11	Com 234 249	seat adjustment
+T12	Con 251 268	Unlocking the car
+T13	Con 270 302	Activation of  windscreen washer
+T14	Com 304 318	outside mirror
+T15	Com 320 325	trunk
+T16	Con 327 339	Deceleration
+T17	Com 372 376	WLAN
+T18	AM 381 389	spoofing
+T19	AM 414 422	Spoofing
+T20	Con 435 466	control the different functions
+T21	Con 468 501	Activation of  windscreen washer,
+T22	Com 502 516	outside mirror
+T23	Com 518 523	trunk
+T24	Con 525 537	Deceleration
+R1	lead_to Arg1:T6 Arg2:T1
+R2	lead_to Arg1:T6 Arg2:T4
+R3	lead_to Arg1:T7 Arg2:T8
+R4	lead_to Arg1:T7 Arg2:T9
+R5	lead_to Arg1:T7 Arg2:T12
+R6	lead_to Arg1:T18 Arg2:T13
+R7	lead_to Arg1:T19 Arg2:T20
+R8	lead_to Arg1:T19 Arg2:T21
+R9	lead_to Arg1:T19 Arg2:T24

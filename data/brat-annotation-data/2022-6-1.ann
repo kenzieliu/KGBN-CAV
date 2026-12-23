@@ -1,0 +1,12 @@
+T1	Con 67 77	steal cars
+T2	Com 139 151	NFC key card
+T3	Ide 292 297	Tesla
+T4	Com 533 541	NFC card
+T5	Com 601 605	keys
+T6	Vul 607 638	with no authentication required
+T7	Com 672 686	in-car display
+T8	Ide 843 848	Tesla
+T9	Com 867 875	NFC card
+R1	related_to Arg1:T4 Arg2:T3
+R2	hasVulnerability Arg1:T4 Arg2:T6
+R3	related_to Arg1:T9 Arg2:T8

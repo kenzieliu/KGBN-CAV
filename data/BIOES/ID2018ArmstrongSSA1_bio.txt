@@ -1,0 +1,23 @@
+Relay B_AM_suffer_1
+attack E_AM_suffer_1
+on O
+keyless B_Com_M_1
+entry I_Com_M_1
+system E_Com_M_1
+of O
+45 O
+Ford B_Veh_consists_of_1
+Fiestas E_Veh_consists_of_1
+. O
+
+Performing O
+Relay B_AM_lead_to_1
+Attack E_AM_lead_to_1
+. O
+
+Cars O
+have O
+been O
+stolen S_Con_lead_to_1
+. O
+

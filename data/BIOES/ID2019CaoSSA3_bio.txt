@@ -1,0 +1,31 @@
+Attacking O
+a O
+LiDAR S_Com_consists_of_1
+based O
+autonomous B_Com_consists_of_1
+driving I_Com_consists_of_1
+detection I_Com_consists_of_1
+system E_Com_consists_of_1
+by O
+using O
+adversarial O
+examples O
+. O
+
+Applying O
+white O
+box O
+LiDAR-Adv O
+algorithm O
+. O
+
+Adversarial O
+mesh O
+is O
+falsely B_Con
+classified I_Con
+as I_Con
+a I_Con
+pedestrian E_Con
+. O
+

@@ -1,0 +1,32 @@
+T1	AM 0 19	Reverse Engineering
+T2	Com 20 36	message protocol
+T3	Com 63 79	message protocol
+T4	Com 88 97	OMAP chip
+T5	Com 102 105	SPI
+T6	Con 107 123	Information Gain
+T7	Com 127 143	message protocol
+T8	AM 145 164	Reverse Engineering
+T9	Com 165 173	Firmware
+T10	AM 175 194	Reverse Engineering
+T11	Com 211 224	V850 firmware
+T12	Con 226 242	Information Gain
+T13	Com 246 268	Firmware Functionality
+T14	Con 270 282	Manipulating
+T15	Com 287 302	turning signals
+T16	Com 305 314	oor locks
+T17	Com 323 334	speedometer
+T18	AM 338 346	spoofing
+T19	Com 394 397	SPI
+T20	Com 401 424	V850 firmware functions
+T21	Con 426 449	Activation of actuators
+T22	Com 452 462	Door locks
+T23	Com 464 479	turning signals
+T24	Com 481 492	speedometer
+R1	suffer Arg1:T2 Arg2:T1
+R2	suffer Arg1:T9 Arg2:T8
+R3	lead_to Arg1:T10 Arg2:T12
+R4	suffer Arg1:T11 Arg2:T10
+R5	suffer Arg1:T15 Arg2:T18
+R6	suffer Arg1:T16 Arg2:T18
+R7	suffer Arg1:T17 Arg2:T18
+R8	lead_to Arg1:T18 Arg2:T14

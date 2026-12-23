@@ -1,0 +1,18 @@
+T1	Com 48 62	telematics ECU
+T2	AV 94 97	OBD
+T3	Con 99 131	Obtainment of Telematic Firmware
+T4	AM 133 152	Reverse Engineering
+T5	Com 153 161	Firmware
+T6	Con 163 179	Information Gain
+T7	Com 183 205	Firmware Functionality
+T8	Com 306 315	Bluetooth
+T9	Con 387 433	Authorized communication with telematic device
+T10	Con 503 518	buffer overflow
+T11	AV 523 532	Bluetooth
+T12	Con 534 549	Buffer overflow
+T13	Con 580 590	Trojan app
+R1	hasInterface Arg1:T1 Arg2:T2
+R2	lead_to Arg1:T4 Arg2:T6
+R3	consists_of Arg1:T5 Arg2:T1
+R4	suffer Arg1:T5 Arg2:T4
+R5	consists_of Arg1:T7 Arg2:T5

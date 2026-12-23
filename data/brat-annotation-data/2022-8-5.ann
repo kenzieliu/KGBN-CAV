@@ -1,0 +1,8 @@
+T1	Veh 85 100	Tesla Model 3's
+T2	Com 101 121	keyless entry system
+T3	Con 154 180	gain control over vehicles
+T4	Con 185 197	fully unlock
+T5	Con 199 204	start
+T6	Con 209 214	steal
+T7	Veh 215 222	Model 3
+R1	consists_of Arg1:T2 Arg2:T1

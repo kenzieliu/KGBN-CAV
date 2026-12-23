@@ -1,0 +1,13 @@
+T1	Com 0 28	Daimler Mercedes-Benz COMAND
+T2	Veh 46 72	Mercedes-Benz C-Class 2018
+T3	AM 97 122	denial of service attacks
+T4	Com 135 152	navigation system
+T5	Con 220 247	system to freeze and reboot
+T6	Con 360 369	boot loop
+T7	CoA 418 455	quickly overwrite the malicious route
+R1	consists_of Arg1:T1 Arg2:T2
+R2	lead_to Arg1:T3 Arg2:T5
+R3	lead_to Arg1:T3 Arg2:T6
+R4	consists_of Arg1:T4 Arg2:T1
+R5	suffer Arg1:T4 Arg2:T3
+R6	mitigates Arg1:T7 Arg2:T3

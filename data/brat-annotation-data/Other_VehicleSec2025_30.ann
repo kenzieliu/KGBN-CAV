@@ -1,0 +1,6 @@
+T1	Veh 43 66	parked electric vehicle
+T2	Con 73 92	lose battery charge
+T3	AM 101 123	unauthorized discharge
+T4	Con 252 321	lose stored energy and leave its driver with less range than expected
+R1	lead_to Arg1:T3 Arg2:T2
+R2	lead_to Arg1:T3 Arg2:T4

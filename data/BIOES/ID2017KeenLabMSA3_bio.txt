@@ -1,0 +1,90 @@
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+Bluetooth B_Com_suffer_1
+Stack E_Com_suffer_1
+. O
+
+Required O
+root O
+access O
+on O
+hu-intel. O
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+of O
+Bluetooth B_Com_suffer_1
+stack E_Com_suffer_1
+implementation O
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Bluetooth B_Com
+Stack E_Com
+Implementation O
+. O
+
+Fuzzing S_AM_suffer_1
+Bluetooth S_Com_suffer_1
+messages O
+. O
+
+Fuzzing S_AM_lead_to_1
+by O
+sending O
+malformed O
+packets O
+which O
+lead O
+to O
+memory B_Vul_hasVulnerability_1
+corruption E_Vul_hasVulnerability_1
+in O
+the O
+stack S_Com_hasVulnerability_1
+. O
+
+Head B_Con_lead_to_1
+unit I_Con_lead_to_1
+reboots E_Con_lead_to_1
+. O
+
+Reboot B_Con
+of I_Con
+Head I_Con
+Unit E_Con
+by O
+setting O
+it O
+in O
+pairing O
+mode O
+and O
+utilizing O
+the O
+stack B_Vul
+crash E_Vul
+( O
+without O
+PIN). O
+Setting O
+head B_Com
+unit E_Com
+in O
+pairing O
+mode O
+. O
+
+Utilizing O
+the O
+stack B_Vul
+crash E_Vul
+( O
+without O
+PIN). O
+Head B_Con
+unit I_Con
+reboots E_Con
+. O
+

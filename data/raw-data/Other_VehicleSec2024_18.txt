@@ -1,0 +1,1 @@
+Connected vehicles negotiating intersections and merges can make unsafe decisions when another participant provides misleading information. A study combined trust assessments with a controller that adjusts vehicle motion when a threat is detected. Tests in SUMO and CARLA included cases in which the detector incorrectly flagged a legitimate participant.

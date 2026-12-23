@@ -1,0 +1,9 @@
+T1	AM 0 12	Relay attack
+T2	Com 16 36	keyless entry system
+T3	AM 97 109	Relay Attack
+T4	Com 113 133	Keyless Entry System
+T5	Con 135 153	Vehicle was stolen
+R1	lead_to Arg1:T1 Arg2:T5
+R2	suffer Arg1:T2 Arg2:T1
+R3	lead_to Arg1:T3 Arg2:T5
+R4	suffer Arg1:T4 Arg2:T3

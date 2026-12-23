@@ -1,0 +1,8 @@
+T1	Con 0 32	Influencing the driving behavior
+T2	AM 90 98	Spoofing
+T3	Con 105 120	position offset
+T4	Com 128 140	GNSS signals
+T5	Con 150 170	drove of the streets
+R1	lead_to Arg1:T2 Arg2:T3
+R2	lead_to Arg1:T2 Arg2:T5
+R3	suffer Arg1:T4 Arg2:T2

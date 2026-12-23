@@ -1,0 +1,45 @@
+Researchers O
+reported O
+in O
+May O
+2024 O
+that O
+interference B_AM_M_m
+with I_AM_M_m
+the I_AM_M_m
+radio I_AM_M_m
+access I_AM_M_m
+network E_AM_M_m
+disrupted B_Con_lead_to_1
+telematics S_Com_M_m
+on O
+a O
+Chinese B_Ide_related_to_1
+manufacturer's O
+electric B_Veh_M_m
+vehicle E_Veh_M_m
+. O
+
+The O
+test O
+affected B_Con_lead_to_1
+GPS I_Con_lead_to_1
+functionality I_Con_lead_to_1
+and I_Con_lead_to_1
+vehicle I_Con_lead_to_1
+connectivity E_Con_lead_to_1
+. O
+
+The O
+associated O
+fleet B_Com
+management I_Com
+service E_Com
+also O
+lost B_Con_lead_to_1
+functionality E_Con_lead_to_1
+during O
+the O
+disruption O
+. O
+

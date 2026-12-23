@@ -1,0 +1,14 @@
+T1	Com 21 38	CAN communication
+T2	Com 77 80	ECU
+T3	Com 121 124	ECU
+T4	Com 168 171	CAN
+T5	AM 173 188	Spoofing Attack
+T6	Com 230 233	ECU
+T7	Com 241 248	CAN Bus
+T8	AM 250 258	Spoofing
+T9	Com 338 341	ECU
+T10	AM 360 368	spoofing
+T11	Con 370 398	Changing the displayed speed
+T12	Com 406 424	instrument cluster
+R1	suffer Arg1:T6 Arg2:T5
+R2	lead_to Arg1:T10 Arg2:T11

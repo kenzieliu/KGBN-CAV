@@ -1,0 +1,44 @@
+A O
+US B_Ide
+company I_Ide
+providing I_Ide
+automated I_Ide
+scheduling I_Ide
+and I_Ide
+communications I_Ide
+to I_Ide
+car I_Ide
+dealerships E_Ide
+suffered O
+a O
+cyberattack O
+in O
+September O
+2024 O
+. O
+
+Approximately B_Con
+240,000 I_Con
+records I_Con
+leaked E_Con
+. O
+
+The O
+material O
+linked B_Con
+consumer I_Con
+information I_Con
+and I_Con
+vehicle I_Con
+identification I_Con
+numbers I_Con
+with I_Con
+mileage O
+, O
+repair I_Con
+orders I_Con
+and I_Con
+service I_Con
+prices E_Con
+. O
+

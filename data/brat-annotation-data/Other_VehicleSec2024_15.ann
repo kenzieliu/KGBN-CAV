@@ -1,0 +1,10 @@
+T1	AM 25 47	spurious LiDAR returns
+T2	Com 57 77	scan-matching system
+T3	Con 81 151	accumulate errors in both its map and its estimate of vehicle position
+T4	Con 185 255	estimated position was five meters to the right of the actual location
+T5	Con 272 312	changed the path selected by the planner
+T6	Com 305 312	planner
+R1	suffer Arg1:T2 Arg2:T1
+R2	lead_to Arg1:T1 Arg2:T3
+R3	lead_to Arg1:T1 Arg2:T4
+R4	lead_to Arg1:T1 Arg2:T5

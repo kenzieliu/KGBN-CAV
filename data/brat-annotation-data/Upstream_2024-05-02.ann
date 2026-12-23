@@ -1,0 +1,16 @@
+T1	AM 38 80	interference with the radio access network
+T2	AV 60 80	radio access network
+T3	Con 81 101	disrupted telematics
+T4	Com 91 101	telematics
+T5	Ide 107 127	Chinese manufacturer
+T6	Veh 130 146	electric vehicle
+T7	Con 157 208	affected GPS functionality and vehicle connectivity
+T8	Com 225 249	fleet management service
+T9	Con 255 273	lost functionality
+R1	based_on Arg1:T1 Arg2:T2
+R2	lead_to Arg1:T1 Arg2:T3
+R3	suffer Arg1:T4 Arg2:T1
+R4	consists_of Arg1:T4 Arg2:T6
+R5	related_to Arg1:T6 Arg2:T5
+R6	lead_to Arg1:T1 Arg2:T7
+R7	lead_to Arg1:T1 Arg2:T9

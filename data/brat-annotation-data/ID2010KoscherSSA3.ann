@@ -1,0 +1,4 @@
+T1	Con 0 15	Engine shutdown
+T2	Com 119 122	CAN
+T3	AV 180 183	OBD
+T4	Con 185 200	Engine shutdown

@@ -1,0 +1,5 @@
+T1	Ide 0 7	Renault
+T2	Ide 12 18	Nissan
+T3	AM 41 51	ransomware
+T4	Con 82 104	production was stopped
+R1	lead_to Arg1:T3 Arg2:T4

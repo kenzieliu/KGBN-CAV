@@ -1,0 +1,1 @@
+A concealed GPS tracker can report a vehicle's movements over a cellular network without the driver's knowledge. Researchers analyzed LTE uplink activity to distinguish hidden trackers from other equipment. In their evaluation, commercially available hardware detected the tracking devices reliably within three feet.

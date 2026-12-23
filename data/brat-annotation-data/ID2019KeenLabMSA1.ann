@@ -1,0 +1,24 @@
+T1	Veh 40 55	Tesla's Model X
+T2	Veh 60 67	Model S
+T3	Com 68 81	Wi-Fi modules
+T4	AM 97 112	buffer overflow
+T5	Com 153 159	kernel
+T6	Com 163 167	chip
+T7	Com 194 202	firmware
+T8	Com 234 242	Firmware
+T9	Com 254 274	interrupt controller
+T10	Con 339 352	Heap overflow
+T11	Con 357 372	DoS of firmware
+T12	Com 397 407	DMA buffer
+T13	Con 432 446	Code execution
+T14	Com 450 460	wi-fi chip
+T15	Com 544 561	Linux host system
+T16	Con 563 577	Stack overflow
+T17	Con 579 599	shell code execution
+T18	Con 603 606	DoS
+T19	Com 610 627	Linux host system
+T20	Con 699 719	Remote telnet access
+R1	consists_of Arg1:T3 Arg2:T1
+R2	consists_of Arg1:T3 Arg2:T2
+R3	suffer Arg1:T3 Arg2:T4
+R4	consists_of Arg1:T7 Arg2:T3

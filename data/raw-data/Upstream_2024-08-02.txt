@@ -1,0 +1,1 @@
+An open-source platform that manages charging stations over OCPP was found vulnerable to cross-site scripting in August 2024. The flaw, CVE-2024-21550, allowed untrusted content from charging communications to reach the web interface, putting operators' browser sessions at risk.

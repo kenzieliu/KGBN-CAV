@@ -1,0 +1,1 @@
+Approximately 116,000 records from charging point operators surfaced in November 2024. An initial claim attributed the data to a single American EV manufacturer's network. Subsequent analysis linked the exposed records to charging infrastructure operated by several companies in different countries.

@@ -1,0 +1,8 @@
+T1	Com 0 34	Advanced driver-assistance systems
+T2	Com 150 155	ADASs
+T3	Com 160 187	autopilot preception system
+T4	Veh 290 303	Tesla Model X
+T5	Con 316 361	brake suddenly or deviate to a different lane
+R1	consists_of Arg1:T1 Arg2:T4
+R2	consists_of Arg1:T2 Arg2:T4
+R3	consists_of Arg1:T3 Arg2:T4

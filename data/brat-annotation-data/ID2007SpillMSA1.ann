@@ -1,0 +1,16 @@
+T1	Com 11 28	Bluetooth traffic
+T2	AM 30 43	Eavesdropping
+T3	Com 63 76	Bluetooth MAC
+T4	Com 89 92	MAC
+T5	Con 94 111	Obtaining the MAC
+T6	Com 131 144	Bluetooth MAC
+T7	AM 146 165	Reverse Engineering
+T8	Com 166 175	Bluetooth
+T9	Com 176 190	Hopping Scheme
+T10	Com 208 223	Hopping pattern
+T11	Con 308 336	whitented packet can be read
+R1	suffer Arg1:T3 Arg2:T2
+R2	lead_to Arg1:T7 Arg2:T11
+R3	suffer Arg1:T9 Arg2:T7
+R4	consists_of Arg1:T9 Arg2:T8
+R5	consists_of Arg1:T10 Arg2:T8

@@ -1,0 +1,21 @@
+T1	Com 0 8	Firmware
+T2	Com 29 37	firmware
+T3	Com 47 50	ECU
+T4	Con 52 74	Obtainment of Firmware
+T5	AM 76 95	Reverse Engineering
+T6	Com 96 104	Firmware
+T7	AM 106 125	Reverse Engineering
+T8	Com 133 141	firmware
+T9	Con 143 159	Information Gain
+T10	Com 163 185	Firmware Functionality
+T11	Com 187 195	Firmware
+T12	Com 210 218	Firmware
+T13	Com 310 313	ECU
+T14	Com 331 339	IOC chip
+T15	Com 396 404	firmware
+T16	Com 499 502	ECU
+R1	consists_of Arg1:T2 Arg2:T3
+R2	suffer Arg1:T6 Arg2:T5
+R3	lead_to Arg1:T7 Arg2:T9
+R4	suffer Arg1:T8 Arg2:T7
+R5	consists_of Arg1:T15 Arg2:T14

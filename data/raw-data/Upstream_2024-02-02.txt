@@ -1,0 +1,1 @@
+In February 2024, a group claimed access to the administration panel of a Lithuanian EV charging service. After the operator declined a ransom demand, data on more than 20,000 customers leaked, including RFID identifiers. Some drivers lost access to the app and could no longer start charging sessions.

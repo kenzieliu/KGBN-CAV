@@ -1,0 +1,13 @@
+T1	Ide 0 4	Ford
+T2	Veh 9 22	Fiat vehicles
+T3	Veh 163 174	Ford Fiesta
+T4	Veh 179 184	Focus
+T5	Con 205 211	stolen
+T6	Con 353 359	stolen
+T7	Com 420 429	OBD ports
+T8	Veh 728 736	Fiat 500
+T9	Veh 748 765	Ford Transit vans
+R1	related_to Arg1:T7 Arg2:T1
+R2	consists_of Arg1:T7 Arg2:T2
+R3	consists_of Arg1:T7 Arg2:T3
+R4	consists_of Arg1:T7 Arg2:T4

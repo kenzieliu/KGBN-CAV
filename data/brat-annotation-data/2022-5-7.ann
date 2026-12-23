@@ -1,0 +1,11 @@
+T1	Con 56 66	car thefts
+T2	AM 116 128	relay attack
+T3	Com 180 193	keyless entry
+T4	Com 198 206	ignition
+T5	Con 423 429	unlock
+T6	Con 434 447	start the car
+T7	Com 554 561	key fob
+T8	Con 630 648	steal the contents
+R1	lead_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T3 Arg2:T2
+R3	suffer Arg1:T4 Arg2:T2

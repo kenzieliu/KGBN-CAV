@@ -1,0 +1,6 @@
+T1	Con 0 40	Extraction of secret keys and plaintexts
+T2	Com 66 79	Hitag2 cipher
+T3	Con 82 94	engine start
+T4	Vul 150 185	absence of a pseudorandom generator
+T5	Con 285 308	secret keys can be read
+T6	Vul 314 332	not read protected

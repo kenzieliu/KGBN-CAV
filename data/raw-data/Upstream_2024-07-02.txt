@@ -1,0 +1,1 @@
+A July 2024 report described a memory read beyond the end of a buffer in chipsets used by automotive telematics and infotainment units. The flaw, CVE-2024-21462, could temporarily interrupt service on an affected unit.

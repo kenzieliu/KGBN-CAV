@@ -1,0 +1,4 @@
+T1	Com 64 73	dashboard
+T2	Ide 85 93	Mercedes
+T3	AV 167 174	CAN BUS
+R1	related_to Arg1:T1 Arg2:T2

@@ -1,0 +1,30 @@
+T1	Com 50 70	Bluetooth Low Energy
+T2	Com 73 76	BLE
+T3	Ide 101 106	Tesla
+T4	Con 133 160	remotely unlocking vehicles
+T5	Ide 162 167	Tesla
+T6	AM 222 234	relay attack
+T7	Com 238 258	Bluetooth Low Energy
+T8	Com 261 264	BLE
+T9	Com 359 383	proximity authentication
+T10	Com 584 587	BLE
+T11	Ide 670 675	Tesla
+T12	Ide 746 751	Tesla
+T13	Con 778 784	unlock
+T14	Con 786 791	start
+T15	Con 797 808	drive a car
+T16	Com 833 846	keyless entry
+T17	Veh 923 937	Tesla Models 3
+T18	Veh 942 943	Y
+R1	related_to Arg1:T1 Arg2:T3
+R2	consists_of Arg1:T1 Arg2:T17
+R3	consists_of Arg1:T1 Arg2:T18
+R4	related_to Arg1:T2 Arg2:T3
+R5	lead_to Arg1:T6 Arg2:T4
+R6	lead_to Arg1:T6 Arg2:T13
+R7	lead_to Arg1:T6 Arg2:T14
+R8	lead_to Arg1:T6 Arg2:T15
+R9	suffer Arg1:T7 Arg2:T6
+R10	suffer Arg1:T8 Arg2:T6
+R11	consists_of Arg1:T10 Arg2:T17
+R12	consists_of Arg1:T10 Arg2:T18

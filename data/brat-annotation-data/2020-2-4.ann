@@ -1,0 +1,12 @@
+T1	Ide 0 7	Tracker
+T2	AM 84 94	ransomware
+T3	Con 96 122	disrupting customer access
+T4	AM 166 176	ransomware
+T5	Con 253 271	service disruption
+T6	Com 310 326	telematic server
+T7	Con 457 487	sensitive data was compromised
+R1	lead_to Arg1:T2 Arg2:T3
+R2	lead_to Arg1:T2 Arg2:T5
+R3	lead_to Arg1:T2 Arg2:T7
+R4	lead_to Arg1:T4 Arg2:T5
+R5	lead_to Arg1:T4 Arg2:T7

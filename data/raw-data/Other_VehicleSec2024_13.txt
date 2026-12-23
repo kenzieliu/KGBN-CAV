@@ -1,0 +1,1 @@
+Manipulated lane guidance can steer a vehicle away from its intended route while automated lane centering is active. LaneGuard checks the road geometry seen by the vehicle against a map of the planned route. Across 80 attack scenarios and 11,558 benign cases, it detected 89 percent of attacks and raised false alarms in 12 percent of benign cases.

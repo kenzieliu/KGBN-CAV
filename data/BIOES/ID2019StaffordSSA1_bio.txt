@@ -1,0 +1,31 @@
+Controlling B_Con_lead_to_1
+several I_Con_lead_to_1
+vehicle I_Con_lead_to_1
+functions E_Con_lead_to_1
+of O
+a O
+Chevrolet B_Veh_consists_of_1
+Volt E_Veh_consists_of_1
+using O
+a O
+custom O
+Raspberry O
+Pi O
+and O
+a O
+modem O
+. O
+
+Spoofing S_AM_M_m
+CAN B_Com_M_m
+Bus E_Com_M_m
+signals O
+. O
+
+Control B_Con_lead_to_1
+of I_Con_lead_to_1
+different I_Con_lead_to_1
+vehicle I_Con_lead_to_1
+functions E_Con_lead_to_1
+. O
+

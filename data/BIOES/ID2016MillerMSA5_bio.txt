@@ -1,0 +1,61 @@
+Preventing B_Con_lead_to_1
+vehicle I_Con_lead_to_1
+from I_Con_lead_to_1
+moving E_Con_lead_to_1
+by O
+spoofing S_AM_M_m
+CAN S_AV_based_on_1
+message O
+of O
+the O
+electronic B_Com_suffer_1
+parking I_Com_suffer_1
+brake E_Com_suffer_1
+while O
+vehicle O
+stands O
+still O
+. O
+
+Spoofing S_AM_M_m
+message O
+for O
+activating B_Con_lead_to_1
+the I_Con_lead_to_1
+parking I_Con_lead_to_1
+brake E_Con_lead_to_1
+. O
+
+Parking B_Com_suffer_1
+brake E_Com_suffer_1
+prevents B_Con_lead_to_1
+vehicle I_Con_lead_to_1
+from I_Con_lead_to_1
+moving E_Con_lead_to_1
+. O
+
+Sending O
+malicious O
+CAN O
+messages O
+to O
+activate B_Con
+bootrom I_Con
+mode E_Con
+. O
+
+Setting O
+EBP S_Com
+into O
+Bootrom O
+Mode O
+. O
+
+Parking B_Com
+brake E_Com
+prevents B_Con
+vehicle I_Con
+from I_Con
+moving E_Con
+. O
+

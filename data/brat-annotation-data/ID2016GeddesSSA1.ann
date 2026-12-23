@@ -1,0 +1,6 @@
+T1	Com 50 63	steal objects
+T2	AM 83 97	Signal jamming
+T3	Com 123 131	key fobs
+T4	Con 200 206	stolen
+R1	lead_to Arg1:T2 Arg2:T4
+R2	suffer Arg1:T3 Arg2:T2

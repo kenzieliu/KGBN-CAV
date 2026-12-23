@@ -1,0 +1,49 @@
+Steering B_Con_lead_to_1
+intervention E_Con_lead_to_1
+by O
+spoofing S_AM_M_m
+of O
+a O
+valid O
+CAN S_Com_suffer_1
+message O
+of O
+the O
+parking B_Com_suffer_1
+assistance I_Com_suffer_1
+system E_Com_suffer_1
+. O
+
+Access O
+to O
+CAN S_Com
+via O
+OBD S_AV_based_on_1
+. O
+
+Continuously O
+sending O
+CAN O
+messages O
+with O
+small O
+changes O
+to O
+the O
+values O
+of O
+the O
+steering O
+position O
+. O
+
+Collision S_Con_lead_to_1
+with O
+already O
+parking O
+vehicle O
+during O
+automatic O
+parking O
+. O
+

@@ -1,0 +1,1 @@
+Researchers identified 25 vulnerabilities in a cordless nutrunner used on automotive assembly lines. In a January 2024 laboratory demonstration, they disabled the tool and made its screen display a ransom demand. Loss of access to these tools could interrupt safety-critical fastening work.

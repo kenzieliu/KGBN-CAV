@@ -1,0 +1,6 @@
+T1	Com 24 44	USB Ethernet adapter
+T2	Vul 52 69	built-in backdoor
+T3	Com 88 100	NTSA network
+T4	Com 105 114	databases
+T5	Con 244 278	illegally register stolen vehicles
+R1	hasVulnerability Arg1:T1 Arg2:T2

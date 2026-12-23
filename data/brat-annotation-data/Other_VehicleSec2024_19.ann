@@ -1,0 +1,12 @@
+T1	AM 147 153	replay
+T2	AM 155 163	spoofing
+T3	AM 165 172	fuzzing
+T4	AM 177 194	denial of service
+T5	AV 208 211	CAN
+T6	AM 264 274	masquerade
+T7	AM 279 289	suspension
+T8	CoA 336 355	intrusion detectors
+R1	based_on Arg1:T1 Arg2:T5
+R2	based_on Arg1:T2 Arg2:T5
+R3	based_on Arg1:T3 Arg2:T5
+R4	based_on Arg1:T4 Arg2:T5

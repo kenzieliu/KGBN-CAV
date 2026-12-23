@@ -1,0 +1,1 @@
+A stolen vehicle may continue to accept a driver's controls even when the person behind the wheel has changed. AutoWatch models patterns of driving behavior as graphs to help identify the driver and flag unsafe maneuvers. In comparative tests, driver identification accuracy improved by up to 22 percent over the baseline methods.

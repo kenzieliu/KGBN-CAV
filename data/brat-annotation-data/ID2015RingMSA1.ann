@@ -1,0 +1,17 @@
+T1	Com 11 14	CAN
+T2	Com 39 55	CAN data traffic
+T3	AM 85 104	Reverse Engineering
+T4	Com 105 125	Diagnostic Functions
+T5	Con 127 143	Information Gain
+T6	Com 147 167	Diagnostic Functions
+T7	Com 172 181	Protocols
+T8	Con 183 219	Deactivating single engine cylinders
+T9	AM 223 231	spoofing
+T10	AM 257 265	Spoofing
+T11	Con 296 314	activate actuators
+T12	Con 316 331	Engine shutdown
+R1	lead_to Arg1:T3 Arg2:T5
+R2	suffer Arg1:T4 Arg2:T3
+R3	lead_to Arg1:T9 Arg2:T8
+R4	lead_to Arg1:T10 Arg2:T11
+R5	lead_to Arg1:T10 Arg2:T12

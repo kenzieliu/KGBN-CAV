@@ -1,0 +1,1 @@
+In a simulation study called Shadow Hack, changes to the pattern of missing returns in a LiDAR point cloud misled an autonomous vehicle's object detector. The researchers assessed when these artificial shadows caused detection errors. Such errors could prompt unnecessary braking or an avoidant steering maneuver.

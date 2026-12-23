@@ -1,0 +1,7 @@
+T1	Con 104 110	thefts
+T2	Com 255 258	key
+T3	Com 315 329	remote key fob
+T4	AM 353 365	relay attack
+R1	suffer Arg1:T2 Arg2:T4
+R2	suffer Arg1:T3 Arg2:T4
+R3	lead_to Arg1:T4 Arg2:T1

@@ -1,0 +1,14 @@
+T1	AM 0 20	Eavesdropping attack
+T2	Com 28 45	TPM communication
+T3	Com 122 134	data traffic
+T4	Com 147 154	Host PC
+T5	Com 163 166	TPM
+T6	Com 212 214	PC
+T7	Com 223 226	TPM
+T8	AM 228 241	Eavesdropping
+T9	Com 249 261	data traffic
+T10	AM 263 276	Eavesdropping
+T11	Com 311 328	platforms LPC bus
+R1	suffer Arg1:T2 Arg2:T1
+R2	suffer Arg1:T9 Arg2:T8
+R3	suffer Arg1:T11 Arg2:T10

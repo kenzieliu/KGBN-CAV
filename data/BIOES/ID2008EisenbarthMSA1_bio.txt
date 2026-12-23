@@ -1,0 +1,137 @@
+Analysis O
+of O
+Cipher O
+. O
+
+Analysis O
+of O
+the O
+Cipher O
+to O
+find O
+information O
+leakage O
+points O
+. O
+
+Identified O
+Leakage O
+Points O
+. O
+
+Energy O
+measurment O
+ECU S_Com
+. O
+
+Energy O
+measurement O
+on O
+the O
+ECU S_Com
+. O
+
+Measured O
+Power O
+Traces O
+. O
+
+Reading B_Con_lead_to_1
+Secret I_Con_lead_to_1
+Key E_Con_lead_to_1
+by O
+Hardware B_AM_M_m
+Attack E_AM_M_m
+on O
+the O
+code B_Com_suffer_1
+hopping I_Com_suffer_1
+encoder E_Com_suffer_1
+. O
+
+Hardware B_AM_suffer_1
+Attack E_AM_suffer_1
+on O
+the O
+code B_Com_suffer_1
+hopping I_Com_suffer_1
+encoder E_Com_suffer_1
+. O
+
+Hardware B_AM_M_m
+attack: O
+Reading B_Con_lead_to_1
+the I_Con_lead_to_1
+Secret I_Con_lead_to_1
+Key E_Con_lead_to_1
+from O
+DIP B_Com_suffer_1
+package I_Com_suffer_1
+Ics E_Com_suffer_1
+with O
+only O
+6 O
+Power O
+Traces O
+. O
+
+Secret O
+Key I_Con_lead_to_1
+Derivation E_Con_lead_to_1
+by O
+Software B_AM_M_m
+Attack E_AM_M_m
+on O
+the O
+code B_Com_suffer_1
+hopping I_Com_suffer_1
+decoder E_Com_suffer_1
+. O
+
+Software B_AM_suffer_1
+Attack E_AM_suffer_1
+on O
+the O
+code B_Com_suffer_1
+hopping I_Com_suffer_1
+decoder E_Com_suffer_1
+which O
+is O
+implemented O
+in O
+the O
+receiver O
+. O
+
+Software B_AM_suffer_1
+attack: O
+Key B_Com_suffer_1
+derivation I_Com_suffer_1
+algorithm E_Com_suffer_1
+could O
+be O
+identified O
+. O
+
+Denial B_AM_suffer_1
+of I_AM_suffer_1
+Service E_AM_suffer_1
+on O
+KeeLoq S_Com_suffer_1
+. O
+
+Denial B_AM_suffer_1
+of I_AM_suffer_1
+Service E_AM_suffer_1
+of O
+the O
+Keeloq B_Com_suffer_1
+RKE E_Com_suffer_1
+. O
+
+Denial B_AM
+of I_AM
+service E_AM
+possible O
+. O
+

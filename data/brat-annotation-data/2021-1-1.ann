@@ -1,0 +1,10 @@
+T1	Ide 0 6	Nissan
+T2	Com 38 49	mobile apps
+T3	Con 73 79	leaked
+T4	Vul 116 132	misconfiguration
+T5	Com 147 168	company’s Git servers
+T6	Ide 275 281	Nissan
+T7	Ide 363 369	Nissan
+T8	Com 370 392	ASIST diagnostics tool
+R1	related_to Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T5 Arg2:T4

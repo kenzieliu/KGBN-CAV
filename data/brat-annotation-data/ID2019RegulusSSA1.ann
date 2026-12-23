@@ -1,0 +1,12 @@
+T1	AM 0 8	Spoofing
+T2	Com 9 17	GPS data
+T3	Veh 21 34	Tesla Model 3
+T4	Veh 39 52	Tesla Model S
+T5	Con 56 86	influence the driving behavior
+T6	Com 110 113	GPS
+T7	Con 133 152	Vehicle was braking
+T8	Con 157 174	took another road
+R1	lead_to Arg1:T1 Arg2:T5
+R2	suffer Arg1:T2 Arg2:T1
+R3	consists_of Arg1:T2 Arg2:T3
+R4	consists_of Arg1:T2 Arg2:T4

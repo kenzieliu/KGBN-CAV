@@ -1,0 +1,1 @@
+Unusual sequences of CAN identifiers can reveal changes to vehicle traffic that are difficult to spot in isolated frames. HistCAN combines recent messages with longer traffic histories to identify these changes. The researchers reported an F1 score of 0.9954 for their self-supervised detector in real-time testing.

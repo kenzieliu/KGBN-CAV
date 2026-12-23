@@ -1,0 +1,16 @@
+T1	Vul 23 37	CVE-2024-39081
+T2	Com 43 84	Bluetooth tire pressure monitoring system
+T3	AV 43 52	Bluetooth
+T4	AM 102 166	Interference with messages between the sensor system and its app
+T5	Com 163 166	app
+T6	Con 173 198	change displayed readings
+T7	Con 203 225	trigger false warnings
+T8	Con 227 281	leaving drivers uncertain about actual tire conditions
+R1	hasVulnerability Arg1:T2 Arg2:T1
+R2	hasInterface Arg1:T2 Arg2:T3
+R3	suffer Arg1:T2 Arg2:T4
+R4	lead_to Arg1:T1 Arg2:T4
+R5	based_on Arg1:T4 Arg2:T3
+R6	lead_to Arg1:T4 Arg2:T6
+R7	lead_to Arg1:T4 Arg2:T7
+R8	lead_to Arg1:T4 Arg2:T8

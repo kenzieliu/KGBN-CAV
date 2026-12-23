@@ -1,0 +1,6 @@
+T1	Com 2 17	third-party app
+T2	Vul 99 129	stored passwords in plain text
+T3	Vul 168 208	inadequate checks on account credentials
+T4	Con 225 297	put the vehicle usage information associated with those accounts at risk
+R1	hasVulnerability Arg1:T1 Arg2:T2
+R2	hasVulnerability Arg1:T1 Arg2:T3

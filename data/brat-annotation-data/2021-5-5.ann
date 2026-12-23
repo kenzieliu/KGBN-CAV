@@ -1,0 +1,10 @@
+T1	Vul 18 32	CVE-2021-29507
+T2	Com 49 78	diagnostic log and trace tool
+T3	Ide 82 97	GENIVI Alliance
+T4	Com 181 198	operating systems
+T5	Com 203 213	middleware
+T6	AM 328 345	denial of service
+T7	AM 348 351	DoS
+T8	AM 563 573	DoS attack
+R1	hasVulnerability Arg1:T2 Arg2:T1
+R2	related_to Arg1:T2 Arg2:T3

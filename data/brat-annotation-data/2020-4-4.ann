@@ -1,0 +1,5 @@
+T1	Ide 0 12	Aebi Schmidt
+T2	Com 32 39	systems
+T3	Com 103 118	Windows systems
+T4	Con 217 248	switch off the affected systems
+R1	related_to Arg1:T2 Arg2:T1

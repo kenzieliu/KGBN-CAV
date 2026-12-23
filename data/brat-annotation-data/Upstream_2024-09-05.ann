@@ -1,0 +1,6 @@
+T1	Ide 50 68	car rental company
+T2	Com 71 101	accident reporting application
+T3	Vul 102 174	failed to check whether the requester had permission to view each report
+T4	Con 181 284	exposed the personal details of customers involved in accidents to people outside the intended audience
+R1	related_to Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T2 Arg2:T3

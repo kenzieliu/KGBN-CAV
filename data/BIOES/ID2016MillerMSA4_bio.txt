@@ -1,0 +1,64 @@
+Sending O
+malicious O
+CAN O
+messages O
+to O
+activate B_Con
+bootrom I_Con
+mode E_Con
+. O
+
+Setting O
+EBP S_Com
+into O
+Bootrom O
+Mode O
+. O
+
+Sending O
+malicious O
+CAN O
+messages O
+to O
+activate B_Con
+bootrom I_Con
+mode E_Con
+. O
+
+Deceleration S_Con_lead_to_1
+of O
+the O
+vehicle O
+by O
+spoofing S_AM_M_m
+CAN S_AV_based_on_1
+message O
+that O
+contains O
+the O
+signal O
+of O
+the O
+electronic B_Com_suffer_1
+parking I_Com_suffer_1
+brake E_Com_suffer_1
+. O
+
+Spoofing S_AM_M_m
+regular O
+EBP S_Com_suffer_1
+message O
+for O
+applying O
+the O
+parking B_Com_suffer_1
+brake E_Com_suffer_1
+. O
+
+Strong B_Con_lead_to_1
+braking E_Con_lead_to_1
+of O
+the O
+vehicle O
+. O
+

@@ -1,0 +1,106 @@
+Security O
+investigation O
+of O
+three O
+vehicle O
+tracking B_Com
+app I_Com
+APIs E_Com
+uncovered O
+several O
+vulnerabilities O
+. O
+
+Thus O
+, O
+vehicles O
+can O
+be O
+tracked S_Con
+and O
+immobilized S_Con
+by O
+an O
+attacker O
+. O
+
+Adding O
+malicious O
+device O
+. O
+
+All O
+listed O
+devices B_Con
+can I_Con
+be I_Con
+deleted E_Con
+. O
+
+Logins O
+and O
+phone O
+numbers O
+of O
+all O
+users O
+available O
+. O
+
+Password O
+for O
+mobile O
+app O
+is O
+available O
+. O
+
+This O
+results O
+in O
+access B_Con
+to I_Con
+the I_Con
+mobiel I_Con
+apps E_Con
+of O
+all O
+cars O
+. O
+
+Tracking O
+the O
+location O
+of O
+the O
+device O
+( O
+vehicle). O
+Real-Time B_Con
+tracking E_Con
+of O
+vehicle O
+. O
+
+Deleting O
+theft O
+alert O
+subscription O
+( O
+geofence O
+) O
+from O
+app O
+. O
+
+Vehicle O
+can O
+be O
+stolen S_Con
+without O
+any O
+alert O
+to O
+police O
+. O
+

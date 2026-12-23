@@ -1,0 +1,9 @@
+T1	Veh 70 95	Mercedes-Benz E-Class car
+T2	Con 114 137	open its doors remotely
+T3	Con 142 158	start the engine
+T4	Com 246 273	vehicle's embedded SIM card
+T5	Com 297 313	cellular network
+T6	Com 342 366	Mercedes backend servers
+T7	Com 402 414	Mercedes App
+R1	consists_of Arg1:T4 Arg2:T1
+R2	consists_of Arg1:T5 Arg2:T1

@@ -1,0 +1,55 @@
+T1	Com 0 8	Firmware
+T2	Com 29 43	navigation ECU
+T3	Com 44 52	firmware
+T4	Com 71 73	CD
+T5	Com 77 86	ISO image
+T6	AM 92 111	Reverse Engineering
+T7	Com 119 127	firmware
+T8	Con 129 145	Information Gain
+T9	Com 149 157	Firmware
+T10	Com 173 181	Firmware
+T11	Com 196 204	Firmware
+T12	Com 230 242	CRC adaption
+T13	Com 277 280	ECU
+T14	Com 282 290	Firmware
+T15	Com 298 308	navigation
+T16	Con 325 332	changed
+T17	Com 367 377	navigation
+T18	Com 392 408	infotainment CAN
+T19	Con 410 423	manipulations
+T20	AV 432 435	CAN
+T21	AM 483 502	reverse engineering
+T22	Com 536 548	CRC checksum
+T23	Com 557 570	ECUs firmware
+T24	Com 580 594	navigation ECU
+T25	Com 595 603	firmware
+T26	Com 622 624	CD
+T27	Com 628 637	ISO image
+T28	AM 643 662	Reverse Engineering
+T29	Com 670 678	firmware
+T30	Com 680 688	Firmware
+T31	Com 714 726	CRC adaption
+T32	Com 761 764	ECU
+T33	Com 766 774	Firmware
+T34	Com 782 792	navigation
+T35	Con 809 816	changed
+T36	Com 852 862	navigation
+T37	Com 877 893	infotainment CAN
+T38	Con 895 908	manipulations
+T39	AV 917 920	CAN
+R1	consists_of Arg1:T3 Arg2:T2
+R2	suffer Arg1:T3 Arg2:T6
+R3	consists_of Arg1:T4 Arg2:T2
+R4	suffer Arg1:T4 Arg2:T6
+R5	consists_of Arg1:T5 Arg2:T2
+R6	suffer Arg1:T5 Arg2:T6
+R7	lead_to Arg1:T6 Arg2:T8
+R8	consists_of Arg1:T14 Arg2:T15
+R9	suffer Arg1:T23 Arg2:T21
+R10	consists_of Arg1:T25 Arg2:T24
+R11	suffer Arg1:T25 Arg2:T28
+R12	consists_of Arg1:T26 Arg2:T24
+R13	suffer Arg1:T26 Arg2:T28
+R14	consists_of Arg1:T27 Arg2:T24
+R15	suffer Arg1:T27 Arg2:T28
+R16	consists_of Arg1:T33 Arg2:T34

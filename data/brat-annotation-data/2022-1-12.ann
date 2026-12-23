@@ -1,0 +1,13 @@
+T1	Com 50 57	CarPlay
+T2	Veh 73 86	Tesla Model 3
+T3	Ide 113 118	Tesla
+T4	Com 135 142	CarPlay
+T5	Com 162 170	software
+T6	Com 179 198	infotainment system
+T7	Com 223 230	CarPlay
+T8	Com 290 309	in-car Raspberry Pi
+T9	Com 336 346	Android OS
+T10	Com 385 399	Raspberry Pi’s
+R1	consists_of Arg1:T5 Arg2:T6
+R2	consists_of Arg1:T6 Arg2:T2
+R3	related_to Arg1:T6 Arg2:T3

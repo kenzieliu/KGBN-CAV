@@ -1,0 +1,47 @@
+Blinding S_Con
+camera S_Com
+and O
+lidar S_Com
+by O
+laser O
+attack O
+. O
+
+Shuttering S_Con
+of O
+the O
+camera S_Com
+by O
+laser O
+irradiation O
+( O
+constant O
+beam O
+of O
+light). O
+Shuttering S_Con
+the O
+camera S_Com
+with O
+laser O
+works O
+largely O
+as O
+front/rear/side O
+attack O
+. O
+
+Camera O
+could O
+not O
+be O
+completely O
+dazzled O
+, O
+but O
+sufficient O
+to O
+influence B_Con
+function E_Con
+. O
+

@@ -1,0 +1,11 @@
+T1	Vul 0 29	Bluetooth stack vulnerability
+T2	Ide 33 36	BMW
+T3	Com 37 53	Infotainment ECU
+T4	Con 63 68	crash
+T5	Com 72 94	CD/Multimedia software
+T6	Con 96 120	Crashing Bluetooth stack
+T7	Com 165 185	CD/Multimedia system
+T8	Con 186 193	crashed
+R1	hasVulnerability Arg1:T3 Arg2:T1
+R2	related_to Arg1:T3 Arg2:T2
+R3	consists_of Arg1:T5 Arg2:T3

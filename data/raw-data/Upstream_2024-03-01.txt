@@ -1,0 +1,1 @@
+In March 2024, teams at UC Irvine and Keio University reported 15 weaknesses across nine commercial LiDAR systems. During testing, false detections appeared as pedestrians or vehicles in the perceived scene. Some sensors also failed to report vehicles that were physically present.

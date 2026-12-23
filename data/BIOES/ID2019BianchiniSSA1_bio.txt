@@ -1,0 +1,28 @@
+A O
+keyless B_Com_suffer_1
+entry E_Com_suffer_1
+car O
+was O
+immobilised B_Con_lead_to_1
+remotely E_Con_lead_to_1
+in O
+a O
+car O
+park O
+in O
+Australia O
+. O
+
+Police O
+assumes O
+jamming S_AM_M_m
+of O
+car B_Com_suffer_1
+keys E_Com_suffer_1
+. O
+
+Car B_Con_lead_to_1
+was I_Con_lead_to_1
+immobilised E_Con_lead_to_1
+. O
+

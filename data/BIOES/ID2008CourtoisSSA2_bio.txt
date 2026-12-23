@@ -1,0 +1,34 @@
+Cryptoanalysis O
+of O
+KeeLoq B_Com
+Cipher E_Com
+. O
+
+Slide O
+Algebraic O
+Attack O
+where O
+the O
+remaining O
+bits O
+are O
+determined O
+later O
+. O
+
+Second O
+Slide O
+Algebraic O
+Attack O
+can O
+break O
+KeeLoq S_Com
+within O
+2^64 O
+CPU-Clocks O
+with O
+2^16 O
+known O
+plaintexts O
+. O
+

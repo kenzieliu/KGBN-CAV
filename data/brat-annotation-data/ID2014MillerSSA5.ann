@@ -1,0 +1,16 @@
+T1	AM 0 8	Spoofing
+T2	Com 9 12	CAN
+T3	Com 25 42	internal networks
+T4	AM 46 54	spoofing
+T5	AV 68 82	RDS connection
+T6	AM 84 92	Spoofing
+T7	Com 105 108	CAN
+T8	Con 118 144	Wireless access of vehicle
+T9	Com 157 161	ECUs
+T10	Com 185 195	bus system
+T11	Com 220 223	CAN
+R1	suffer Arg1:T2 Arg2:T1
+R2	suffer Arg1:T3 Arg2:T1
+R3	based_on Arg1:T4 Arg2:T5
+R4	lead_to Arg1:T6 Arg2:T8
+R5	suffer Arg1:T7 Arg2:T6

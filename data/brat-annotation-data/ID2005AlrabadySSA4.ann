@@ -1,0 +1,5 @@
+T1	Con 0 14	Gaining access
+T2	AM 29 46	Dictionary Attack
+T3	AM 48 65	Dictionary Attack
+T4	AM 137 154	Dictionary Attack
+R1	lead_to Arg1:T2 Arg2:T1

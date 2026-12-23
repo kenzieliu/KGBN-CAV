@@ -1,0 +1,18 @@
+T1	AM 0 19	Reverse engineering
+T2	Com 27 47	cryptographic cipher
+T3	Com 53 64	RFID device
+T4	AM 66 85	Reverse engineering
+T5	Com 93 99	cipher
+T6	Com 101 107	Cipher
+T7	Com 143 146	Key
+T8	Con 190 214	vehicle could be started
+T9	Com 272 275	Key
+T10	AM 356 367	Brute Force
+T11	Con 371 391	Key could be cracked
+T12	Con 393 406	Vehicle theft
+R1	suffer Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T2 Arg2:T3
+R3	lead_to Arg1:T4 Arg2:T8
+R4	suffer Arg1:T5 Arg2:T4
+R5	lead_to Arg1:T10 Arg2:T11
+R6	lead_to Arg1:T10 Arg2:T12

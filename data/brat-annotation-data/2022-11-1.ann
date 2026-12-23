@@ -1,0 +1,14 @@
+T1	Com 8 21	keyless entry
+T2	Con 41 47	stolen
+T3	AM 140 153	relay attacks
+T4	Com 169 181	keyless fobs
+T5	Con 185 190	steal
+T6	Veh 241 257	Dodge Rebel 1500
+T7	Veh 266 284	Dodge Ram Longhorn
+T8	Veh 297 306	Dodge Ram
+R1	lead_to Arg1:T3 Arg2:T2
+R2	lead_to Arg1:T3 Arg2:T5
+R3	suffer Arg1:T4 Arg2:T3
+R4	consists_of Arg1:T4 Arg2:T6
+R5	consists_of Arg1:T4 Arg2:T7
+R6	consists_of Arg1:T4 Arg2:T8

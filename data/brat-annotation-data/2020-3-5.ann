@@ -1,0 +1,6 @@
+T1	Com 51 65	remote servers
+T2	Com 69 110	fleet management and maintenance software
+T3	Com 112 119	Fleetco
+T4	Con 177 204	create new accident records
+R1	consists_of Arg1:T1 Arg2:T2
+R2	consists_of Arg1:T1 Arg2:T3

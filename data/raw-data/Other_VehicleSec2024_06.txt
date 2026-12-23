@@ -1,0 +1,1 @@
+A study of six machine learning systems for detecting intrusions in automotive networks found that their responses to manipulated traffic varied with model complexity. The team compared three evasion methods and examined whether the same anomalies escaped detection across different monitors and at different points in a communication sequence.

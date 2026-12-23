@@ -1,0 +1,11 @@
+T1	Con 113 131	keyless car thefts
+T2	Con 174 180	stolen
+T3	Com 190 211	keyless entry systems
+T4	Con 312 333	unlocked the vehicles
+T5	Con 339 358	started the engines
+T6	Ide 491 494	BMW
+T7	Ide 496 506	Volkswagen
+T8	Veh 512 521	Ford cars
+R1	related_to Arg1:T3 Arg2:T6
+R2	related_to Arg1:T3 Arg2:T7
+R3	consists_of Arg1:T3 Arg2:T8

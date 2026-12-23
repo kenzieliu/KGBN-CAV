@@ -1,0 +1,1 @@
+Automated parking software produced unsafe or incorrect behavior in 74 simulated parking scenarios during an evaluation of Autoware.Universe. The APSFUZZ team traced these cases to five underlying problems and reported them to the developers. At the time of the study, the developers had fixed one of the five.

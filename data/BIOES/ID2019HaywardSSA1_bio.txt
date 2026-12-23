@@ -1,0 +1,32 @@
+Relay B_AM_M_m
+attack E_AM_M_m
+on O
+keyless B_Com_suffer_1
+entry I_Com_suffer_1
+system E_Com_suffer_1
+of O
+several O
+vehicles O
+like O
+vans O
+, O
+taxis O
+, O
+minibuses O
+and O
+others O
+. O
+
+Relay B_AM_M_m
+Attack E_AM_M_m
+on O
+Keyless B_Com_suffer_1
+Entry I_Com_suffer_1
+System E_Com_suffer_1
+. O
+
+Vehicle B_Con_M_m
+was I_Con_M_m
+stolen E_Con_M_m
+. O
+

@@ -1,0 +1,36 @@
+Manipulating B_Con_lead_to_1
+of I_Con_lead_to_1
+traffic I_Con_lead_to_1
+light I_Con_lead_to_1
+devices E_Con_lead_to_1
+by O
+spoofing S_AM_lead_to_1
+false O
+messages O
+from O
+a O
+MIRT O
+device O
+. O
+
+Installation O
+of O
+MIRT O
+in O
+the O
+vehicle O
+. O
+
+Spoofing O
+of O
+false O
+messages O
+. O
+
+Accidents O
+through O
+influenceing O
+the O
+devices O
+. O
+

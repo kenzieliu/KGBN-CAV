@@ -1,0 +1,1 @@
+In September 2024, a researcher discovered that a car rental company's accident reporting application failed to check whether the requester had permission to view each report. This exposed the personal details of customers involved in accidents to people outside the intended audience.

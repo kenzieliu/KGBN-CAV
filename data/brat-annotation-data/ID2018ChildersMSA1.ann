@@ -1,0 +1,10 @@
+T1	Con 0 13	Vehicle theft
+T2	Com 51 58	key fob
+T3	AM 60 67	Jamming
+T4	Com 68 75	Key fob
+T5	AM 389 395	Replay
+T6	Com 405 412	key fob
+T7	Con 450 466	Car was unlocked
+R1	suffer Arg1:T4 Arg2:T3
+R2	lead_to Arg1:T5 Arg2:T7
+R3	suffer Arg1:T6 Arg2:T5

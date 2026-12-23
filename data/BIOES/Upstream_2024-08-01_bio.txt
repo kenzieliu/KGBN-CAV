@@ -1,0 +1,46 @@
+An O
+unprotected S_Vul_hasVulnerability_1
+database S_Com_M_1
+discovered O
+in O
+August O
+2024 O
+exposed B_Con
+information I_Con
+on I_Con
+more I_Con
+than I_Con
+750,000 I_Con
+vehicle I_Con
+owners E_Con
+in O
+China O
+. O
+
+Records B_Con
+linked I_Con
+names O
+, O
+addresses I_Con
+and I_Con
+identification I_Con
+numbers I_Con
+with I_Con
+vehicle I_Con
+identification I_Con
+numbers I_Con
+and I_Con
+models E_Con
+. O
+
+The O
+database O
+was O
+accessible O
+at O
+a O
+US-based B_AV_hasInterface_1
+network I_AV_hasInterface_1
+address E_AV_hasInterface_1
+. O
+

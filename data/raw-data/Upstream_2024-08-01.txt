@@ -1,0 +1,1 @@
+An unprotected database discovered in August 2024 exposed information on more than 750,000 vehicle owners in China. Records linked names, addresses and identification numbers with vehicle identification numbers and models. The database was accessible at a US-based network address.

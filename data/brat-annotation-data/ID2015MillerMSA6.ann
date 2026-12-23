@@ -1,0 +1,31 @@
+T1	AM 0 19	Reverse Engineering
+T2	Com 24 39	Security Access
+T3	Com 47 69	Park Assistence Module
+T4	Com 72 75	PAM
+T5	AM 78 97	Reverse Engineering
+T6	Com 102 117	Security Access
+T7	Com 121 124	PAM
+T8	Con 156 172	Information Gain
+T9	Com 176 191	Security Access
+T10	Com 193 201	Firmware
+T11	Com 226 238	PAM firmware
+T12	Con 260 282	Obtainment of Firmware
+T13	AM 284 303	Reverse Engineering
+T14	Com 304 312	Firmware
+T15	AM 314 333	Reverse Engineering
+T16	Com 341 349	PAM Chip
+T17	Com 352 364	Renesas V850
+T18	Com 366 374	firmware
+T19	Con 376 392	Information Gain
+T20	Com 396 404	Firmware
+R1	suffer Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T2 Arg2:T3
+R3	consists_of Arg1:T2 Arg2:T4
+R4	lead_to Arg1:T5 Arg2:T8
+R5	suffer Arg1:T6 Arg2:T5
+R6	consists_of Arg1:T6 Arg2:T7
+R7	suffer Arg1:T14 Arg2:T13
+R8	lead_to Arg1:T15 Arg2:T19
+R9	suffer Arg1:T18 Arg2:T15
+R10	consists_of Arg1:T18 Arg2:T16
+R11	consists_of Arg1:T18 Arg2:T17

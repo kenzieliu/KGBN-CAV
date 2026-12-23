@@ -1,0 +1,9 @@
+T1	AM 14 24	ransomware
+T2	Ide 39 59	US software provider
+T3	Com 66 96	dealership management platform
+T4	Con 130 153	loss of shared software
+T5	Con 154 227	disrupted dealership operations across the country for nearly three weeks
+R1	related_to Arg1:T3 Arg2:T2
+R2	suffer Arg1:T3 Arg2:T1
+R3	lead_to Arg1:T1 Arg2:T4
+R4	lead_to Arg1:T1 Arg2:T5

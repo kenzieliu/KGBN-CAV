@@ -1,0 +1,26 @@
+Manipulating O
+vehicle O
+sensors S_Com
+. O
+
+General O
+attack O
+, O
+to O
+manipulate O
+an O
+On-Board-Unit B_Com
+input E_Com
+. O
+
+Manipulating O
+sensor B_Com
+inputs E_Com
+. O
+
+Sensor B_Con
+inputs I_Con
+are I_Con
+manipulated E_Con
+. O
+

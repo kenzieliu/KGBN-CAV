@@ -1,0 +1,44 @@
+Engine B_Con
+shutdown E_Con
+through O
+setting O
+the O
+ECU O
+into O
+flash O
+mode O
+while O
+the O
+vehicle O
+is O
+driving O
+by O
+sending O
+a O
+standard O
+command O
+via O
+CAN S_Com
+. O
+
+Sending O
+the O
+standard O
+command O
+for O
+reflashing O
+the O
+ECU O
+via O
+OBD S_AV
+. O
+
+Engine B_Con
+shutdown E_Con
+during O
+change O
+to O
+flash O
+mode O
+. O
+

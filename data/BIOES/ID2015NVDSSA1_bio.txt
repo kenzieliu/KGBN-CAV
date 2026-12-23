@@ -1,0 +1,32 @@
+Bluetooth B_Vul_hasVulnerability_1
+stack I_Vul_hasVulnerability_1
+vulnerability E_Vul_hasVulnerability_1
+on O
+BMW S_Ide_related_to_1
+Infotainment B_Com_M_m
+ECU E_Com_M_m
+leads O
+to O
+crash S_Con
+of O
+CD/Multimedia B_Com_consists_of_1
+software E_Com_consists_of_1
+. O
+
+Crashing B_Con
+Bluetooth I_Con
+stack E_Con
+by O
+format O
+string O
+specifiers O
+in O
+device O
+name O
+. O
+
+CD/Multimedia B_Com
+system E_Com
+crashed S_Con
+. O
+

@@ -1,0 +1,8 @@
+T1	Com 36 50	GPS navigation
+T2	Com 215 223	cellular
+T3	Com 236 239	GPS
+T4	AM 317 325	Spoofing
+T5	Con 367 397	changes or route modifications
+T6	Con 410 419	accidents
+R1	lead_to Arg1:T4 Arg2:T5
+R2	lead_to Arg1:T4 Arg2:T6

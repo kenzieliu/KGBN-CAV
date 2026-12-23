@@ -1,0 +1,17 @@
+T1	Veh 4 12	Lexus LX
+T2	Ide 14 34	Toyota Motor Corp.’s
+T3	Veh 118 121	LXs
+T4	Con 154 160	stolen
+T5	Com 309 320	immobilizer
+T6	Com 330 358	electronic anti-theft system
+T7	AM 373 386	relay attacks
+T8	Com 427 437	smart keys
+T9	Com 535 558	Controller Area Network
+T10	Com 561 568	CAN bus
+R1	related_to Arg1:T1 Arg2:T2
+R2	related_to Arg1:T3 Arg2:T2
+R3	consists_of Arg1:T5 Arg2:T1
+R4	consists_of Arg1:T6 Arg2:T1
+R5	lead_to Arg1:T7 Arg2:T4
+R6	consists_of Arg1:T8 Arg2:T1
+R7	suffer Arg1:T8 Arg2:T7

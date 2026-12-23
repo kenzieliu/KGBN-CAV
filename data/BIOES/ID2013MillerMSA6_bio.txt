@@ -1,0 +1,63 @@
+Extraction O
+of O
+the O
+Parking B_Com
+Assistance I_Com
+Module I_Com
+firmware E_Com
+over O
+an O
+integrated O
+Background B_AV
+Debug I_AV
+Mode I_AV
+interface E_AV
+. O
+
+Firmware S_Com_consists_of_1
+download O
+by O
+connecting O
+ECU S_Com_consists_of_1
+to O
+a O
+debugger O
+. O
+
+Obtainment B_Con
+of I_Con
+Firmware E_Con
+. O
+
+Reverse B_AM_suffer_1
+Engineering E_AM_suffer_1
+Firmware S_Com_suffer_1
+. O
+
+Reverse B_AM_M_m
+Engineering E_AM_M_m
+of O
+the O
+firmware S_Com_suffer_1
+. O
+
+Information B_Con_lead_to_1
+Gain E_Con_lead_to_1
+of O
+Firmware S_Com
+Functionality O
+. O
+
+Firmware S_Com_consists_of_1
+Modification O
+of O
+the O
+Park B_Com_consists_of_1
+Assistance I_Com_consists_of_1
+Module E_Com_consists_of_1
+. O
+
+Modifying O
+firmware S_Com
+. O
+

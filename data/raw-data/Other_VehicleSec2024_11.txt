@@ -1,0 +1,1 @@
+False trajectory reports can distort a connected vehicle's picture of traffic approaching an intersection. A study used a simulated highway with a signalized crossing to test a trajectory anomaly detector. It identified fabricated paths in scenarios used during development and in previously unseen spoofing scenarios.

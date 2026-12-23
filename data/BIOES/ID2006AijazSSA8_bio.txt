@@ -1,0 +1,41 @@
+Tracking B_Con
+a I_Con
+specific I_Con
+node E_Con
+by O
+monitoring O
+messages O
+of O
+a O
+known O
+node O
+. O
+
+General O
+attack O
+to O
+violate B_Con
+privacy E_Con
+. O
+
+Obtaining O
+messages O
+of O
+a O
+specific O
+network O
+node O
+. O
+
+Network B_Con
+node I_Con
+can I_Con
+be I_Con
+tracked E_Con
+and O
+messages B_Con
+can I_Con
+be I_Con
+observed E_Con
+. O
+

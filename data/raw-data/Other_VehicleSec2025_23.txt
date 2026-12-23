@@ -1,0 +1,1 @@
+In the ChargeX experiments, charging equipment entered an active charging state when it should have remained on standby. The researchers reproduced state changes across different chargers and tested the disruption on a Tesla Model 3. They identified overcharging as a potential consequence of losing control over the charging state.

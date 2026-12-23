@@ -1,0 +1,27 @@
+T1	Com 114 123	bluetooth
+T2	Com 186 202	system-on-a-chip
+T3	Com 205 208	SoC
+T4	Com 242 273	automotive infotainment systems
+T5	Ide 285 290	Intel
+T6	Ide 292 300	Qualcomm
+T7	Ide 302 319	Texas Instruments
+T8	Ide 325 332	Cypress
+T9	Vul 362 371	BrakTooth
+T10	AM 504 521	denial of service
+T11	AM 524 527	DoS
+T12	Com 646 662	bluetooth stacks
+T13	Vul 781 790	BrakTooth
+T14	Com 910 941	automotive infotainment systems
+R1	consists_of Arg1:T1 Arg2:T2
+R2	consists_of Arg1:T1 Arg2:T3
+R3	hasVulnerability Arg1:T1 Arg2:T9
+R4	consists_of Arg1:T2 Arg2:T4
+R5	related_to Arg1:T2 Arg2:T5
+R6	related_to Arg1:T2 Arg2:T6
+R7	related_to Arg1:T2 Arg2:T7
+R8	related_to Arg1:T2 Arg2:T8
+R9	consists_of Arg1:T3 Arg2:T4
+R10	related_to Arg1:T9 Arg2:T5
+R11	related_to Arg1:T9 Arg2:T6
+R12	related_to Arg1:T9 Arg2:T7
+R13	related_to Arg1:T9 Arg2:T8

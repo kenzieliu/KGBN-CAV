@@ -1,0 +1,7 @@
+T1	Vul 31 69	memory read beyond the end of a buffer
+T2	Com 73 81	chipsets
+T3	Com 90 134	automotive telematics and infotainment units
+T4	Vul 146 160	CVE-2024-21462
+T5	Con 168 217	temporarily interrupt service on an affected unit
+R1	hasVulnerability Arg1:T2 Arg2:T1
+R2	hasVulnerability Arg1:T2 Arg2:T4

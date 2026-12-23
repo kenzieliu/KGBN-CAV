@@ -1,0 +1,8 @@
+T1	Com 0 31	Tire Pressure Monitoring System
+T2	Com 34 38	TPMS
+T3	Com 97 101	TPMS
+T4	AM 110 116	Replay
+T5	Com 117 128	TPMS signal
+T6	Con 151 169	Driver distraction
+R1	lead_to Arg1:T4 Arg2:T6
+R2	suffer Arg1:T5 Arg2:T4

@@ -1,0 +1,45 @@
+T1	Com 14 23	head unit
+T2	Com 98 113	Uconnect device
+T3	Com 126 129	USB
+T4	Com 140 143	USB
+T5	Com 191 207	Flashed software
+T6	Con 212 234	contain malicious code
+T7	Com 236 250	Root-Passwords
+T8	Con 258 265	changed
+T9	Com 316 331	default gateway
+T10	Con 333 349	Found open ports
+T11	Con 352 385	Intervention in the communication
+T12	Com 424 433	Port 6667
+T13	Com 437 440	IRC
+T14	Com 443 448	D-Bus
+T15	Com 499 508	port 6667
+T16	AM 561 569	Scanning
+T17	Com 634 643	Port 6667
+T18	Com 689 705	Uconnect service
+T19	Com 714 719	D-Bus
+T20	Com 764 779	Uconnect system
+T21	Con 867 900	Manipulation of vehicle functions
+T22	Con 903 915	deactivation
+T23	Com 919 934	engine cylinder
+T24	Com 936 951	bleeding brakes
+T25	Com 953 974	steering intervention
+T26	AM 979 987	spoofing
+T27	AM 1047 1055	spoofing
+T28	AM 1089 1097	Spoofing
+T29	Con 1123 1141	activate actuators
+T30	Con 1143 1166	Activation of actuators
+T31	Com 1169 1177	Steering
+T32	Com 1179 1190	kill engine
+T33	Com 1192 1201	no brakes
+R1	consists_of Arg1:T3 Arg2:T2
+R2	consists_of Arg1:T5 Arg2:T2
+R3	suffer Arg1:T23 Arg2:T26
+R4	suffer Arg1:T24 Arg2:T26
+R5	suffer Arg1:T25 Arg2:T26
+R6	lead_to Arg1:T26 Arg2:T21
+R7	lead_to Arg1:T26 Arg2:T22
+R8	lead_to Arg1:T28 Arg2:T29
+R9	lead_to Arg1:T28 Arg2:T30
+R10	suffer Arg1:T31 Arg2:T28
+R11	suffer Arg1:T32 Arg2:T28
+R12	suffer Arg1:T33 Arg2:T28

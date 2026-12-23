@@ -1,0 +1,5 @@
+T1	Com 29 34	sites
+T2	AM 92 100	phishing
+T3	Con 374 392	downloaded malware
+R1	suffer Arg1:T1 Arg2:T2
+R2	lead_to Arg1:T2 Arg2:T3

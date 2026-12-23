@@ -1,0 +1,12 @@
+T1	Veh 20 32	Land Cruiser
+T2	Ide 37 42	Lexus
+T3	Con 48 54	stolen
+T4	Com 247 270	controller area network
+T5	Com 273 276	CAN
+T6	Con 466 476	car thefts
+T7	Veh 563 576	Land Cruisers
+T8	Con 582 588	stolen
+R1	consists_of Arg1:T4 Arg2:T1
+R2	related_to Arg1:T4 Arg2:T2
+R3	consists_of Arg1:T5 Arg2:T1
+R4	related_to Arg1:T5 Arg2:T2

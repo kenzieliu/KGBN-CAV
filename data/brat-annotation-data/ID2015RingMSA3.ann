@@ -1,0 +1,27 @@
+T1	Com 11 14	CAN
+T2	Com 39 55	CAN data traffic
+T3	AM 85 104	Reverse Engineering
+T4	Com 105 125	Diagnostic Functions
+T5	Con 127 143	Information Gain
+T6	Com 147 167	Diagnostic Functions
+T7	Com 172 181	Protocols
+T8	Con 183 195	Deactivation
+T9	Com 203 213	powertrain
+T10	AM 232 240	spoofing
+T11	Com 243 265	CAN diagnostic message
+T12	Con 281 303	decelerate the vehicle
+T13	AM 322 330	Spoofing
+T14	Com 334 356	diagnostic CAN message
+T15	Con 371 380	ECU reset
+T16	Con 382 413	Deactivation of electric motors
+T17	Con 415 428	Vehicle stops
+R1	lead_to Arg1:T3 Arg2:T5
+R2	suffer Arg1:T4 Arg2:T3
+R3	suffer Arg1:T9 Arg2:T10
+R4	lead_to Arg1:T10 Arg2:T8
+R5	lead_to Arg1:T10 Arg2:T12
+R6	suffer Arg1:T11 Arg2:T10
+R7	lead_to Arg1:T13 Arg2:T15
+R8	lead_to Arg1:T13 Arg2:T16
+R9	lead_to Arg1:T13 Arg2:T17
+R10	suffer Arg1:T14 Arg2:T13

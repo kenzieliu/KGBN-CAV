@@ -1,0 +1,16 @@
+T1	Com 11 23	CAN messages
+T2	Com 25 37	CAN messages
+T3	AV 69 72	OBD
+T4	Com 123 135	CAN messages
+T5	Con 137 162	Deactivating the lighting
+T6	AM 181 189	spoofing
+T7	Com 192 210	diagnostic message
+T8	Com 232 247	security access
+T9	Com 266 277	CAN message
+T10	Com 285 288	bus
+T11	Con 290 322	Failure of the vehicle lightning
+R1	lead_to Arg1:T6 Arg2:T5
+R2	lead_to Arg1:T6 Arg2:T11
+R3	suffer Arg1:T7 Arg2:T6
+R4	suffer Arg1:T9 Arg2:T6
+R5	suffer Arg1:T10 Arg2:T6

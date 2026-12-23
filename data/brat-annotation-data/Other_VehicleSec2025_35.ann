@@ -1,0 +1,10 @@
+T1	Com 3 37	adaptive traffic signal controller
+T2	Vul 38 118	accepted false observations attributed to a connected vehicle that did not exist
+T3	AM 124 142	fabricated reports
+T4	Con 143 201	distorted the controller's estimate of approaching traffic
+T5	Con 259 328	average delay 62.5 percent higher than under the comparison condition
+R1	hasVulnerability Arg1:T1 Arg2:T2
+R2	suffer Arg1:T1 Arg2:T3
+R3	lead_to Arg1:T2 Arg2:T3
+R4	lead_to Arg1:T3 Arg2:T4
+R5	lead_to Arg1:T3 Arg2:T5

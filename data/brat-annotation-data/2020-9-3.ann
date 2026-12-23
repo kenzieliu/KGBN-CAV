@@ -1,0 +1,5 @@
+T1	Veh 25 36	Nissan Leaf
+T2	Com 39 46	battery
+T3	Com 125 143	battery management
+T4	Com 228 253	battery management system
+R1	consists_of Arg1:T2 Arg2:T1

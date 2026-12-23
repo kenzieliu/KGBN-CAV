@@ -1,0 +1,14 @@
+T1	Con 0 20	Getting full control
+T2	Com 32 50	StarLink Head Unit
+T3	AV 93 101	USB port
+T4	Con 130 144	code execution
+T5	Com 206 215	Head Unit
+T6	Com 318 326	firmware
+T7	AM 411 430	Reverse Engineering
+T8	Com 435 455	encryption algorithm
+T9	Com 474 494	nrcryption algorithm
+T10	Con 578 601	Malicious firmware file
+T11	AV 661 664	USB
+T12	Con 666 691	Malicious firmware update
+T13	Com 695 704	Head Unit
+R1	suffer Arg1:T8 Arg2:T7

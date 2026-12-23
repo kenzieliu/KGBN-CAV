@@ -1,0 +1,29 @@
+Influencing B_Con
+LiDAR I_Con
+sensors E_Con
+by O
+throwing O
+powder O
+in O
+front O
+of O
+the O
+LiDAR B_Com
+sensor E_Com
+. O
+
+LiDAR B_Com
+sensor E_Com
+detected O
+a O
+wall O
+which O
+led O
+to O
+the O
+car O
+to O
+a O
+stop S_Con
+. O
+

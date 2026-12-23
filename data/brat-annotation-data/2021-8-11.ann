@@ -1,0 +1,11 @@
+T1	Ide 45 51	NVIDIA
+T2	Vul 68 90	hardware vulnerability
+T3	Con 118 141	gain privileged control
+T4	Ide 164 169	Tesla
+T5	Com 170 186	autopilot system
+T6	Con 299 318	unlock a bootloader
+T7	Ide 430 443	Mercedes-Benz
+T8	Com 444 463	infotainment system
+R1	related_to Arg1:T2 Arg2:T1
+R2	related_to Arg1:T5 Arg2:T4
+R3	related_to Arg1:T8 Arg2:T7

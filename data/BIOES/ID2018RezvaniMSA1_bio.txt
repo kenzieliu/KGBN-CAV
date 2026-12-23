@@ -1,0 +1,58 @@
+Spoofing S_AM_M_m
+control O
+commands O
+to O
+the O
+ethernet S_Com
+channel O
+of O
+the O
+rear B_Com_suffer_1
+camera E_Com_suffer_1
+to O
+start B_Con_lead_to_1
+and I_Con_lead_to_1
+stop I_Con_lead_to_1
+video I_Con_lead_to_1
+streams E_Con_lead_to_1
+. O
+
+Triggering O
+start O
+and O
+stop O
+commands O
+of O
+rear B_Com
+camera E_Com
+. O
+
+Unauthorized B_Con_lead_to_1
+start/stop I_Con_lead_to_1
+video I_Con_lead_to_1
+stream E_Con_lead_to_1
+of O
+rear O
+camera O
+. O
+
+False O
+video O
+stream O
+can O
+be O
+injected O
+to O
+the O
+ADAS S_Com_consists_of_1
+camera's S_Com_consists_of_1
+ethernet S_Com
+connection O
+. O
+
+Injecting O
+malicious O
+video O
+stream O
+. O
+

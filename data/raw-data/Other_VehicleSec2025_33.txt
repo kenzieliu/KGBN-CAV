@@ -1,0 +1,1 @@
+Small changes to recorded lane widths in a high-definition map altered the paths that autonomous driving software considered safe. In tests with Autoware and AWSIM, the changes affected both route planning and steering control. The simulated vehicle deviated from its intended trajectory even though the road itself had remained unchanged.

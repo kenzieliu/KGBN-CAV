@@ -1,0 +1,26 @@
+T1	Com 24 42	embedded firmwares
+T2	Com 55 63	firmware
+T3	Com 100 108	firmware
+T4	Com 155 170	Password Hashes
+T5	Com 172 185	Password Hash
+T6	Vul 204 230	hard-coded password hashes
+T7	Con 253 282	deduce the original passwords
+T8	AM 284 291	Fuzzing
+T9	Com 292 300	Firmware
+T10	AM 345 352	Fuzzing
+T11	Com 411 427	Private RSA keys
+T12	Com 432 456	self-signed certificates
+T13	Vul 510 536	hard-coded password hashes
+T14	Con 559 588	deduce the original passwords
+T15	Vul 599 608	Backdoors
+T16	Vul 611 631	Authorized Key Files
+T17	Vul 633 661	hardcoded telnet credentials
+T18	Vul 663 685	hardcoded admin logins
+T19	Vul 687 703	backdoor daemons
+R1	suffer Arg1:T9 Arg2:T8
+R2	hasVulnerability Arg1:T9 Arg2:T13
+R3	hasVulnerability Arg1:T9 Arg2:T15
+R4	hasVulnerability Arg1:T9 Arg2:T16
+R5	hasVulnerability Arg1:T9 Arg2:T17
+R6	hasVulnerability Arg1:T9 Arg2:T18
+R7	hasVulnerability Arg1:T9 Arg2:T19

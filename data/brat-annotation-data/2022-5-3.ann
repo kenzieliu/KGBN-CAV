@@ -1,0 +1,27 @@
+T1	Con 52 62	car thefts
+T2	AM 110 123	relay attacks
+T3	AM 126 139	Relay attacks
+T4	Com 177 190	keyless entry
+T5	Com 195 203	ignition
+T6	Com 264 271	key fob
+T7	Con 344 349	steal
+T8	Com 512 525	keyless entry
+T9	Com 530 538	ignition
+T10	AM 582 595	relay attacks
+T11	Con 599 604	steal
+T12	Com 642 649	key fob
+T13	Com 755 768	keyless entry
+T14	Com 798 801	key
+T15	Com 911 918	key fob
+T16	AM 1237 1250	relay attacks
+T17	Com 1273 1280	key fob
+T18	Com 1375 1382	key fob
+T19	CoA 1388 1410	signal blocking wallet
+R1	lead_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T4 Arg2:T3
+R3	suffer Arg1:T5 Arg2:T3
+R4	suffer Arg1:T8 Arg2:T10
+R5	suffer Arg1:T9 Arg2:T10
+R6	lead_to Arg1:T10 Arg2:T11
+R7	suffer Arg1:T17 Arg2:T16
+R8	mitigates Arg1:T19 Arg2:T16

@@ -1,0 +1,17 @@
+T1	Com 46 54	SiriusXM
+T2	Com 98 108	telematics
+T3	Com 113 133	infotainment systems
+T4	Com 177 185	SiriusXM
+T5	Con 336 380	access sensitive vehicle owners’ information
+T6	Con 382 406	remotely locate vehicles
+T7	Con 408 426	flash their lights
+T8	Con 428 440	unlock doors
+T9	Con 445 467	remotely start engines
+T10	Ide 482 487	Honda
+T11	Ide 489 495	Nissan
+T12	Ide 497 502	Acura
+T13	Veh 507 517	Infinity’s
+R1	related_to Arg1:T4 Arg2:T10
+R2	related_to Arg1:T4 Arg2:T11
+R3	related_to Arg1:T4 Arg2:T12
+R4	consists_of Arg1:T4 Arg2:T13

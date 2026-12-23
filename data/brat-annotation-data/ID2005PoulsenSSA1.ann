@@ -1,0 +1,6 @@
+T1	Con 0 37	Manipulating of traffic light devices
+T2	AM 41 49	spoofing
+T3	AM 123 131	Spoofing
+T4	Con 151 160	Accidents
+R1	lead_to Arg1:T2 Arg2:T1
+R2	lead_to Arg1:T3 Arg2:T4

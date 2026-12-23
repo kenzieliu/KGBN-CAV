@@ -1,0 +1,7 @@
+T1	Com 42 62	infotainment systems
+T2	Com 71 92	Android Automotive OS
+T3	Con 99 130	disclose stored GPS coordinates
+T4	AV 214 229	removable media
+T5	AV 241 250	Bluetooth
+R1	hasInterface Arg1:T1 Arg2:T4
+R2	hasInterface Arg1:T1 Arg2:T5

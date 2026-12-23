@@ -1,0 +1,10 @@
+T1	AM 225 230	relay
+T2	Con 303 327	remote control to unlock
+T3	Con 340 356	start the engine
+T4	Ide 395 401	Toyota
+T5	Ide 406 411	Lexus
+T6	Con 489 495	stolen
+T7	Com 649 658	smart key
+T8	AM 799 811	relay attack
+T9	Con 841 857	unlock a vehicle
+R1	suffer Arg1:T7 Arg2:T8

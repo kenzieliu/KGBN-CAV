@@ -1,0 +1,47 @@
+A O
+September O
+2024 O
+study O
+revisited O
+BrakTooth B_Vul_hasVulnerability_1
+flaws E_Vul_hasVulnerability_1
+in O
+Bluetooth S_AV_M_m
+chipsets E_Com_hasVulnerability_1
+used O
+in O
+vehicle B_Com_hasInterface_1
+entertainment I_Com_hasInterface_1
+systems E_Com_hasInterface_1
+. O
+
+Testing O
+showed O
+that O
+the O
+affected O
+hardware O
+could O
+run B_Con
+out I_Con
+of I_Con
+Bluetooth I_Con
+resources E_Con
+. O
+
+The O
+resulting O
+disruption O
+could O
+interrupt B_Con
+communication I_Con
+with I_Con
+devices I_Con
+already I_Con
+connected I_Con
+to I_Con
+the I_Con
+head I_Con
+unit E_Con
+. O
+

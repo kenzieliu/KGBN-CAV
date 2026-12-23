@@ -1,0 +1,10 @@
+T1	Ide 35 40	Skoda
+T2	Com 41 55	mobile app API
+T3	Com 61 94	health report generation function
+T4	AM 116 140	denial of service attack
+T5	Com 146 158	HTTP request
+T6	Con 190 227	Globally block vehicle health reports
+R1	related_to Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T3 Arg2:T2
+R3	suffer Arg1:T3 Arg2:T4
+R4	consists_of Arg1:T5 Arg2:T3

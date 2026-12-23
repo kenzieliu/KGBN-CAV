@@ -1,0 +1,1 @@
+In September 2024, researchers in China demonstrated that a Bluetooth Low Energy relay could undermine proximity checks between a vehicle and its authorized PhoneKey. The test showed that the vehicle could exchange messages with an owner's phone even when the owner was far from the car.

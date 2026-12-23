@@ -1,0 +1,46 @@
+A O
+researcher O
+examining O
+a O
+Japanese B_Ide_related_to_1
+automaker's O
+insurance B_Com_M_m
+brokerage I_Com_M_m
+site E_Com_M_m
+in O
+January O
+2024 O
+found O
+exposed B_Vul_hasVulnerability_1
+cloud I_Vul_hasVulnerability_1
+credentials E_Vul_hasVulnerability_1
+. O
+
+The O
+associated O
+mailbox S_Com
+held O
+about O
+657,000 O
+messages O
+, O
+including O
+policy O
+documents O
+and O
+customer O
+information O
+. O
+
+The B_Con
+exposure I_Con
+extended I_Con
+beyond I_Con
+information I_Con
+visible I_Con
+on I_Con
+the I_Con
+public I_Con
+website E_Con
+. O
+

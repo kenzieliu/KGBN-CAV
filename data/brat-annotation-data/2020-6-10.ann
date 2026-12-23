@@ -1,0 +1,4 @@
+T1	Ide 0 5	Tesla
+T2	Com 10 45	Traffic Light and Stop Sign Control
+T3	Con 122 131	slow down
+R1	related_to Arg1:T2 Arg2:T1

@@ -1,0 +1,9 @@
+T1	Con 33 38	stole
+T2	Veh 41 49	BMW 420i
+T3	AM 146 155	tampering
+T4	Com 165 190	keyless entry radio signa
+T5	Com 317 332	keyless systems
+R1	lead_to Arg1:T3 Arg2:T1
+R2	consists_of Arg1:T4 Arg2:T2
+R3	suffer Arg1:T4 Arg2:T3
+R4	suffer Arg1:T5 Arg2:T3

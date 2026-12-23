@@ -1,0 +1,8 @@
+T1	Com 0 7	Key fob
+T2	AM 8 16	spoofing
+T3	Ide 53 61	Mercedes
+T4	Com 181 184	key
+T5	Con 186 195	Car theft
+R1	suffer Arg1:T1 Arg2:T2
+R2	related_to Arg1:T1 Arg2:T3
+R3	lead_to Arg1:T2 Arg2:T5

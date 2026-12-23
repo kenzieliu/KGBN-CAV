@@ -1,0 +1,33 @@
+Side B_AM_lead_to_1
+Channel I_AM_lead_to_1
+Attack E_AM_lead_to_1
+through O
+Template O
+Attack O
+. O
+
+Template O
+Attacks: O
+Profiling O
+phase O
+and O
+key O
+extraction O
+phase O
+, O
+based O
+on O
+multivariate O
+analysis O
+of O
+side O
+channel O
+traces O
+. O
+
+Secret B_Con_lead_to_1
+Keys I_Con_lead_to_1
+were I_Con_lead_to_1
+extracted E_Con_lead_to_1
+. O
+

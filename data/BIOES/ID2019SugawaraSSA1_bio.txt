@@ -1,0 +1,36 @@
+Injecting O
+voice O
+commands O
+in O
+Tesla S_Ide
+and O
+Ford S_Ide
+vehicles O
+can O
+unlock S_Con
+the O
+and O
+start B_Con
+the I_Con
+cars E_Con
+. O
+
+Inject O
+modulated O
+laser O
+signals O
+instead O
+of O
+voice O
+commands O
+. O
+
+Unlock S_Con
+voice O
+controlled O
+cars O
+and O
+start B_Con
+engine E_Con
+. O
+

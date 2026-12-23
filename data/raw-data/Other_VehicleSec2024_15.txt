@@ -1,0 +1,1 @@
+In a driving simulation, spurious LiDAR returns caused a scan-matching system to accumulate errors in both its map and its estimate of vehicle position. After 125 meters of travel, the estimated position was five meters to the right of the actual location. The error also changed the path selected by the planner.

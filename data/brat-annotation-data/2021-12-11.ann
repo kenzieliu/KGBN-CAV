@@ -1,0 +1,19 @@
+T1	Com 81 84	GPS
+T2	Com 217 232	keyless systems
+T3	Con 254 260	stolen
+T4	AM 278 291	relay attacks
+T5	Con 340 355	remotely unlock
+T6	Con 370 386	start the engine
+T7	Veh 489 505	Volkswagen Vento
+T8	Veh 511 516	Jetta
+T9	Veh 525 535	Seat Ibiza
+T10	AM 572 581	tampering
+T11	Com 587 602	keyless systems
+T12	AM 614 627	relay attacks
+T13	Veh 739 749	Fiat Panda
+T14	Veh 751 760	Fiat 500X
+T15	Veh 765 776	Toyota RAV4
+T16	Con 797 803	stolen
+R1	lead_to Arg1:T4 Arg2:T3
+R2	suffer Arg1:T11 Arg2:T10
+R3	suffer Arg1:T11 Arg2:T12

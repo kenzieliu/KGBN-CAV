@@ -1,0 +1,22 @@
+Relay B_AM_suffer_1
+attack E_AM_suffer_1
+on O
+keyless B_Com_suffer_m
+entry I_Com_suffer_m
+system E_Com_suffer_m
+of O
+19 O
+different O
+vehicles O
+. O
+
+Police O
+assumes O
+relay B_AM_M_1
+attacks E_AM_M_1
+. O
+
+Car B_Con_lead_to_1
+theft E_Con_lead_to_1
+. O
+

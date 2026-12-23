@@ -1,0 +1,8 @@
+T1	Com 0 26	Automated parking software
+T2	Con 27 98	produced unsafe or incorrect behavior in 74 simulated parking scenarios
+T3	Com 123 140	Autoware.Universe
+T4	Vul 181 205	five underlying problems
+T5	CoA 288 309	fixed one of the five
+R1	hasVulnerability Arg1:T1 Arg2:T4
+R2	hasVulnerability Arg1:T3 Arg2:T4
+R3	mitigates Arg1:T5 Arg2:T4

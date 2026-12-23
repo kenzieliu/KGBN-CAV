@@ -1,0 +1,18 @@
+T1	Com 55 75	engine control units
+T2	Com 78 82	ECUs
+T3	Veh 99 109	Honda cars
+T4	Veh 150 162	1996 Integra
+T5	Veh 171 181	1993 Civic
+T6	Com 202 209	engines
+T7	Com 224 236	ECU hardware
+T8	Com 286 297	PROM copier
+T9	Com 424 428	chip
+T10	Con 454 472	manipulate the car
+R1	consists_of Arg1:T1 Arg2:T3
+R2	consists_of Arg1:T1 Arg2:T4
+R3	consists_of Arg1:T1 Arg2:T5
+R4	consists_of Arg1:T2 Arg2:T3
+R5	consists_of Arg1:T6 Arg2:T4
+R6	consists_of Arg1:T6 Arg2:T5
+R7	consists_of Arg1:T7 Arg2:T4
+R8	consists_of Arg1:T7 Arg2:T5

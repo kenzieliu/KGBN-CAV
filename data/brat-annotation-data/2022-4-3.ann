@@ -1,0 +1,9 @@
+T1	Vul 23 37	CVE-2022-28062
+T2	Com 54 82	car rental management system
+T3	Vul 97 132	arbitrary file upload vulnerability
+T4	Com 141 158	Add Car component
+T5	Con 185 202	upload a webshell
+T6	Con 207 229	execute arbitrary code
+R1	hasVulnerability Arg1:T2 Arg2:T1
+R2	consists_of Arg1:T4 Arg2:T2
+R3	hasVulnerability Arg1:T4 Arg2:T3

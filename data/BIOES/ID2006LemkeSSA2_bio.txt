@@ -1,0 +1,46 @@
+Side B_AM_lead_to_1
+Channel I_AM_lead_to_1
+Attack E_AM_lead_to_1
+through O
+Simple O
+Power O
+Analysis O
+. O
+
+Simple O
+Power O
+Analysis O
+Side B_AM_lead_to_1
+Channel I_AM_lead_to_1
+Attacks: O
+SPAs O
+are O
+very O
+implementation-dependent. O
+The O
+attacker O
+needs O
+complete O
+knowledge O
+of O
+the O
+energy O
+consumption O
+of O
+the O
+hardware O
+and O
+the O
+exact O
+details O
+of O
+the O
+implementation O
+. O
+
+Secret B_Con_M_m
+Keys I_Con_M_m
+were I_Con_M_m
+extracted E_Con_M_m
+. O
+

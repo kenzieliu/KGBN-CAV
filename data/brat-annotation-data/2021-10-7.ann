@@ -1,0 +1,6 @@
+T1	Con 44 49	stole
+T2	Veh 52 74	Mercedes C Class Coupe
+T3	Com 242 245	fob
+T4	Con 255 275	unlocked the vehicle
+T5	Con 280 289	drove off
+R1	consists_of Arg1:T3 Arg2:T2

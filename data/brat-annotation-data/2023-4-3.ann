@@ -1,0 +1,13 @@
+T1	Vul 25 39	CVE-2023-29389
+T2	Veh 51 67	Toyota RAV4 2021
+T3	Veh 109 125	Toyota RAV4 2021
+T4	Com 175 179	ECUs
+T5	Com 185 192	CAN bus
+T6	Con 281 309	aking control of the vehicle
+T7	Com 391 398	CAN bus
+T8	Com 417 422	bumpe
+T9	Com 446 465	headlight connector
+R1	consists_of Arg1:T4 Arg2:T3
+R2	consists_of Arg1:T5 Arg2:T3
+R3	consists_of Arg1:T8 Arg2:T3
+R4	consists_of Arg1:T9 Arg2:T3

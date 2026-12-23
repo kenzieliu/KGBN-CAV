@@ -1,0 +1,1 @@
+Changes to LiDAR data in transit can leave an autonomous vehicle processing a scene that differs from the sensor's original observation. Researchers tested a watermark embedded in the sensor data to flag such tampering. They evaluated whether the integrity check could run within the time available for vehicle perception.

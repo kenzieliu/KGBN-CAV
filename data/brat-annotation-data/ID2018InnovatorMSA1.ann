@@ -1,0 +1,10 @@
+T1	Con 40 60	extract private data
+T2	Com 70 89	Infotainment system
+T3	AM 91 110	Reverse Engineering
+T4	Com 111 123	Infotainment
+T5	Com 153 165	Infotainment
+T6	Com 248 267	infotainment system
+T7	Com 291 302	SMS service
+T8	Con 306 325	extract information
+T9	Com 360 379	infotainment system
+R1	suffer Arg1:T4 Arg2:T3

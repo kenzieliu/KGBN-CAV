@@ -1,0 +1,41 @@
+Deceleration S_Con
+of O
+the O
+vehicle O
+by O
+injecting O
+CAN S_AV
+messages O
+from O
+Pre-Collision B_Com
+System E_Com
+and O
+ACC S_Com
+. O
+
+Spoofing S_AM_M_m
+messages O
+to O
+disable B_Con_lead_to_1
+FFCM E_Con_lead_to_1
+, O
+SSCM S_Com
+and O
+ABS S_Com
+and O
+manipulated B_Con_lead_to_1
+ACC E_Con_lead_to_1
+, O
+FFCM S_Com
+and O
+SSCM S_Com
+messages O
+. O
+
+Strong O
+braking O
+of O
+the O
+vehicle O
+. O
+

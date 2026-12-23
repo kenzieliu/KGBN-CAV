@@ -1,0 +1,9 @@
+T1	AM 0 14	Signal jamming
+T2	Con 123 131	stealing
+T3	AM 147 161	remote jamming
+T4	Com 290 302	alarm system
+T5	Con 393 398	steal
+R1	lead_to Arg1:T1 Arg2:T2
+R2	lead_to Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T3 Arg2:T5
+R4	suffer Arg1:T4 Arg2:T3

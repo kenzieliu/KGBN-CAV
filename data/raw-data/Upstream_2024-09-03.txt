@@ -1,0 +1,1 @@
+A September 2024 study revisited BrakTooth flaws in Bluetooth chipsets used in vehicle entertainment systems. Testing showed that the affected hardware could run out of Bluetooth resources. The resulting disruption could interrupt communication with devices already connected to the head unit.

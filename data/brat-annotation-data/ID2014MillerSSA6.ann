@@ -1,0 +1,16 @@
+T1	Con 0 15	Voice recording
+T2	Con 20 41	remote code execution
+T3	AV 68 83	WLAN connection
+T4	AM 85 93	Spoofing
+T5	Com 106 122	internal network
+T6	Con 127 151	remote code exploitation
+T7	Con 159 172	record voices
+T8	Com 177 187	microphone
+T9	Con 189 211	Voices can be recorded
+T10	Com 216 226	microphone
+T11	Con 228 242	Remote Exploit
+R1	lead_to Arg1:T4 Arg2:T6
+R2	lead_to Arg1:T4 Arg2:T7
+R3	lead_to Arg1:T4 Arg2:T9
+R4	lead_to Arg1:T4 Arg2:T11
+R5	suffer Arg1:T5 Arg2:T4

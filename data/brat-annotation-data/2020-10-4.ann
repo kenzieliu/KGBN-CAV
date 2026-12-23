@@ -1,0 +1,5 @@
+T1	Con 55 63	stealing
+T2	Veh 66 81	Volkswagen Golf
+T3	AM 198 203	relay
+T4	Com 237 244	key fob
+R1	suffer Arg1:T4 Arg2:T3

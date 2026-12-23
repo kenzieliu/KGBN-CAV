@@ -1,0 +1,10 @@
+T1	Ide 0 10	Toll Group
+T2	AM 75 92	ransomware attack
+T3	CoA 116 137	disable their systems
+T4	Con 179 195	impacted several
+T5	AM 337 347	ransomware
+T6	Com 394 401	servers
+T7	Com 413 429	Active Directory
+T8	Com 434 447	corporate VPN
+R1	lead_to Arg1:T2 Arg2:T4
+R2	mitigates Arg1:T3 Arg2:T2

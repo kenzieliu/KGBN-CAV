@@ -1,0 +1,13 @@
+T1	Con 0 24	Bypassing TPM protection
+T2	AM 38 58	side channel attacks
+T3	Com 62 65	TPM
+T4	Com 98 115	LRESET connection
+T5	Com 177 180	TPM
+T6	Com 198 208	TPM module
+T7	Com 297 300	TPM
+T8	Com 399 402	TPM
+T9	Com 499 502	TPM
+T10	Con 650 683	Execute an insecure configuration
+T11	Con 693 730	control over all available operations
+R1	lead_to Arg1:T2 Arg2:T1
+R2	suffer Arg1:T3 Arg2:T2

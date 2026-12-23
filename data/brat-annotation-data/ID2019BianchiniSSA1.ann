@@ -1,0 +1,9 @@
+T1	Com 2 15	keyless entry
+T2	Con 24 44	immobilised remotely
+T3	AM 88 95	jamming
+T4	Com 99 107	car keys
+T5	Con 109 128	Car was immobilised
+R1	suffer Arg1:T1 Arg2:T3
+R2	lead_to Arg1:T3 Arg2:T2
+R3	lead_to Arg1:T3 Arg2:T5
+R4	suffer Arg1:T4 Arg2:T3

@@ -1,0 +1,31 @@
+Manipulating B_Con
+a I_Con
+car E_Con
+by O
+compromizing O
+component O
+connections O
+. O
+
+General O
+attack O
+, O
+to O
+manipulate O
+an O
+On-Board-Unit B_Com
+input E_Com
+. O
+
+Manipulating O
+connection O
+between O
+components O
+. O
+
+Component B_Con
+connection I_Con
+is I_Con
+compromized E_Con
+. O
+

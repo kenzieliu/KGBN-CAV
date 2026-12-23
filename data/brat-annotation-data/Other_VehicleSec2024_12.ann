@@ -1,0 +1,6 @@
+T1	Com 3 28	automotive update service
+T2	Com 41 49	software
+T3	Vul 56 114	supply chain history has never been checked by the vehicle
+T4	CoA 116 121	Scudo
+R1	hasVulnerability Arg1:T2 Arg2:T3
+R2	mitigates Arg1:T4 Arg2:T3

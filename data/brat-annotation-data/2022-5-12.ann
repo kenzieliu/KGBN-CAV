@@ -1,0 +1,12 @@
+T1	Com 28 44	charging station
+T2	AM 132 142	ransomware
+T3	Com 148 156	chargers
+T4	Con 170 174	down
+T5	Con 178 196	stop functionality
+T6	Con 311 327	pay a ransom fee
+T7	Com 346 354	chargers
+T8	Con 369 390	save on charging fees
+R1	suffer Arg1:T1 Arg2:T2
+R2	lead_to Arg1:T2 Arg2:T4
+R3	lead_to Arg1:T2 Arg2:T5
+R4	suffer Arg1:T3 Arg2:T2

@@ -1,0 +1,80 @@
+Monitoring O
+Data B_Com
+Traffic E_Com
+. O
+
+Sniffing S_AM_M_m
+of O
+the O
+Bluetooth B_Com_suffer_1
+MAC I_Com_suffer_1
+address E_Com_suffer_1
+by O
+monitoring O
+the O
+data B_Com
+traffic E_Com
+. O
+
+Obtainment B_Con_lead_to_1
+of I_Con_lead_to_1
+Bluetooth I_Con_lead_to_1
+MAC I_Con_lead_to_1
+address E_Con_lead_to_1
+. O
+
+Brute O
+Forcing O
+PIN S_Com
+. O
+
+Brute B_AM_M_m
+Force I_AM_M_m
+Attack E_AM_M_m
+to O
+get B_Con_lead_to_1
+the I_Con_lead_to_1
+Bluetooth I_Con_lead_to_1
+PIN E_Con_lead_to_1
+and O
+pairing O
+of O
+the O
+Bluetooth O
+devices O
+. O
+
+Obtainment B_Con_lead_to_1
+of I_Con_lead_to_1
+Bluetooth I_Con_lead_to_1
+PIN E_Con_lead_to_1
+. O
+
+Execution O
+of O
+malicious O
+code O
+by O
+every O
+connected O
+Bluetooth B_Com
+device E_Com
+. O
+
+Sending O
+malicious O
+messages O
+. O
+
+Injection O
+of O
+malicious O
+messages O
+. O
+
+Compromising B_Con
+of I_Con
+vehicle E_Con
+possible O
+. O
+

@@ -1,0 +1,36 @@
+T1	AM 0 31	Sporadic Partial Jamming Attack
+T2	Com 47 51	WAVE
+T3	Com 54 69	Wireless Access
+T4	AM 166 181	jamming attacks
+T5	AM 183 214	Sporadic Partial Jamming Attack
+T6	Com 277 281	WAVE
+T7	Con 352 390	affecting the reception of data pakets
+T8	AM 395 410	jamming attacks
+T9	AM 412 445	Substained Partial Jamming Attack
+T10	Com 461 465	WAVE
+T11	Com 468 483	Wireless Access
+T12	AM 530 562	Sustained Partial Jamming Attack
+T13	Con 709 747	affecting the reception of data pakets
+T14	AM 752 767	jamming attacks
+T15	AM 769 792	Complete Jamming Attack
+T16	Com 808 812	WAVE
+T17	Com 815 830	Wireless Access
+T18	AM 877 900	Complete Jamming Attack
+T19	Com 967 971	WAVE
+T20	Con 1124 1162	affecting the reception of data pakets
+T21	AM 1167 1182	jamming attacks
+R1	suffer Arg1:T2 Arg2:T1
+R2	suffer Arg1:T3 Arg2:T1
+R3	lead_to Arg1:T5 Arg2:T7
+R4	suffer Arg1:T6 Arg2:T4
+R5	suffer Arg1:T6 Arg2:T5
+R6	lead_to Arg1:T8 Arg2:T7
+R7	suffer Arg1:T10 Arg2:T9
+R8	suffer Arg1:T11 Arg2:T9
+R9	lead_to Arg1:T12 Arg2:T13
+R10	lead_to Arg1:T14 Arg2:T13
+R11	suffer Arg1:T16 Arg2:T15
+R12	suffer Arg1:T17 Arg2:T15
+R13	lead_to Arg1:T18 Arg2:T20
+R14	suffer Arg1:T19 Arg2:T18
+R15	lead_to Arg1:T21 Arg2:T20

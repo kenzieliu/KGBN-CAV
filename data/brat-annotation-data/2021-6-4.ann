@@ -1,0 +1,16 @@
+T1	Con 76 98	remotely shutdown ECUs
+T2	Veh 182 199	2009 Toyota Prius
+T3	Veh 206 221	2017 Ford Focus
+T4	Com 403 407	ECUs
+T5	Veh 446 456	2017 Focus
+T6	Com 458 472	powertrain ECU
+T7	Veh 490 500	2009 Prius
+T8	Com 502 520	power steering ECU
+T9	Com 707 711	ECUs
+T10	Com 715 739	Electronic Control Units
+T11	Com 784 815	peripheral clock gating feature
+T12	Com 878 882	ECUs
+T13	Com 906 910	ECUs
+T14	Con 1117 1134	shut down any ECU
+R1	consists_of Arg1:T6 Arg2:T5
+R2	consists_of Arg1:T8 Arg2:T7

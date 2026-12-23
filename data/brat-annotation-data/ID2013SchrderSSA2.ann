@@ -1,0 +1,16 @@
+T1	Con 146 164	Jamming of signals
+T2	Con 166 190	DoS of V2X Communication
+T3	Con 192 219	DoS of ECUs and bus systems
+T4	Con 221 257	Infection of the system with malware
+T5	Con 259 289	Manipulation of Routing Tables
+T6	Con 291 321	Manipulation of forwarded data
+T7	Con 323 342	Sensor manipulation
+T8	Con 344 363	Malware Integration
+T9	Con 365 400	Access to cryptographic secret keys
+T10	Con 419 456	Manipulation of communication logging
+T11	Con 458 491	Manipulation of backend databases
+T12	Con 493 519	Eavesdropping private data
+T13	Con 521 553	Eavesdropping of confidential SW
+T14	Con 555 578	Collecting private data
+T15	Con 580 605	Dissolution of pseudonyms
+T16	Con 607 655	Rejection of message transmissions and reception

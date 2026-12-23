@@ -1,0 +1,5 @@
+T1	Vul 63 76	15 weaknesses
+T2	Com 89 113	commercial LiDAR systems
+T3	Con 131 206	false detections appeared as pedestrians or vehicles in the perceived scene
+T4	Con 226 280	failed to report vehicles that were physically present
+R1	hasVulnerability Arg1:T2 Arg2:T1

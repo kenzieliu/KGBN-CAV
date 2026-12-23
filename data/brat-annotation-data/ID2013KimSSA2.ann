@@ -1,0 +1,21 @@
+T1	AM 3 15	Relay attack
+T2	Com 19 39	keyless entry system
+T3	AM 75 87	Relay Attack
+T4	Com 113 122	LF signal
+T5	Com 194 203	LF signal
+T6	Com 216 223	key fob
+T7	Com 227 236	RF signal
+T8	Com 245 258	Passive Entry
+T9	Com 343 356	Passive Start
+T10	AM 383 398	RF Relay attack
+T11	Com 402 422	keyless entry system
+T12	AM 460 472	Relay Attack
+T13	Com 498 507	LF signal
+T14	Com 579 588	LF signal
+T15	Com 601 608	key fob
+T16	Com 612 621	RF signal
+T17	Com 666 675	RF signal
+T18	Com 684 697	Passive Entry
+T19	Com 782 795	Passive Start
+R1	suffer Arg1:T2 Arg2:T1
+R2	suffer Arg1:T11 Arg2:T10

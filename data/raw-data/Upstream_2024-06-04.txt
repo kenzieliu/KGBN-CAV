@@ -1,0 +1,1 @@
+Researchers found an authorization failure in a Korean automaker's dealer service in June 2024. They demonstrated unauthorized vehicle tracking and remote commands, along with access to owners' names and contact details. The manufacturer corrected the problem before publication in September.

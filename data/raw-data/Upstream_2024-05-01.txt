@@ -1,0 +1,1 @@
+A University at Buffalo study reported in May 2024 found that one physical object could interfere with camera, radar and LiDAR perception at the same time. Combining the three sensor streams left the autonomous driving system vulnerable because the errors affected all three sources together.

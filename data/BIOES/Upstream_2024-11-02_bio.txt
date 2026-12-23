@@ -1,0 +1,46 @@
+Approximately B_Con
+116,000 I_Con
+records I_Con
+from I_Con
+charging B_Ide
+point I_Ide
+operators E_Ide
+surfaced E_Con
+in O
+November O
+2024 O
+. O
+
+An O
+initial O
+claim O
+attributed O
+the O
+data O
+to O
+a O
+single O
+American B_Ide
+EV I_Ide
+manufacturer's O
+network O
+. O
+
+Subsequent O
+analysis O
+linked O
+the O
+exposed O
+records O
+to O
+charging B_Com
+infrastructure E_Com
+operated O
+by O
+several O
+companies O
+in O
+different O
+countries O
+. O
+

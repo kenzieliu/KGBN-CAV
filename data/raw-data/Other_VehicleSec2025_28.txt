@@ -1,0 +1,1 @@
+A vehicle localization system using Normal Distributions Transform relied heavily on nearby structures in a stored LiDAR map. In experiments, small changes accumulated into position errors of up to 23 meters. Simulated vehicles subsequently left their lanes, missed signals or crossed onto sidewalks.

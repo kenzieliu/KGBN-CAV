@@ -1,0 +1,38 @@
+T1	Com 11 15	RFID
+T2	AM 31 44	Eavesdropping
+T3	Com 78 89	transponder
+T4	Com 98 105	antenna
+T5	Com 108 119	immobilizer
+T6	Con 121 137	Information Gain
+T7	Com 163 174	Transponder
+T8	Com 179 190	Immobilizer
+T9	AM 192 211	Reverse Engineering
+T10	Com 212 218	Cipher
+T11	AM 220 239	Reverse Engineering
+T12	Com 247 253	Cipher
+T13	Con 255 271	Information Gain
+T14	Com 279 285	Cipher
+T15	Com 305 311	Cipher
+T16	Com 335 341	cipher
+T17	Con 354 379	recover of the secret key
+T18	Con 381 414	Cipher Vulnerabilities identified
+T19	Vul 427 457	Megamos Crypto Cipher weakness
+T20	Vul 475 530	weaknesses in cipher design and authentication protocol
+T21	Con 532 551	Secret key obtained
+T22	Con 604 607	DoS
+T23	Vul 629 661	immobilzer's Key Update weakness
+T24	Vul 674 712	weaknesses in the key update mechanism
+T25	Con 714 733	Secret key obtained
+T26	Con 786 789	DoS
+T27	Vul 816 832	weak secret keys
+T28	Com 858 872	Megamos cipher
+T29	Vul 890 906	weak crypto-keys
+T30	Con 908 927	Secret key obtained
+T31	Con 980 983	DoS
+R1	lead_to Arg1:T2 Arg2:T6
+R2	suffer Arg1:T3 Arg2:T2
+R3	suffer Arg1:T4 Arg2:T2
+R4	suffer Arg1:T5 Arg2:T2
+R5	suffer Arg1:T10 Arg2:T9
+R6	lead_to Arg1:T11 Arg2:T13
+R7	suffer Arg1:T12 Arg2:T11

@@ -1,0 +1,24 @@
+T1	AM 0 24	Man-in-the-Middle attack
+T2	Veh 28 37	GM OnStar
+T3	Com 38 52	RemoteLink App
+T4	Con 64 79	remote conttrol
+T5	Com 108 118	door locks
+T6	Com 123 131	ignition
+T7	Com 213 218	Wi-Fi
+T8	Con 237 248	interferred
+T9	Com 263 282	Wi-Fi communication
+T10	Con 309 341	User credentials can be acquired
+T11	Con 378 397	location is tracked
+T12	Con 412 449	personal information can be retrieved
+T13	AM 459 467	spoofing
+T14	Con 498 513	Unlocking doors
+T15	Con 515 530	activating horn
+T16	Con 532 551	starting the engine
+R1	lead_to Arg1:T1 Arg2:T4
+R2	suffer Arg1:T3 Arg2:T1
+R3	consists_of Arg1:T3 Arg2:T2
+R4	consists_of Arg1:T5 Arg2:T2
+R5	consists_of Arg1:T6 Arg2:T2
+R6	lead_to Arg1:T13 Arg2:T14
+R7	lead_to Arg1:T13 Arg2:T15
+R8	lead_to Arg1:T13 Arg2:T16

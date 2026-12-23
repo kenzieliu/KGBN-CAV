@@ -1,0 +1,17 @@
+T1	Com 34 48	telematics ECU
+T2	Con 58 71	remote access
+T3	Com 88 91	CAN
+T4	Com 126 133	CAN bus
+T5	Con 144 185	Safety-critical systems can be controlled
+T6	Com 222 225	GSM
+T7	Com 230 239	Bluetooth
+T8	Com 259 266	CAN bus
+T9	AM 274 282	Spoofing
+T10	Com 283 290	CAN bus
+T11	Con 310 330	Changing radio songs
+T12	Con 332 353	activating hand brake
+T13	Con 355 375	disabling headlights
+R1	lead_to Arg1:T9 Arg2:T11
+R2	lead_to Arg1:T9 Arg2:T12
+R3	lead_to Arg1:T9 Arg2:T13
+R4	suffer Arg1:T10 Arg2:T9

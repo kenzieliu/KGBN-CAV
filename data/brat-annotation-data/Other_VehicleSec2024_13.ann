@@ -1,0 +1,7 @@
+T1	AM 0 25	Manipulated lane guidance
+T2	Con 30 74	steer a vehicle away from its intended route
+T3	Com 81 105	automated lane centering
+T4	CoA 117 126	LaneGuard
+R1	suffer Arg1:T3 Arg2:T1
+R2	lead_to Arg1:T1 Arg2:T2
+R3	mitigates Arg1:T4 Arg2:T1

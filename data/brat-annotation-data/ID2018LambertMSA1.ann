@@ -1,0 +1,10 @@
+T1	Ide 13 18	Tesla
+T2	Com 19 22	app
+T3	Con 54 70	GPS was disabled
+T4	Con 79 97	vehicle was stolen
+T5	Con 211 220	Car theft
+T6	Con 224 233	break-ins
+T7	Con 279 290	No tracking
+T8	Con 297 306	Car theft
+T9	Con 310 319	break-ins
+R1	related_to Arg1:T2 Arg2:T1

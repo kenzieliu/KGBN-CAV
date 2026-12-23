@@ -1,0 +1,9 @@
+T1	Vul 38 57	default credentials
+T2	Ide 63 92	Japanese vehicle manufacturer
+T3	Com 95 126	Linux-based infotainment system
+T4	Vul 139 152	CVE-2024-6245
+T5	Con 160 197	allow unauthorized access to the unit
+T6	Con 202 255	put its configuration and continued operation at risk
+R1	hasVulnerability Arg1:T3 Arg2:T1
+R2	hasVulnerability Arg1:T3 Arg2:T4
+R3	related_to Arg1:T3 Arg2:T2

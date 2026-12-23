@@ -1,0 +1,6 @@
+T1	Ide 0 16	Visser Precision
+T2	Ide 41 46	Tesla
+T3	Con 99 133	exposure of confidential documents
+T4	Ide 156 172	Visser Precision
+T5	AM 230 240	ransomware
+R1	lead_to Arg1:T5 Arg2:T3
