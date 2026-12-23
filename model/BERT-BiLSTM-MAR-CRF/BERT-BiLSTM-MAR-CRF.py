@@ -214,7 +214,7 @@ class Bert_BiLSTM_MHA_Res_CRF(BertPretrainedModel):
 # ### 5、配置全局参数
 
 # 设置epoch
-num_train_epochs = 20  # 可根据需要增加到 10-20
+num_train_epochs = 120
 warmup_steps = 0
 max_steps = -1
 # 优化器的超参数
